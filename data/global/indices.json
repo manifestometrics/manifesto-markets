@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T20:42:19.804Z",
+  "asOf": "2026-11-29T21:05:42.212Z",
   "^GSPC": {
     "label": "S&P 500",
     "format": "decimal",
@@ -28,8 +28,8 @@
     "label": "USD Index",
     "format": "decimal",
     "price": 104.035,
-    "change": 1.84,
-    "changePct": 1.81,
+    "change": 1.99,
+    "changePct": 1.96,
     "asOf": "2026-11-27T21:59:59.000Z"
   }
 }
