@@ -1,5 +1,365 @@
 [
   {
+    "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T03:24:34.000Z",
+    "excerpt": "Wheat futures rose on Tuesday, rebounding from a 0.3% drop the prior session, as the market weighs continued export disruptions from the Black Sea against slack demand for US grain.",
+    "tickers": []
+  },
+  {
+    "title": "Chinese Stock Margin Purchases Rise at Fastest Pace Since 2024",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T03:24:33.000Z",
+    "excerpt": "Chinese investors ramped up leveraged stock bets at the fastest pace in over two years, displaying stronger risk appetite following easier margin-borrowing rules and broader policy support.",
+    "tickers": []
+  },
+  {
+    "title": "BNP Strategist Chi Lo on Global Volatility",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/bnp-strategist-chi-lo-on-global-volatility-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T03:10:54.000Z",
+    "excerpt": "Chi Lo, Senior APAC Market Strategist at BNP Paribas Asset Management, assesses some of the factors weighing on investors and  the outlook for markets amid shifting rate expectations, geopolitical tensions and ongoing trade fragmentation. (",
+    "tickers": []
+  },
+  {
+    "title": " Netflix launches anime hub to back Japan’s global growth ",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/01/entertainment-news/netflix-anime-hub/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T03:03:00.000Z",
+    "excerpt": "Netflix's new \"Home of Anime\" is part of a broader effort to promote Japanese entertainment to audiences worldwide.",
+    "tickers": []
+  },
+  {
+    "title": " One of bodies found in Miyagi identified as missing teenage girl ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/crime-legal/miyagi-body-missing-teen/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:59:00.000Z",
+    "excerpt": "While the causes of death remain unknown, forensic autopsies indicated that the other body was that of a woman in her late teens or early 20s.",
+    "tickers": []
+  },
+  {
+    "title": "古川大臣記者会見（令和8年12月1日）動画を掲載しました",
+    "url": "https://www.digital.go.jp/speech/minister-261201-01",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-01T02:50:36.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+    "url": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T02:48:43.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "NOW OR NEVER: InvestingPro under $1.75 a week (60% off)",
+    "url": "https://www.investing.com/news/stock-market-news/now-or-never-investingpro-under-175-a-week-60-off-5057306",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T02:38:04.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " KKR bids for curry chain Ichibanya in $1.1 billion deal ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/companies/kkr-japan-curry-chain-ichibanya/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:35:00.000Z",
+    "excerpt": "If completed, the deal would be the latest in a string of Japanese fast-food acquisitions by overseas private equity firms.",
+    "tickers": []
+  },
+  {
+    "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/rupee-bulls-bet-on-more-gains-as-rbi-looks-set-to-hike-rates",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T02:31:47.000Z",
+    "excerpt": "The Indian currency capped its best month in eight years against the dollar in November.",
+    "tickers": []
+  },
+  {
+    "title": " China hosts Taiwan opposition after election setback ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:29:00.000Z",
+    "excerpt": "The Kuomintang, which traditionally favors close ties with Beijing, lost five cities and counties to Taiwan's ruling Democratic Progressive Party.",
+    "tickers": []
+  },
+  {
+    "title": " Kim Jong Un heads to China for state visit at Xi’s invite ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:28:00.000Z",
+    "excerpt": "The train journey marks the North Korean leader's second trip to the neighboring country in just over a month.",
+    "tickers": []
+  },
+  {
+    "title": "Why is Akeso stock surging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-akeso-stock-surging-today-93CH-5057295",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T02:27:32.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "PAG Agrees to Acquire Majority Stake in Australia’s Aidacare",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/pag-agrees-to-acquire-majority-stake-in-australia-s-aidacare",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T02:25:18.000Z",
+    "excerpt": "Asian investment firm PAG agreed to buy a majority stake in Australian healthcare equipment supplier Aidacare from Quadrant Private Equity.",
+    "tickers": []
+  },
+  {
+    "title": "Akeso shares surge to nearly 7-week high after positive lung cancer trial data",
+    "url": "https://www.investing.com/news/stock-market-news/akeso-shares-surge-to-nearly-7week-high-after-positive-lung-cancer-trial-data-5057292",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T02:21:34.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Prudential Life submits business improvement plan in wake of scandal ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/companies/prudential-life-business-improvement-plan/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:12:00.000Z",
+    "excerpt": "Gibraltar Life Insurance and Prudential Holdings have also submitted plans, with pay cuts announced for a total of six executives.",
+    "tickers": []
+  },
+  {
+    "title": "L3Harris blames router incompatibility for massive U.S. flight disruption",
+    "url": "https://www.investing.com/news/stock-market-news/l3harris-blames-router-incompatibility-for-massive-us-flight-disruption-5057280",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T02:09:13.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Osaka’s iconic Glico sign to get a new look next spring ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/companies/glico-sign-osaka-running-man/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:08:00.000Z",
+    "excerpt": "The next iteration of the sign will feature LED lighting and will depict the runner with raised arms seen on previous versions.",
+    "tickers": []
+  },
+  {
+    "title": " Princess Aiko turns 25 years old ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/japan-princess-aiko-turns-25/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T02:04:00.000Z",
+    "excerpt": "The only child of Emperor Naruhito and Empress Masako has recently broadened her activities as an adult member of the imperial family.",
+    "tickers": []
+  },
+  {
+    "title": "ONLY A FEW HOURS LEFT: Your last chance for 60% off InvestingPro before it’s gone!",
+    "url": "https://www.investing.com/news/stock-market-news/only-a-few-hours-left-your-last-chance-for-60-off-investingpro-before-its-gone-5057264",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T01:57:30.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Thames Water creditors to raise rescue offer to £1.4 bln- Sky News",
+    "url": "https://www.investing.com/news/stock-market-news/thames-water-creditors-to-raise-rescue-offer-to-14-bln-sky-news-93CH-5057263",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T01:56:20.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Spain’s Vox calls for deportations ahead of coalition talks with election winner PP ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/spain-vox-deportations-coalition-election/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T01:55:00.000Z",
+    "excerpt": "The center-right People's Party's recent election win could transform European politics.",
+    "tickers": []
+  },
+  {
+    "title": "L3Harris blames router ’incompatibility’ in US ground stop",
+    "url": "https://www.investing.com/news/stock-market-news/l3harris-blames-router-incompatibility-in-us-ground-stop-5057253",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T01:54:23.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Indonesian Dollar Bonds Lose Most in Asia as Headwinds Mount",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/indonesian-dollar-bonds-lose-most-in-asia-as-headwinds-mount",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T01:51:58.000Z",
+    "excerpt": "Indonesian bonds, pressured by concerns about government policy shifts, led declines among Asian investment-grade dollar notes in November, as risk premiums over regional peers widened to their most in four years.",
+    "tickers": []
+  },
+  {
+    "title": " Trump meets ‘Board of Peace’ on Gaza as peacekeeping plan inches forward ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/trump-board-of-peace-gaza/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T01:35:00.000Z",
+    "excerpt": "The meeting came a day after Israel's caretaker government finally authorized an \"initial pilot\" deployment of a multinational peacekeeping force.",
+    "tickers": []
+  },
+  {
+    "title": "Australia flags government job openings to staff facing layoffs from retailer David Jones",
+    "url": "https://www.investing.com/news/stock-market-news/australia-flags-government-job-openings-to-staff-facing-layoffs-from-retailer-david-jones-5057239",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T01:30:37.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Japan’s firms boost spending as Takaichi pushes investment ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T01:29:00.000Z",
+    "excerpt": "Capital expenditure excluding software rose 2.2% from the previous quarter in the three months through September.",
+    "tickers": []
+  },
+  {
+    "title": " Hedge fund Ariake grows to ¥300 billion with bets on Japan’s regional banks ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/companies/japan-ariake-capital-regional-bank-investments/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-01T01:26:00.000Z",
+    "excerpt": "Ariake is betting that regional lenders will improve their businesses and stock prices in an era of positive Japanese interest rates.",
+    "tickers": []
+  },
+  {
+    "title": "Barclays Weighs Hong Kong Wealth Return After Singapore Rebuild",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T01:24:59.000Z",
+    "excerpt": "Barclays Plc is considering a return to wealth management in Hong Kong to further expand its footprint in Asia beyond Singapore and India, according to people with knowledge of the matter.",
+    "tickers": []
+  },
+  {
+    "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-01T01:06:21.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "マイナンバーカードによる本人確認で利用できる様々なサービスをマイナちゃんが紹介する「マイナチャレンジ」動画を公開しました",
+    "url": "https://www.digital.go.jp/press/38165469-7a14-4f07-b9d3-49e561c050ac",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-01T00:57:02.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Gold Declines as Rate-Hike Bets Offset Stock-Driven Recovery",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-01T00:02:18.000Z",
+    "excerpt": "Gold fell for a second day as a boost from an equities rally lost steam, with traders looking ahead to US jobs data that will shape the Federal Reserve’s interest-rate path beyond December.",
+    "tickers": []
+  },
+  {
+    "title": "S&P Dow Jones Cuts Closely Held Indonesia Stocks From Gauges",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-11-30T23:19:31.000Z",
+    "excerpt": "S&amp;P Dow Jones Indices will delete Indonesian stocks with high shareholder concentration from its gauges as the Southeast Asian nation steps up efforts to improve ownership transparency and stave off a potential market downgrade.",
+    "tickers": []
+  },
+  {
+    "title": "Stocks Advance With Nasdaq Futures, Bonds Steady: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-11-30T22:06:09.000Z",
+    "excerpt": "Stocks advanced along with US equity-index futures as sustained investor appetite for technology shares fueled further gains in the artificial intelligence trade. Treasuries held their losses from the previous session.",
+    "tickers": []
+  },
+  {
+    "title": "India’s BPCL Plans to Raise $9 Billion Debt for New Refinery",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-s-bpcl-plans-to-raise-9-billion-debt-for-new-refinery",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-11-30T13:03:31.000Z",
+    "excerpt": "Bharat Petroleum Corp. plans to raise about 823 billion rupees ($9 billion) through loans to build its first new refinery in 15 years, betting on India’s growing fuel demand even as global consumption nears a peak.",
+    "tickers": []
+  },
+  {
+    "title": "マイナアプリの脆弱性の公表について",
+    "url": "https://www.digital.go.jp/press/5c7d738f-9613-488e-a545-c0d761a57104",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T10:38:25.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "デジタル庁を騙った詐欺メールや、マイナポータルを騙った偽サイト（フィッシング詐欺）にご注意ください",
+    "url": "https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f/",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T07:34:48.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "地方公共団体情報システム標準化の課題の把握及び今後の推進方策に関する検討会（第1回）の議事概要を掲載しました",
+    "url": "https://www.digital.go.jp/councils/local-governments-standardization-issues/2ca6b72e-057d-4a8d-95ef-a48dc7b80a94",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の開催情報と資料を掲載しました",
+    "url": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "令和7年度決算「国の債権に係る情報の公表」および「政策ごとの決算との対応について」を掲載しました",
+    "url": "https://www.digital.go.jp/budget",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "自治体向けマイナンバーカード活用情報において「マイナンバーカードの利用に必要となる基本情報」の資料を更新しました",
+    "url": "https://www.digital.go.jp/policies/mynumber/local-government",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.135、136を掲載しました",
+    "url": "https://www.digital.go.jp/policies/mynumber/local-government/info",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.164、165、166、167を掲載しました",
+    "url": "https://www.digital.go.jp/policies/mynumber/private-business/info",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "古川大臣記者会見（令和8年11月27日）要旨を掲載しました",
+    "url": "https://www.digital.go.jp/speech/minister-261127-01",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "GビズIDの利用状況に関するダッシュボードを更新しました",
+    "url": "https://www.digital.go.jp/resources/govdashboard/gbiz-id",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
     "title": "Which strategies performed best and worst in Q3 2026?",
     "url": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
     "source": "Investing.com — Nikkei 225 News",
@@ -276,366 +636,6 @@
     "url": "https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
     "source": "Investing.com — Nikkei 225 News",
     "publishedAt": "2026-11-28T19:54:55.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact",
-    "url": "https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T19:40:21.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports",
-    "url": "https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T19:17:41.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Saab wins €450M radar order from Ukraine",
-    "url": "https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T18:52:50.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Indonesia weighs first subsidised fuel price hike in five years",
-    "url": "https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T18:19:32.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Busiest Weekend For Holiday Shopping",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T16:16:58.000Z",
-    "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “V",
-    "tickers": []
-  },
-  {
-    "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
-    "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T15:54:24.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "China’s Chery Automobile moves into police and nurse robots, FT reports",
-    "url": "https://www.investing.com/news/stock-market-news/chinas-chery-automobile-moves-into-police-and-nurse-robots-ft-reports-5054345",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T15:53:26.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
-    "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-set-to-exceed-13-billion-adobe-predicts-5054063",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T15:41:21.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Where does last week’s selloff stand in history, and what’s driven bigger ones?",
-    "url": "https://www.investing.com/news/stock-market-news/where-does-last-weeks-selloff-stand-in-history-and-whats-driven-bigger-ones-5054320",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T15:34:01.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T14:39:36.000Z",
-    "excerpt": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions.",
-    "tickers": []
-  },
-  {
-    "title": "Travel Demand Holds Despite Higher Prices",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T14:08:59.000Z",
-    "excerpt": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jod",
-    "tickers": []
-  },
-  {
-    "title": "China’s premium puffer jacket push meets consumer resistance",
-    "url": "https://www.investing.com/news/stock-market-news/chinas-premium-puffer-jacketpush-meets-consumer-resistance-5054071",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-28T13:36:21.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Higher Prices Test Holiday Shoppers",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T13:04:58.000Z",
-    "excerpt": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Ret",
-    "tickers": []
-  },
-  {
-    "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T11:56:38.000Z",
-    "excerpt": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
-    "tickers": []
-  },
-  {
-    "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T10:17:39.000Z",
-    "excerpt": "Prime Minister Narendra Modi’s government moved closer to clearing a contentious law to expand the size of India’s parliament after a regional opposition party declared support for the legislation.",
-    "tickers": []
-  },
-  {
-    "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T10:15:53.000Z",
-    "excerpt": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
-    "tickers": []
-  },
-  {
-    "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T10:00:00.000Z",
-    "excerpt": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
-    "tickers": []
-  },
-  {
-    "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T09:00:00.000Z",
-    "excerpt": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.",
-    "tickers": []
-  },
-  {
-    "title": " How spy drama ‘Vivant’ set off a furor — and a fervor ",
-    "url": "https://www.japantimes.co.jp/culture/2026/11/28/tv-streaming/vivant-season-2-controversies/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T08:00:00.000Z",
-    "excerpt": "The second season of the hit spy thriller from TBS proves the whole isn't always greater than the sum of its parts.",
-    "tickers": []
-  },
-  {
-    "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-28T06:39:08.000Z",
-    "excerpt": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to people familiar with the matter.",
-    "tickers": []
-  },
-  {
-    "title": " Number of births in Japan rises for the first time in 11 years ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/society/japan-births-rise/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T06:22:00.000Z",
-    "excerpt": "The rise may have reflected an increase in the number of marriages in 2024 after years of decline during the COVID-19 pandemic.",
-    "tickers": []
-  },
-  {
-    "title": " WWE star Bronson Reed dies at 38 ",
-    "url": "https://www.japantimes.co.jp/sports/2026/11/28/more-sports/bronson-reed-wwe-wrestling/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T06:21:00.000Z",
-    "excerpt": "The company paid tribute to Reed, calling him a \"larger-than-life figure in WWE.\"",
-    "tickers": []
-  },
-  {
-    "title": " Japan expected to push for debate on nuclear subs in security document revisions ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/japan-nuclear-submarines-security-documents/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T05:48:00.000Z",
-    "excerpt": "Japan is expected to say in the documents due by the year-end that it will \"begin considering and reach a conclusion\" on the controversial issue.",
-    "tickers": []
-  },
-  {
-    "title": " Evidence of deepest explosive volcanic eruption found in Pacific trench ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/world/science-health/deepest-explosive-volcanic-eruption/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T03:57:00.000Z",
-    "excerpt": "The researchers are trying to understand how these explosive eruptions occurred at a depth of 6,500 meters below the surface.",
-    "tickers": []
-  },
-  {
-    "title": " Seoul monitoring signs of possible visit to China by North Korea’s Kim ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/seoul-north-korea-kim-visit-china/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T03:22:00.000Z",
-    "excerpt": "Chinese leader Xi Jinping reportedly told South Korean President Lee Jae Myung during their summit earlier this month that Kim could visit China.",
-    "tickers": []
-  },
-  {
-    "title": " North Korean launderers turn to little-known crypto services to move Binance haul: researchers ",
-    "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T01:12:00.000Z",
-    "excerpt": "U.S. authorities have blamed North Korean hackers for the largest heist in history after $6.3 billion worth of crypto was stolen on Oct. 29.",
-    "tickers": []
-  },
-  {
-    "title": " Russian military flotilla bound for Libya turns around after sinking of warship ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/world/russian-military-flotilla-libya-turns-around/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T01:11:00.000Z",
-    "excerpt": "A Ukrainian military intelligence official and a Middle East security official confirmed that the flotilla had turned from heading to Libya.",
-    "tickers": []
-  },
-  {
-    "title": " Hackers breach U.S. Air Force flagship Cloud One computing platform ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/world/hackers-us-air-force-computing-platform/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T01:11:00.000Z",
-    "excerpt": "The development could jeopardize a vast swathe of sensitive tactical, personnel and logistics data.",
-    "tickers": []
-  },
-  {
-    "title": " Mexico and U.S. combat drug cartels together as Trump pressure looms large ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/world/crime-legal/mexico-us-combat-drug-cartels/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T01:09:00.000Z",
-    "excerpt": "Mexico's recent string of cartel kingpin takedowns aided by U.S. intelligence suggest closer cooperation with Washington.",
-    "tickers": []
-  },
-  {
-    "title": " U.S. military fires on ship violating Iran blockade ",
-    "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T01:09:00.000Z",
-    "excerpt": "U.S. aircraft fired \"precision munitions\" into the Pacific Archer's stern after it attempted to run the blockade.",
-    "tickers": []
-  },
-  {
-    "title": " OpenAI says Apple pressured suppliers to shun its devices ",
-    "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-11-28T01:09:00.000Z",
-    "excerpt": "The case has overshadowed OpenAI's bid to sell its own devices, a move that would put it in competition with the iPhone maker.",
-    "tickers": []
-  },
-  {
-    "title": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-27T22:14:41.000Z",
-    "excerpt": "Barry speaks with Holly MacDonald, CEO of Bessemer Trust. They discuss her time working in Brazil and how investing in emerging markets shapes her investment philosophy. They also discuss the enduring strength of the US dollar, and how Bess",
-    "tickers": []
-  },
-  {
-    "title": "Why is Strategy stock gaining today?",
-    "url": "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-gaining-today-93CH-5053886",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T21:31:59.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Mexico stocks higher at close of trade; S&amp;P/BMV IPC up 1.93%",
-    "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-193-5053883",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T21:30:31.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Canada stocks higher at close of trade; S&amp;P/TSX Composite up 1.20%",
-    "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-120-5053880",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T21:30:04.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Colombia stocks higher at close of trade; COLCAP up 1.53%",
-    "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-153-5053878",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T21:25:06.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.29%",
-    "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-129-5053864",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T21:20:03.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Hungary Credit Outlook Lifted by S&P on Budget and Euro Ambition",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/hungary-credit-outlook-lifted-by-s-p-on-budget-and-euro-ambition",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-27T21:19:31.000Z",
-    "excerpt": "S&amp;P Global Ratings lifted the outlook on Hungary’s sovereign debt to stable from negative, citing planned steps by Prime Minister Peter Magyar’s cabinet to cut the budget deficit and eventually adopt the euro.",
-    "tickers": []
-  },
-  {
-    "title": "Mexican Airport Operator GAP Raises $398 Million for Fibra Trust",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/mexican-airport-operator-gap-raises-398-million-for-fibra-trust",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-27T21:05:05.000Z",
-    "excerpt": "Mexican airport operator Grupo Aeroportuario del Pacifico SAB de CV raised 7.8 billion pesos ($398 million) for an energy and infrastructure trust, less than originally planned and following months of delays.",
-    "tickers": []
-  },
-  {
-    "title": "Brazil stocks higher at close of trade; Bovespa up 0.05%",
-    "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-005-5053837",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T20:30:03.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Sánchez Seeks Unlikely Win With Plea for Spaniards to Go Vote",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/sanchez-seeks-unlikely-win-with-plea-for-spaniards-to-go-vote",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-11-27T20:24:01.000Z",
-    "excerpt": "Pedro Sánchez rallied voters to turn out in Sunday’s national election during his final campaign event, in a last-minute attempt to pull off an upset.",
-    "tickers": []
-  },
-  {
-    "title": "Is today’s Black Friday tech rebound a real rally—or a dead cat bounce?",
-    "url": "https://www.investing.com/news/stock-market-news/is-todays-black-friday-tech-rebound-a-real-rallyor-a-dead-cat-bounce-5053485",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T20:16:41.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Millions of Americans are retiring—lifting this wealth stock 13%",
-    "url": "https://www.investing.com/news/stock-market-news/millions-of-americans-are-retiringlifting-this-wealth-stock-13-5053441",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T20:11:46.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Market Swings Spooked Retail Traders—And Lifted CME Group Up 18%",
-    "url": "https://www.investing.com/news/stock-market-news/market-swings-spooked-retail-tradersand-lifted-cme-group-up-18-5053438",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T20:11:36.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "AI Chip Stocks Swung Wildly—While Warren Buffett’s Apple Climbed 26%",
-    "url": "https://www.investing.com/news/stock-market-news/ai-chip-stocks-swung-wildlywhile-warren-buffetts-apple-climbed-26-5053436",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-11-27T20:11:29.000Z",
     "excerpt": "",
     "tickers": []
   }
