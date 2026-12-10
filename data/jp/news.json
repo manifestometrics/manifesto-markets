@@ -1,5 +1,309 @@
 [
   {
+    "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+    "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T03:51:27.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Yen reaches weakest level since July as Fed hikes interest rates ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T03:50:00.000Z",
+    "excerpt": "The U.S. Federal Reserve also signaled that further monetary-policy tightening is likely next year.",
+    "tickers": []
+  },
+  {
+    "title": "Japan Five-Year Bond Sale Demand In Line With 12-Month Average",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-five-year-bond-sale-demand-in-line-with-12-month-average-mxh0bg3b",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-10T03:38:05.000Z",
+    "excerpt": "Japan’s five-year government bond auction drew demand that was in line with its 12-month average as elevated yields attracted investors.",
+    "tickers": []
+  },
+  {
+    "title": " Supreme Court could hand down its unified same-sex marriage ruling in spring ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/top-court-same-sex-ruling-spring/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T03:35:00.000Z",
+    "excerpt": "The upcoming ruling would be the first top court judgment on the constitutionality of the Civil Code and family registration law provisions in Japan.",
+    "tickers": []
+  },
+  {
+    "title": "Samurai Bond Sales Hit Seven-Year High in Global Funding Race",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/samurai-bond-sales-hit-seven-year-high-in-global-funding-race",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-10T03:33:23.000Z",
+    "excerpt": "Samurai bond sales climbed to a seven-year high in 2026 as overseas borrowers turned to Japan amid intensifying global competition for capital, while relatively wide credit spreads helped attract investors.",
+    "tickers": []
+  },
+  {
+    "title": " Australia fears China tested missile for WMD, government documents show ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/australia-china-missile-weapon-destruction/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T03:30:00.000Z",
+    "excerpt": "China launched an unarmed intercontinental ballistic missile into the Pacific in July, shortly after Australia and Fiji signed a security deal.",
+    "tickers": []
+  },
+  {
+    "title": "Why is Suzhou Ribo Life Science stock surging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-suzhou-ribo-life-science-stock-surging-today-93CH-5078077",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T03:26:42.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Billionaire Villar’s Vista Land Faces Default Contagion Threat",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/billionaire-villar-s-vista-land-faces-default-contagion-threat",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-10T03:18:19.000Z",
+    "excerpt": "A failure by Philippine billionaire Manuel Villar’s marquee property firm to settle a local bond earlier this week could trigger provisions that would allow creditors to demand early repayment for dollar-denominated notes totaling $870 mill",
+    "tickers": []
+  },
+  {
+    "title": "Air France-KLM sees stronger-than-expected Brazil results in 2026, adds peak-season flights",
+    "url": "https://www.investing.com/news/stock-market-news/air-franceklm-sees-strongerthanexpected-brazil-results-in-2026-adds-peakseason-flights-5077326",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T03:12:22.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Why is Nextdc stock surging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-nextdc-stock-surging-today-93CH-5078060",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T03:08:32.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Why is Endeavour stock falling today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-endeavour-stock-falling-today-93CH-5078059",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T03:08:25.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Why is Southern Cross Electrical Engineering stock rallying today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-southern-cross-electrical-engineering-stock-rallying-today-93CH-5078058",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T03:08:21.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Australia’s social media ban turns one, but most teens are still online ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:50:00.000Z",
+    "excerpt": "Underage users merely have to lie about their age when opening new accounts or simply continue using those they opened before the law took effect.",
+    "tickers": []
+  },
+  {
+    "title": "Rivian starts limited rollout of Point to Point assisted-driving tech",
+    "url": "https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T02:36:38.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Forecasters Improve India Rupee Outlook to 94 Per Dollar by End-March",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/forecasters-improve-india-rupee-outlook-to-94-per-dollar-by-end-march",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-10T02:31:24.000Z",
+    "excerpt": "A bigger-than-expected rate hike and limited dollar buying by the RBI are supporting the outlook.",
+    "tickers": []
+  },
+  {
+    "title": "Nscale to temporarily pause construction of Anthropic data centre",
+    "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-construction-of-anthropic-data-centre-5078012",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T02:30:17.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " J-pop’s idol renaissance reached a peak in 2026 ",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:30:00.000Z",
+    "excerpt": "Japanese fans embraced idol pop in a big way this year even as AI made inroads both online and offline.",
+    "tickers": []
+  },
+  {
+    "title": " Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene ",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:25:00.000Z",
+    "excerpt": "The trip-hop veteran teams up with Tokyo project QxQx to explore how artificial intelligence might open up new possibilities for making music.",
+    "tickers": []
+  },
+  {
+    "title": " Suspect and victim in Hiroshima dental clinic shooting identified ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:25:00.000Z",
+    "excerpt": "An 85-year-old South Korean patient is suspected of killing the dental office's director before taking his own life.",
+    "tickers": []
+  },
+  {
+    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-10T02:20:16.000Z",
+    "excerpt": "Copper slumped after the Federal Reserve hiked interest rates by a quarter point and forecast further increases next year, raising more uncertainty about the outlook for metals demand.",
+    "tickers": []
+  },
+  {
+    "title": "CYBER MONDAY EXTENDED: Unlock AI stock picks up to 119%, now 55% off",
+    "url": "https://www.investing.com/news/stock-market-news/cyber-monday-extended-unlock-ai-stock-picks-up-to-119-now-55-off-5077998",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T02:09:08.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’ ",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/joshua-fury-news-conference-barbs/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:07:00.000Z",
+    "excerpt": "While both fighters are past their prime, the \"biggest fight in British boxing history\" sold out in the space of an hour.",
+    "tickers": []
+  },
+  {
+    "title": " U.S. Congress backs more money for military, drops plan on Israel ties ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:06:00.000Z",
+    "excerpt": "The move authorizes an unprecedented $1.15 trillion in military spending, an amount roughly equal to the annual GDP of Switzerland.",
+    "tickers": []
+  },
+  {
+    "title": " U.S. House passes ban on Chinese cars in move to shield U.S. industry ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T02:06:00.000Z",
+    "excerpt": "The bill, which must now be passed by the Senate, would prohibit the importation, sale or manufacture of Chinese cars in the U.S. for 15 years.",
+    "tickers": []
+  },
+  {
+    "title": " Flight disruptions affecting thousands ease as check-in systems restored ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T01:59:00.000Z",
+    "excerpt": "The glitches hit Japan's two biggest carriers, Japan Airlines and All Nippon Airway, as well as others, on Wednesday.",
+    "tickers": []
+  },
+  {
+    "title": "TD Cowen names under-the-radar metals stock a top pick for 2027",
+    "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-undertheradar-metals-stock-a-top-pick-for-2027-5077982",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-10T01:58:57.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-10T01:53:46.000Z",
+    "excerpt": "The yen risks weakening further against the dollar if the Bank of Japan fails to deliver a hawkish outlook next week, raising the prospect of renewed currency intervention.",
+    "tickers": []
+  },
+  {
+    "title": " EU targets China and U.S. with robust new trade defense powers ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-10T01:51:00.000Z",
+    "excerpt": "The plan — DiversifyEU — will first focus on broadening supply chains in high-risk strategic sectors, starting with permanent magnets and inverters.",
+    "tickers": []
+  },
+  {
+    "title": "Hong Kong Follows Fed With Rate Hike, Testing Property Rebound",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-09T23:48:38.000Z",
+    "excerpt": "The Hong Kong Monetary Authority followed the US Federal Reserve in raising interest rates for the second time in three months, a move that adds pressure on banks and a property market recovery.",
+    "tickers": []
+  },
+  {
+    "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-09T23:33:11.000Z",
+    "excerpt": "Gold declined — giving up a 2% gain on Wednesday — as investors weighed strong signals from the Federal Reserve for more interest-rate hikes next year.",
+    "tickers": []
+  },
+  {
+    "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-09T23:05:36.000Z",
+    "excerpt": "Stocks fluctuated as traders debated the implications of the Federal Reserve’s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes may undermine economic growth. Bonds rose.",
+    "tickers": []
+  },
+  {
+    "title": "Latest Oil Market News and Analysis for Dec. 10",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-09T23:02:18.000Z",
+    "excerpt": "Oil held a decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+    "tickers": []
+  },
+  {
+    "title": "JBS, National Beef Probed as US Aims at Foreign Meatpackers",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-09T20:59:55.000Z",
+    "excerpt": "The US Department of Agriculture is investigating Brazilian-owned meatpackers JBS NV and National Beef Inc. in the Trump administration’s latest move targeting the industry for high beef prices.",
+    "tickers": []
+  },
+  {
+    "title": "Australian Coal Magnate Latimore Wins Race for Whyalla Plant",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/australian-coal-magnate-latimore-wins-bid-for-whyalla-steelworks",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-09T08:29:20.000Z",
+    "excerpt": "M Resources, the company founded by coal magnate Matt Latimore, has been named as the preferred bidder for the Whyalla steelworks in South Australia, beating Indian rival Jindal Steel Ltd.",
+    "tickers": []
+  },
+  {
+    "title": "古川大臣記者会見（令和8年12月8日）要旨を掲載しました",
+    "url": "https://www.digital.go.jp/speech/minister-261208-01",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-09T07:52:56.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "自治体窓口DX「書かないワンストップ窓口」：窓口DXSaaSを導入した自治体に向けて特定個人情報保護評価の情報提供に関する資料を掲載しました",
+    "url": "https://www.digital.go.jp/policies/cs-dx",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "民間事業者向けのマイナンバーカード活用を検討するための基礎資料を更新しました",
+    "url": "https://www.digital.go.jp/policies/mynumber/private-business",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "ガバメントAI 源内に関する「源内利用状況ダッシュボード」の解説動画を掲載しました",
+    "url": "https://www.digital.go.jp/policies/genai/9e605683-217d-464a-876a-342214d0a743",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
     "title": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
     "url": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
     "source": "Investing.com — Nikkei 225 News",
@@ -320,14 +624,6 @@
     "tickers": []
   },
   {
-    "title": "古川大臣記者会見（令和8年12月8日）動画を掲載しました",
-    "url": "https://www.digital.go.jp/speech/minister-261208-01",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-08T02:37:34.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
     "title": "China Trade Surplus Swells Closer to Record Despite Import Surge",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
     "source": "Bloomberg — Markets (Japan-relevant)",
@@ -341,302 +637,6 @@
     "source": "Bloomberg — Markets (Japan-relevant)",
     "publishedAt": "2026-12-08T02:31:00.000Z",
     "excerpt": "Outstanding margin trading loans hit a record 1.59 trillion rupees ($17.1 billion) last week.",
-    "tickers": []
-  },
-  {
-    "title": "Why is Collins Foods stock plunging today?",
-    "url": "https://www.investing.com/news/stock-market-news/why-is-collins-foods-stock-plunging-today-93CH-5072341",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T02:22:08.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Why is Worley stock rising today?",
-    "url": "https://www.investing.com/news/stock-market-news/why-is-worley-stock-rising-today-93CH-5072340",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T02:22:06.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Analysis-India’s silver economy grows, but senior care is out of reach for most people",
-    "url": "https://www.investing.com/news/stock-market-news/analysisindias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people-5072328",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T02:18:18.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-08T02:16:27.000Z",
-    "excerpt": "Japanese investors bought the largest amount of German sovereign bonds in 20 months in October as concerns over France’s fiscal health spurred an outflow from the nation’s debt.",
-    "tickers": []
-  },
-  {
-    "title": " Japan’s trillion-dollar homecoming trade unravels in six weeks ",
-    "url": "https://www.japantimes.co.jp/business/2026/12/08/economy/japan-repatriation-bond-trade-derail/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T02:13:00.000Z",
-    "excerpt": "In September, both the Federal Reserve and the BOJ raised rates, but the Japanese central bank's move failed to give the yen a sustained boost.",
-    "tickers": []
-  },
-  {
-    "title": "US soldier goes on trial over bets on Maduro ouster",
-    "url": "https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T02:12:37.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": " Nobel chemistry laureate Kenso Soai cheers young researchers on ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/science-health/nobel-soai-encouragement-young-researchers/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T02:11:00.000Z",
-    "excerpt": "The distinguished professor at Tokyo University of Science says that through chemistry, new compounds with interesting functions can be created.",
-    "tickers": []
-  },
-  {
-    "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-08T02:08:51.000Z",
-    "excerpt": "Copper advanced after a two-day decline ahead of the Federal Reserve’s interest-rate decision on Wednesday, as metals continued to be whipsawed by broader market volatility.",
-    "tickers": []
-  },
-  {
-    "title": " Japan’s economic contraction confirmed on weak net exports ",
-    "url": "https://www.japantimes.co.jp/business/2026/12/08/economy/japan-economic-contraction/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T01:54:00.000Z",
-    "excerpt": "The deeper contraction than initially estimated highlights a missing link in the virtuous economic cycle that policymakers are seeking.",
-    "tickers": []
-  },
-  {
-    "title": "+9% on a down day: AI’s newest small-cap pick is already +11% in a week",
-    "url": "https://www.investing.com/news/stock-market-news/9-on-a-down-day-ais-newest-smallcap-pick-is-already-11-in-a-week-5072305",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T01:52:32.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
-    "url": "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T01:41:19.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
-    "url": "https://www.investing.com/news/stock-market-news/northern-star-rejects-gold-fields-sweetened-259-bln-takeover-bid-5072291",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T01:35:38.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": " Ebola deaths reach three-month high as violence threatens Congo response ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/science-health/ebola-death-high-violence-congo/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T01:35:00.000Z",
-    "excerpt": "Renewed fighting in Congo has displaced more than 100,000 people and forced health teams to abandon or curtail operations in some areas.",
-    "tickers": []
-  },
-  {
-    "title": " ‘We put it out, someone lights it again’: Fighting Amazon fires ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/fighting-amazon-fires/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T01:20:00.000Z",
-    "excerpt": "'We have also had people threatening brigade members while they are working,' says wildfire specialist Marcio Yule of blazes in the state of Para.",
-    "tickers": []
-  },
-  {
-    "title": " Failures in global climate diplomacy are sparking a U.N. rethink ",
-    "url": "https://www.japantimes.co.jp/environment/2026/12/08/climate-change/un-climate-diplomacy-failures/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T01:12:00.000Z",
-    "excerpt": "Nations were unable to reach consensus at last month's COP31 summit in Turkey.",
-    "tickers": []
-  },
-  {
-    "title": " More than 100 states sign declaration to uphold rules of war ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T01:10:00.000Z",
-    "excerpt": "The initiative was launched in response to growing disregard for international humanitarian law, including the Geneva Conventions.",
-    "tickers": []
-  },
-  {
-    "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
-    "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T01:06:39.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
-    "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales-5072248",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-08T01:00:39.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": " Malaysia starts new round of Myanmar migrant returns despite concerns ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/malaysia-myanmar-migrant-rohingya/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-08T00:41:00.000Z",
-    "excerpt": "It is not known if the group included Rohingya, a Muslim minority that an international court ruled that Myanmar had committed genocide against.",
-    "tickers": []
-  },
-  {
-    "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T23:30:12.000Z",
-    "excerpt": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
-    "tickers": []
-  },
-  {
-    "title": "Latest Oil Market News and Analysis for Dec. 8",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T23:03:28.000Z",
-    "excerpt": "Oil dropped for a fourth day as resilient crude exports from the Persian Gulf outweighed escalating attacks on tankers.",
-    "tickers": []
-  },
-  {
-    "title": " Rain turns 1,000 Gaza displacement camps into disaster areas ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/rain-gaza-displacement-camps/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-07T22:22:00.000Z",
-    "excerpt": "The Palestinian Ministry of Local Government has called on governments and international organizations to press Israel to open humanitarian corridors.",
-    "tickers": []
-  },
-  {
-    "title": "Nasdaq Futures Advance as AI Trade Steadies: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T22:06:56.000Z",
-    "excerpt": "Nasdaq futures edged higher as investors reassessed the outlook for the artificial intelligence trade following two days of selling fueled by deepening turmoil at Nvidia Corp. The chipmaker’s shares gained in overnight trading.",
-    "tickers": []
-  },
-  {
-    "title": "Gold Fields Pulls Northern Star Bid as New Offer Rejected",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T21:30:32.000Z",
-    "excerpt": "Gold Fields Ltd. withdrew a second takeover offer for Northern Star Resources Ltd. after Australia’s biggest gold miner rejected the approach, saying the sweetened cash portion was not sufficiently compelling.",
-    "tickers": []
-  },
-  {
-    "title": "China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T21:00:00.000Z",
-    "excerpt": "Fortescue Ltd. has spent the past two decades selling iron ore to China. Now, it’s increasingly turning to its biggest customer for funding, too.",
-    "tickers": []
-  },
-  {
-    "title": "TPG, Canada Pension Fund Buy ParetoHealth in $6.5 Billion Deal",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T18:47:11.000Z",
-    "excerpt": "TPG Inc. and the Canada Pension Plan Investment Board agreed to acquire healthcare benefits company ParetoHealth in what Bloomberg News reported to be a $6.5 billion transaction.",
-    "tickers": []
-  },
-  {
-    "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-07T11:29:00.000Z",
-    "excerpt": "Tata Sons Ltd.’s proposed initial public offering, potentially one of India’s largest ever, is expected to comprise a mix of new and existing shares, with some Tata Group companies likely to sell part of their holdings, according to people ",
-    "tickers": []
-  },
-  {
-    "title": " U.S. to allow Chinese critical minerals despite Trump ban ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-07T11:24:00.000Z",
-    "excerpt": "The White House has made eliminating reliance on Chinese supplies of critical materials a key priority but industry has struggled to ramp up capacity.",
-    "tickers": []
-  },
-  {
-    "title": "AI・デジタル改革推進会議（第2回）の決定事項等（AI・デジタル改革中間整理の資料等）を掲載しました",
-    "url": "https://www.digital.go.jp/councils/ai_digital",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-07T09:37:51.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "古川大臣記者会見（令和8年12月4日）要旨を掲載しました",
-    "url": "https://www.digital.go.jp/speech/minister-261204-01",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-07T09:15:33.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "公金受取口座として登録可能な口座の金融機関（信用組合）の一覧を更新しました",
-    "url": "https://www.digital.go.jp/policies/account_registration/list-registerable-account/shinkumi",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "公金受取口座として登録可能な口座の金融機関を更新しました",
-    "url": "https://www.digital.go.jp/policies/account_registration/list-registerable-account",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Riyadh’s iconic Faisaliah Tower struck by drone in Houthi attack",
-    "url": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-06T20:36:18.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Round-the-clock trading looms, bringing headaches and opportunities",
-    "url": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-06T20:18:20.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
-    "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-06T20:12:21.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
-    "url": "https://www.investing.com/news/stock-market-news/could-teslas-robotaxis-become-a-multibilliondollar-cash-machine-5069729",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-06T20:06:38.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-06T20:00:00.000Z",
-    "excerpt": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign, keeping up its struggle against inflation while staying alert to a worsening economic backdrop.",
     "tickers": []
   }
 ]
