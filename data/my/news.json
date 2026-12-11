@@ -1,18 +1,554 @@
 [
   {
+    "title": "Asian markets and oil fall on fears of further US rate rises",
+    "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T06:13:28.000Z",
+    "excerpt": "Weakness follows sharp declines on Wall Street on Thursday",
+    "tickers": []
+  },
+  {
+    "title": "Johari: US-blacklisted MSFusion has no approval to run data centres in Malaysia",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/johari-us-blacklisted-msfusion-has-no-approval-to-run-data-centres-in-malaysia/246825",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T06:06:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 11 — MSFusion, a company linked to Singaporean cloud computing firm Megaspeed and placed on a US trade...",
+    "tickers": []
+  },
+  {
+    "title": "Adventures in central bank bond buying",
+    "url": "https://www.ft.com/content/c81fc290-73fb-4b20-8d41-1a7c19c4710e",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T06:00:10.000Z",
+    "excerpt": "None dare call it QE",
+    "tickers": []
+  },
+  {
+    "title": "KPDN plans AI-powered monitoring to spot fuel subsidy abuse",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/kpdn-plans-ai-powered-monitoring-to-spot-fuel-subsidy-abuse/246822",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T05:53:00.000Z",
+    "excerpt": "KUANTAN, Dec 11 — The Domestic Trade and Cost of Living Ministry (KPDN) is exploring the use of artificial intelligence...",
+    "tickers": []
+  },
+  {
+    "title": "AI Selloff Sends Asian Stocks Tumbling",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T05:52:27.000Z",
+    "excerpt": "Asian stocks plunged as concerns over the sustainability of the AI boom and the prospect of further Federal Reserve tightening fueled a selloff in technology shares. Bloomberg's Winnie Hsu reports. (Source: Bloomberg)",
+    "tickers": []
+  },
+  {
+    "title": "Not quite a smile makeover: Klang salon raided over alleged illegal braces service",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/not-quite-a-smile-makeover-klang-salon-raided-over-alleged-illegal-braces-service/246821",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T05:50:00.000Z",
+    "excerpt": "KLANG, Dec 11 — A salon in Jalan Tengku Kelana here that allegedly offered illegal dental braces treatment was raided by...",
+    "tickers": []
+  },
+  {
+    "title": "Sabah drug ring smashed: RM26.7m haul hidden in chopping boards, appliances",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/sabah-drug-ring-smashed-rm267m-haul-hidden-in-chopping-boards-appliances/246820",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T05:42:00.000Z",
+    "excerpt": "KOTA KINABALU, Dec 11 — Police seized 488.96 kilogrammes (kg) of drugs worth RM26.7 million, enough to potentially harm...",
+    "tickers": []
+  },
+  {
+    "title": "All aboard for ‘nasi kerabu’ — ECRL launch tomorrow set to supercharge Kelantan tourism and local businesses",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/all-aboard-for-nasi-kerabu-ecrl-launch-tomorrow-set-to-supercharge-kelantan-tourism-and-local-businesses/246819",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T05:33:00.000Z",
+    "excerpt": "KOTA BHARU, Dec 11 — Tomorrow marks more than just the beginning of a train journey; for Kelantan, it signals the start...",
+    "tickers": []
+  },
+  {
+    "title": "Japan deploys long-range missiles near Russia",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/japan-deploys-long-range-missiles-near-russia",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:32:41.000Z",
+    "excerpt": "The long-planned deployment is part of Japan's efforts to bolster its counterstrike capabilities and deter potential attacks, but comes amid strained relations with Russia.",
+    "tickers": []
+  },
+  {
+    "title": "Kenderaan Singapura dengan saman tertunggak dilarang keluar dari Malaysia",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/11/kenderaan-singapura-dengan-saman-tertunggak-dilarang-keluar-dari-malaysia",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:29:56.000Z",
+    "excerpt": "Sebanyak 14,280 saman tertunggak bernilai RM4.28 juta membabitkan kenderaan berdaftar Singapura dari 2014 hingga 16 Sept lalu.",
+    "tickers": []
+  },
+  {
+    "title": "AI Selloff Sends Asian Stocks Tumbling",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-asia-trade-12-11-2026-video",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T05:26:24.000Z",
+    "excerpt": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from news",
+    "tickers": []
+  },
+  {
+    "title": "France’s Le Pen says won’t speak English if president",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/france-s-le-pen-says-won-t-speak-english-if-president",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:26:12.000Z",
+    "excerpt": "France often views French as a key component of national identity and has long fretted about the erosion of its language under English assault.",
+    "tickers": []
+  },
+  {
+    "title": "Kadar pengangguran Oktober naik kepada 3%",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/11/kadar-pengangguran-oktober-naik-kepada-3",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:21:00.000Z",
+    "excerpt": "Jumlah penganggur meningkat 0.7% kepada 516,700 orang berbanding 513,200 September lalu, menurut Jabatan Perangkaan.",
+    "tickers": []
+  },
+  {
+    "title": "Cambodia opposition leader loses bid to overturn US$1.5 million defamation ruling",
+    "url": "https://www.channelnewsasia.com/asia/cambodia-opposition-leader-loses-bid-overturn-us15-million-defamation-ruling-6709711",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T05:14:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "No blanket Waze ban for public, only civil servants barred, says Zahid",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/no-blanket-waze-ban-for-public-only-civil-servants-barred-says-zahid/246816",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T05:11:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 11 — The government has no plans for a blanket ban on the Waze navigation app, as the current ban appl...",
+    "tickers": []
+  },
+  {
+    "title": "Calon tiru guna AI dilarang duduki peperiksaan kemasukan universiti Korea Selatan 10 tahun",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/11/calon-tiru-guna-ai-dilarang-duduki-peperiksaan-kemasukan-universiti-korea-selatan-10-tahun",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:06:39.000Z",
+    "excerpt": "Ahli Parlimen meluluskan pindaan terhadap Akta Pendidikan Tinggi itu dengan undian 222-0 dalam sidang pleno Parlimen.",
+    "tickers": []
+  },
+  {
+    "title": "South Korea passes 10-year college exam ban for AI cheating",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/south-korea-passes-10-year-college-exam-ban-for-ai-cheating",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:06:09.000Z",
+    "excerpt": "The move follows growing concerns over AI-assisted cheating in national exams and the suspected suicide of this year's top law school entrance exam scorer amid cheating allegations.",
+    "tickers": []
+  },
+  {
+    "title": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T05:04:35.000Z",
+    "excerpt": "China booked sorghum cargoes from the US this week, breaking a months-long lull in purchases of the grain just before the two nations’ leaders are expected to meet at the Group of 20 summit near Miami.",
+    "tickers": []
+  },
+  {
+    "title": "Broadway actress dives into Melaka River to save struggling dog",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/11/broadway-actress-dives-into-melaka-river-to-save-struggling-dog",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:04:00.000Z",
+    "excerpt": "A holiday took an unexpected turn for US performer Jonalyn Saxer, whose rescue of a small dog has struck a chord with fellow animal lovers.",
+    "tickers": []
+  },
+  {
+    "title": "Megahit ‘Grand Theft Auto VI’ wins Game of the Year ",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/11/megahit-grand-theft-auto-vi-wins-game-of-the-year",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T05:03:33.000Z",
+    "excerpt": "The latest installment in Rockstar Games' gangster saga took home the top prize at the Game Awards just weeks after a blockbuster launch. ",
+    "tickers": []
+  },
+  {
+    "title": "India’s Data Center Boom Faces Backlash",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-data-center-boom-faces-backlash-video",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T05:03:32.000Z",
+    "excerpt": "India’s AI ambitions are colliding with new grassroots resistance. From Visakhapatnam on India’s east coast to Thane outside Mumbai, residents are challenging massive data center projects over water, power and their impact on local communit",
+    "tickers": []
+  },
+  {
+    "title": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+    "url": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T05:00:30.000Z",
+    "excerpt": "Ambassador Roelf Meyer offers Washington sweeping mineral concessions and up to $31bn worth of LNG purchases",
+    "tickers": []
+  },
+  {
+    "title": "Rice prices surge as extreme weather hits global harvests",
+    "url": "https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T05:00:20.000Z",
+    "excerpt": "Falling production and higher consumption threaten to drive up food inflation in Asia and west Africa",
+    "tickers": []
+  },
+  {
+    "title": "Emerging markets aren’t what you think",
+    "url": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T05:00:12.000Z",
+    "excerpt": "Just three chip stocks account for the entire return in the benchmark index this year",
+    "tickers": []
+  },
+  {
+    "title": "The fundamental case for European equities",
+    "url": "https://www.ft.com/content/0eca480f-918d-4ba4-bbf2-b80b2b6b0bab",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T05:00:12.000Z",
+    "excerpt": "Recent pullback in cyclical stocks comes despite better earnings growth trends and greater corporate resilience to shocks ",
+    "tickers": []
+  },
+  {
+    "title": "Dangote Kenya Oil Refinery Project Faces Legal Challenges From Lamu Farmers",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/dangote-kenya-oil-refinery-project-faces-legal-challenges-from-lamu-farmers",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T05:00:02.000Z",
+    "excerpt": "The concrete yards of Kenya’s Lamu Port are a sea of vibrant orange. Brand-new heavy machinery, including towering excavators, articulated dump trucks and rollers, sit idly in rows upon rows that stretch toward the turquoise Indian Ocean wa",
+    "tickers": []
+  },
+  {
+    "title": "JPJ to bar S’porean cars with unpaid summonses from leaving M’sia",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/11/jpj-to-bar-s-porean-cars-with-unpaid-summonses-from-leaving-m-sia",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T04:58:24.000Z",
+    "excerpt": "There are 14,280 outstanding summonses amounting to RM4.28 million involving Singapore-registered vehicles from 2014 till Sept 16 this year.",
+    "tickers": []
+  },
+  {
+    "title": "Cambodian opposition leader loses bid to overturn US$1.5mil defamation ruling",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/cambodian-opposition-leader-loses-bid-to-overturn-us-1-5mil-defamation-ruling",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T04:56:12.000Z",
+    "excerpt": "Candlelight Party leader Teav Vannol was convicted of defamation in 2024 after saying Cambodia's democracy had worsened under Prime Minister Hun Manet.",
+    "tickers": []
+  },
+  {
+    "title": "Netanyahu may face Oct 7 reckoning as Eisenkot lines up state probe",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/netanyahu-may-face-oct-7-reckoning-as-eisenkot-lines-up-state-probe",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T04:52:35.000Z",
+    "excerpt": "Benjamin Netanyahu was ousted on Thursday after a coalition led by former military chief Gadi Eisenkot won a parliamentary confidence vote to form a government.",
+    "tickers": []
+  },
+  {
+    "title": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/novatek-in-talks-with-china-as-europe-s-russian-lng-ban-looms",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T04:50:52.000Z",
+    "excerpt": "Russia’s largest liquefied natural gas exporter is courting Chinese buyers for long-term sales agreements just as Europe, its biggest customer, prepares to ban imports of the fuel next year.",
+    "tickers": []
+  },
+  {
+    "title": "Afternoon thunderstorms expected in Selangor, Terengganu, Johor, and Sarawak districts",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/afternoon-thunderstorms-expected-in-selangor-terengganu-johor-and-sarawak-districts/246809",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T04:47:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 11 — The Malaysian Meteorological Department (MetMalaysia) has issued a thunderstorm warning for sever...",
+    "tickers": []
+  },
+  {
+    "title": "Dr Zaliha dilantik pengerusi IJN Holdings",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/11/dr-zaliha-dilantik-pengerusi-ijn-holdings",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2026-12-11T04:43:46.000Z",
+    "excerpt": "Pelantikan bekas menteri kesihatan yang juga Ahli Parlimen Sekijang itu berkuat kuasa 18 Nov.",
+    "tickers": []
+  },
+  {
+    "title": "Key suspect in RM156m RMAF drug smuggling case to be brought back from Jakarta next week",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/key-suspect-in-rm156m-rmaf-drug-smuggling-case-to-be-brought-back-from-jakarta-next-week/246807",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T04:19:00.000Z",
+    "excerpt": "KOTA KINABALU, Dec 11 — Indonesian police are expected to hand over Devid Udin, one of the key figures in a drug smuggli...",
+    "tickers": []
+  },
+  {
+    "title": "52 Singaporeans temporarily barred from leaving Vietnam over outstanding taxes: Reports",
+    "url": "https://www.channelnewsasia.com/singapore/singaporeans-vietnam-barred-leave-outstanding-tax-obligations-6709436",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T04:16:00.000Z",
+    "excerpt": "This followed an advisory issued last month by the Singapore Consulate-General in Ho Chi Minh City advising Singaporeans, especially those currently or previously involved in businesses in Vietnam, to ensure they fulfil their tax obligation",
+    "tickers": []
+  },
+  {
+    "title": "Maldives hit by cyclone for first time in 150 years",
+    "url": "https://www.channelnewsasia.com/asia/maldives-hit-cyclone-first-time-in-150-years-6709556",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T04:16:00.000Z",
+    "excerpt": "Roofs of buildings were torn off in the central Thaa Atoll, which was on the main path of Cyclone Kaani, according to local media.",
+    "tickers": []
+  },
+  {
+    "title": "Malaysia’s labour market holds resilient at 17.4 million despite slight uptick in October unemployment",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/malaysias-labour-market-holds-resilient-at-174-million-despite-slight-uptick-in-october-unemployment/246804",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T04:09:00.000Z",
+    "excerpt": "KUALA LUMPUR Dec 11 — Malaysia’s unemployment rate edged up slightly to 3.0 per cent in October 2026, rising 0.1 percent...",
+    "tickers": []
+  },
+  {
+    "title": "Malaysian BTS fans go all out to turn Kuala Lumpur purple ahead of this weekend&#039;s sold-out concerts",
+    "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-malaysian-army-fans-kuala-lumpur-purple-concerts-6709386",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T04:07:00.000Z",
+    "excerpt": "Ahead of BTS&#039; sold-out concerts, Malaysian fans have crowdfunded purple landmark illuminations, organised themed bus wraps and more, prompting comparisons with the officially backed celebrations in Singapore and Jakarta.",
+    "tickers": []
+  },
+  {
+    "title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T04:03:50.000Z",
+    "excerpt": "Japanese government bonds rallied Friday, tracking gains in US Treasuries, as a rout in technology shares fueled by concerns over the financing of the artificial intelligence boom drove investors toward havens.",
+    "tickers": []
+  },
+  {
+    "title": "Polling day to start bright across Sarawak before thunderstorms roll in",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/polling-day-to-start-bright-across-sarawak-before-thunderstorms-roll-in/246802",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T03:47:00.000Z",
+    "excerpt": "KUCHING, Dec 11 — Fine weather is forecast across all divisions in Sarawak on the morning of polling day for the 13th Sa...",
+    "tickers": []
+  },
+  {
+    "title": "Foreign vehicles with unpaid traffic fines to be barred from leaving Malaysia from Jan 4",
+    "url": "https://www.channelnewsasia.com/asia/foreign-vehicles-unpaid-traffic-fines-be-barred-leaving-malaysia-jan-4-6709491",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T03:47:00.000Z",
+    "excerpt": "The first phase of enforcement will be implemented at Johor’s two land checkpoints with Singapore, says Malaysia’s Road Transport Department.",
+    "tickers": []
+  },
+  {
+    "title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T03:38:32.000Z",
+    "excerpt": "Iron ore fell for a second day to touch a three-week low as weak steel output in China and slow winter restocking weighed on demand.",
+    "tickers": []
+  },
+  {
+    "title": "A warmer Malaysia-Tajikistan relationship takes shape as Anwar meets Rahmon",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/a-warmer-malaysia-tajikistan-relationship-takes-shape-as-anwar-meets-rahmon/246799",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T03:33:00.000Z",
+    "excerpt": "PUTRAJAYA, Dec 11 — Prime Minister Datuk Seri Anwar Ibrahim held a four-eyed meeting with Tajikistan President Emomali R...",
+    "tickers": []
+  },
+  {
+    "title": "Thailand&#039;s prime minister Anutin wins parliamentary no-confidence vote",
+    "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T03:33:00.000Z",
+    "excerpt": "Thai Prime Minister Anutin Charnvirakul secured 346 votes in the 499-member lower house.",
+    "tickers": []
+  },
+  {
+    "title": "Happy new year, now pay up: JPJ to detain foreign cars with unpaid summonses at Johor borders starting Jan 4",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/happy-new-year-now-pay-up-jpj-to-detain-foreign-cars-with-unpaid-summonses-at-johor-borders-starting-jan-4/246798",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2026-12-11T03:28:00.000Z",
+    "excerpt": "JOHOR BAHRU, December 11 — The Road Transport Department (JPJ) will stop foreign-registered motor vehicles with unpaid s...",
+    "tickers": []
+  },
+  {
+    "title": "IMF approves US$105 million for Nepal after devastating floods",
+    "url": "https://www.channelnewsasia.com/asia/imf-nepal-floods-105-million-6709411",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T02:59:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "China’s Bond Rally to Extend After Key Meeting, Analysts Say",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-11T02:31:20.000Z",
+    "excerpt": "China’s government bonds are finding solid support to sustain a rally, as the Communist Party’s high-level meeting suggests scope for monetary easing next year, according to analysts.",
+    "tickers": []
+  },
+  {
+    "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+    "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-11T02:03:00.000Z",
+    "excerpt": "If achieved, DeepSeek&#039;s valuation would represent a nearly threefold jump from just a couple of months ago, defying concerns about the sector and China&#039;s access to advanced AI chips.",
+    "tickers": []
+  },
+  {
+    "title": "Stocks slide and dollar surges after Fed signals further rate rises ",
+    "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-11T01:23:09.000Z",
+    "excerpt": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+    "tickers": []
+  },
+  {
+    "title": "Ringgit opens lower against US dollar as strong US inflation data lifts greenback",
+    "url": "https://www.malaymail.com/news/money/2026/12/11/ringgit-opens-lower-against-us-dollar-as-strong-us-inflation-data-lifts-greenback/246763",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-11T00:58:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 11 — The ringgit opened higher against major currencies but lower against the US dollar on Friday as p...",
+    "tickers": []
+  },
+  {
+    "title": "US regulators to scale back systemic risk designations for non-banks ",
+    "url": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-10T23:29:57.000Z",
+    "excerpt": "Trump administration to shift focus from individual institutions to risky practices across markets ",
+    "tickers": []
+  },
+  {
+    "title": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme",
+    "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-10T23:28:00.000Z",
+    "excerpt": "North Korea&#039;s foreign ministry slammed calls for it to denuclearise as &quot;the most serious provocation and utterly unpardonable hostile act of forcing us to abdicate our sovereignty, state and constitution&quot;, the Korean Central ",
+    "tickers": []
+  },
+  {
+    "title": "Latest Oil Market News and Analysis for Dec. 11",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-10T23:04:47.000Z",
+    "excerpt": "Oil tumbled on Friday as a risk-off mood filtered through broader markets, compounding pressure from expectations of robust supply despite escalating attacks on tankers in the Middle East.",
+    "tickers": []
+  },
+  {
+    "title": "Stocks Slump as AI Concerns Mount, Bonds Climb: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-10T22:22:23.000Z",
+    "excerpt": "A selloff in global stocks deepened as renewed doubts over the sustainability of the AI boom and the prospect of further Federal Reserve tightening fueled losses in technology shares. Bonds rallied as investors sought havens.",
+    "tickers": []
+  },
+  {
+    "title": "China’s Zhuhai airshow is outgrowing its aviation roots. What does this signal about its military ambitions?",
+    "url": "https://www.channelnewsasia.com/east-asia/china-zhuhai-airshow-defence-military-modernisation-6684076",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-10T22:00:00.000Z",
+    "excerpt": "With its first dedicated maritime exhibition area and an extensive showcase of unmanned systems, China’s biggest airshow reflects Beijing’s growing military-industrial prowess and its ambitions to build a more integrated fighting force, say",
+    "tickers": []
+  },
+  {
+    "title": "Incumbent coalition holds uncontested seat record ahead of state polls, leaving Sarawakians with mixed feelings",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-election-gps-dominance-6692391",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-10T22:00:00.000Z",
+    "excerpt": "Around 30 per cent of Sarawak’s electorate will not cast a ballot on Saturday after GPS swept a record 29 seats uncontested. Voters say that while they largely support GPS, they still see value in an opposition to keep leaders on their toes",
+    "tickers": []
+  },
+  {
+    "title": "From the river to the boxing ring: What Sarawakians want from their next state government",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-election-what-voters-want-6682126",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-10T22:00:00.000Z",
+    "excerpt": "Ahead of Saturday&#039;s election, residents in Malaysia&#039;s largest state speak to CNA about their hopes for better economic opportunities, more inclusive development and greater security over their livelihoods.",
+    "tickers": []
+  },
+  {
+    "title": "Unhedged Live: Lessons from 2026",
+    "url": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-10T21:00:00.000Z",
+    "excerpt": "What we got wrong in a year of Warsh, war and the AI trade",
+    "tickers": []
+  },
+  {
+    "title": "US regulator moves to ease Wall Street’s rules for record-keeping ",
+    "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-10T19:32:47.000Z",
+    "excerpt": "Securities and Exchange Commission aims to unwind restrictions on messaging apps and other communications that led to fines",
+    "tickers": []
+  },
+  {
+    "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+    "url": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-10T16:23:50.000Z",
+    "excerpt": "Latin American government sells Rmb4.5bn in debt as part of move by President Lula to deepen ties with top trading partner",
+    "tickers": []
+  },
+  {
+    "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+    "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-10T15:24:23.000Z",
+    "excerpt": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+    "tickers": []
+  },
+  {
+    "title": "Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-10T14:23:22.000Z",
+    "excerpt": "Repsol SA of Spain and India’s Reliance Industries Ltd. and ONGC Videsh Ltd. are close to signing a joint oil deal in Venezuela, according to people familiar with the matter.",
+    "tickers": []
+  },
+  {
+    "title": "‘India is the graveyard for airlines’: SpiceJet crisis exposes risks in Indian aviation market, say analysts",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/india-is-the-graveyard-for-airlines-spicejet-crisis-exposes-risks-in-indian-aviation-market-say-analysts/246724",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T13:00:00.000Z",
+    "excerpt": "MUMBAI, Dec 10 — A financial crisis engulfing Indian airline SpiceJet has exposed an underlying risk in the country’s av...",
+    "tickers": []
+  },
+  {
+    "title": "Strong exports, AI boom lift ADB’s Malaysia growth outlook to 5.2pc for 2026",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/strong-exports-ai-boom-lift-adbs-malaysia-growth-outlook-to-52pc-for-2026/246736",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T10:47:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 10 — The Asian Development Bank (ADB) has raised Malaysia’s gross domestic product (GDP) growth foreca...",
+    "tickers": []
+  },
+  {
+    "title": "Ringgit slips to 4.14 against US dollar after Fed rate hike",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/ringgit-slips-to-414-against-us-dollar-after-fed-rate-hike/246732",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T10:29:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 10 — The ringgit ended lower against the US dollar today following the United States Federal Reserve’s...",
+    "tickers": []
+  },
+  {
+    "title": "Bursa Malaysia falls for second day as selling pressure hits heavyweight stocks",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/bursa-malaysia-falls-for-second-day-as-selling-pressure-hits-heavyweight-stocks/246731",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T10:25:00.000Z",
+    "excerpt": "KUALA LUMPUR, Dec 10 — Bursa Malaysia ended lower today weighed down by persistent selling pressure in selected heavywei...",
+    "tickers": []
+  },
+  {
+    "title": "China’s Tencent invests RM2.01b in struggling video games giant Ubisoft",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/chinas-tencent-invests-rm201b-in-struggling-video-games-giant-ubisoft/246670",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T05:30:00.000Z",
+    "excerpt": "PARIS, Dec 10 — French video games giant Ubisoft yesterday announced a €448-million (RM2.01 billion) investment from Chi...",
+    "tickers": []
+  },
+  {
+    "title": "EU eyes delay to post-Brexit EV tariffs amid RM8.2b cost warning",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/eu-eyes-delay-to-post-brexit-ev-tariffs-amid-rm82b-cost-warning/246669",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T05:19:00.000Z",
+    "excerpt": "BRUSSELS, Dec 10 — The EU is looking to delay tariffs on electric vehicles traded between Britain and the bloc for up to...",
+    "tickers": []
+  },
+  {
+    "title": "Asian stocks lifted by Fed rate optimism after latest hike",
+    "url": "https://www.malaymail.com/news/money/2026/12/10/asian-stocks-lifted-by-fed-rate-optimism-after-latest-hike/246667",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2026-12-10T05:12:00.000Z",
+    "excerpt": "HONG KONG, Dec 10 — Asian markets rose today after the Federal Reserve lifted interest rates and signalled more to come,...",
+    "tickers": []
+  },
+  {
     "title": "‘Demand is not the constraint’: Why Indian airlines have long struggled to survive",
     "url": "https://www.channelnewsasia.com/",
     "source": "Channel News Asia",
     "publishedAt": "2026-12-10T04:04:51.814Z",
     "excerpt": "Since 2012, 12 Indian airlines have ceased operations despite booming domestic demand for air travel. As budget carrier SpiceJet struggles to stay afloat, experts tell CNA why longstanding structural challenges are making survival difficult",
-    "tickers": []
-  },
-  {
-    "title": "US stocks set to fall as forecasts show more rate rises to come",
-    "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-10T04:02:55.000Z",
-    "excerpt": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
     "tickers": []
   },
   {
@@ -101,542 +637,6 @@
     "source": "Free Malaysia Today",
     "publishedAt": "2026-12-10T03:00:00.000Z",
     "excerpt": "Ex-DAP leader says Liew Chin Tong has held several major portfolios and is widely seen as a thinker and strategist.",
-    "tickers": []
-  },
-  {
-    "title": "Ong cadang Liew ganti Amir jadi menteri kewangan II",
-    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/ong-cadang-liew-ganti-amir-jadi-menteri-kewangan-ii",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-10T03:00:00.000Z",
-    "excerpt": "Bekas pemimpin DAP berkata Liew Chin Tong pernah memegang beberapa portfolio penting dan dikenali sebagai pemikir serta pakar strategi.",
-    "tickers": []
-  },
-  {
-    "title": "Chow announces phase-out of Umno political appointments in Penang from year-end",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/chow-announces-phase-out-of-umno-political-appointments-in-penang-from-year-end/246650",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T02:53:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — Penang Pakatan Harapan (PH) will retain Barisan Nasional's (BN) sole representative on the state...",
-    "tickers": []
-  },
-  {
-    "title": "Australia calls for global response to wave of AI-fuelled hacks",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-10T02:52:54.000Z",
-    "excerpt": "The country's largest grocer continues to struggle with online orders as healthcare firms and the postal service suffer data breaches believed to be fuelled by AI.",
-    "tickers": []
-  },
-  {
-    "title": "Tak boleh lucut hak semua baki akaun dalam kes ‘scam’, kata mahkamah",
-    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/tak-boleh-lucut-hak-semua-baki-akaun-dalam-kes-scam-kata-mahkamah",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-10T02:46:00.000Z",
-    "excerpt": "Mahkamah Rayuan benar lucut hak RM30,000 namun arah pemulangan hampir RM550,000 kepada sebuah syarikat pembungkusan.    ",
-    "tickers": []
-  },
-  {
-    "title": "Asian markets stage relief rally after Fed hike",
-    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-10T02:43:31.000Z",
-    "excerpt": "MSCI's broadest index of Asia-Pacific shares outside Japan was up 1%, with South Korea's Kospi gaining as much as 3.5%. ",
-    "tickers": []
-  },
-  {
-    "title": "Mother pleads for release of Japan journalist held in Russia",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/mother-pleads-for-release-of-japan-journalist-held-in-russia",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-10T02:40:13.000Z",
-    "excerpt": "Russia's FSB security service arrested Hokkaido Shimbun journalist Yuki Imai in October, accusing him of being a foreign spy.",
-    "tickers": []
-  },
-  {
-    "title": "LPT2 tapir accident: 250kg endangered male killed in suspected highway collision",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/lpt2-tapir-accident-250kg-endangered-male-killed-in-suspected-highway-collision/246646",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T02:34:00.000Z",
-    "excerpt": "CHUKAI, Dec 10 — An adult male tapir weighing about 250 kilogrammes was found dead after it was believed to have been hi...",
-    "tickers": []
-  },
-  {
-    "title": "Forecasters Improve India Rupee Outlook to 94 Per Dollar by End-March",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/forecasters-improve-india-rupee-outlook-to-94-per-dollar-by-end-march",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-10T02:31:24.000Z",
-    "excerpt": "A bigger-than-expected rate hike and limited dollar buying by the RBI are supporting the outlook.",
-    "tickers": []
-  },
-  {
-    "title": "Sze Fei-Izzuddin a step closer to World Tour Finals semis spot",
-    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/sze-fei-izzuddin-a-step-closer-to-world-tour-finals-semis-spot",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-10T02:31:19.000Z",
-    "excerpt": "They record their second Group A victory by defeating Englishmen Ben Lane-Sean Vendy in straight games.",
-    "tickers": []
-  },
-  {
-    "title": "Bursa Malaysia opens marginally higher on positive sentiment after Supply Bill 2027 passed",
-    "url": "https://www.malaymail.com/news/money/2026/12/10/bursa-malaysia-opens-marginally-higher-on-positive-sentiment-after-supply-bill-2027-passed/246644",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-10T02:28:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — Bursa Malaysia opened marginally higher today, supported by positive investor sentiment after the...",
-    "tickers": []
-  },
-  {
-    "title": "Sarawak election 2026: Awang Tengah urges Chinese voters in Limbang to reverse low turnout",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/sarawak-election-2026-awang-tengah-urges-chinese-voters-in-limbang-to-reverse-low-turnout/246643",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T02:21:00.000Z",
-    "excerpt": "LIMBANG, Dec 10 — Chinese voters in Bukit Kota and Batu Danau have been urged to turn out in full force to cast their ba...",
-    "tickers": []
-  },
-  {
-    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-10T02:20:16.000Z",
-    "excerpt": "Copper slumped after the Federal Reserve hiked interest rates by a quarter point and forecast further increases next year, raising more uncertainty about the outlook for metals demand.",
-    "tickers": []
-  },
-  {
-    "title": "Megaspeed denies involvement after US Justice Dept indicts Chinese executive over Nvidia chip smuggling",
-    "url": "https://www.malaymail.com/news/money/2026/12/10/megaspeed-denies-involvement-after-us-justice-dept-indicts-chinese-executive-over-nvidia-chip-smuggling/246642",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-10T02:17:00.000Z",
-    "excerpt": "NEW YORK, Dec 10 — Megaspeed denied yesterday that a Chinese executive named in a US criminal probe into smuggled Nvidia...",
-    "tickers": []
-  },
-  {
-    "title": "Digital job pay in Malaysia forecast to hit RM16,743 average in 2027, PIKOM report says",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/digital-job-pay-in-malaysia-forecast-to-hit-rm16743-average-in-2027-pikom-report-says/246641",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T02:13:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — The average monthly advertised salary for digital and technology roles in Malaysia is projected t...",
-    "tickers": []
-  },
-  {
-    "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-10T01:53:46.000Z",
-    "excerpt": "The yen risks weakening further against the dollar if the Bank of Japan fails to deliver a hawkish outlook next week, raising the prospect of renewed currency intervention.",
-    "tickers": []
-  },
-  {
-    "title": "Saarani says AI fakes make journalists’ integrity more vital as Perak gives media RM600 incentive",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/saarani-says-ai-fakes-make-journalists-integrity-more-vital-as-perak-gives-media-rm600-incentive/246638",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T01:32:00.000Z",
-    "excerpt": "IPOH, Dec 10 — The Perak state government has announced a one-off RM600 special financial incentive for media practition...",
-    "tickers": []
-  },
-  {
-    "title": "New Covid-19 subvariant ‘Perijove’ detected in Malaysia, but not dominant, says MOH",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/new-covid-19-subvariant-perijove-detected-in-malaysia-but-not-dominant-says-moh/246637",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T01:28:00.000Z",
-    "excerpt": "PUTRAJAYA, Dec 10 — The Health Ministry (MOH) has confirmed the detection of a new SARS-CoV-2 subvariant, PJ.2.1, also k...",
-    "tickers": []
-  },
-  {
-    "title": "Noorizwan custody death: Suspects to be charged with culpable homicide in KL court tomorrow",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/noorizwan-custody-death-suspects-to-be-charged-with-culpable-homicide-in-kl-court-tomorrow/246635",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T01:24:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — The Attorney-General’s Chambers (AGC) will charge several suspects in connection with the death i...",
-    "tickers": []
-  },
-  {
-    "title": "MMEA steps up patrols in eastern Sabah waters after security developments in Tanjung Labian",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/mmea-steps-up-patrols-in-eastern-sabah-waters-after-security-developments-in-tanjung-labian/246633",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T01:21:00.000Z",
-    "excerpt": "LAHAD DATU, Dec 10 — The Malaysian Maritime Enforcement Agency (MMEA) has stepped up enforcement patrols and maritime su...",
-    "tickers": []
-  },
-  {
-    "title": "Track switch fault disrupts KL Monorail during morning peak, service now restored",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/track-switch-fault-disrupts-kl-monorail-during-morning-peak-service-now-restored/246632",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T01:14:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — Train services on the KL Monorail line were disrupted this morning due to a track switch fault, b...",
-    "tickers": []
-  },
-  {
-    "title": "Ringgit opens higher against US dollar on longer-term Fed policy outlook",
-    "url": "https://www.malaymail.com/news/money/2026/12/10/ringgit-opens-higher-against-us-dollar-on-longer-term-fed-policy-outlook/246631",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-10T01:13:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — The ringgit opened higher against the US dollar today as sentiment shifted towards the Federal Re...",
-    "tickers": []
-  },
-  {
-    "title": "Nvidia boss Jensen Huang agrees to US$1 salary, forfeits US$189m in stock",
-    "url": "https://www.malaymail.com/news/money/2026/12/10/nvidia-boss-jensen-huang-agrees-to-us1-salary-forfeits-us189m-in-stock/246630",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-10T01:00:00.000Z",
-    "excerpt": "SAN FRANCISCO, Dec 10 — Embattled Nvidia chief Jensen Huang forfeited US$189 million (RM780 million) in unvested stock a...",
-    "tickers": []
-  },
-  {
-    "title": "EC chairman checks final preparations in Sri Aman ahead of 13th Sarawak state election",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/ec-chairman-checks-final-preparations-in-sri-aman-ahead-of-13th-sarawak-state-election/246629",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T00:59:00.000Z",
-    "excerpt": "KUCHING, Dec 10 — The Election Commission (EC) yesterday inspected the readiness of several polling centres and Official...",
-    "tickers": []
-  },
-  {
-    "title": "More than 100,000 ECRL tickets sold, 30pc economy class discount still open",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/more-than-100000-ecrl-tickets-sold-30pc-economy-class-discount-still-open/246628",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-10T00:56:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 10 — A total of 111,000 East Coast Rail Link (ECRL) passenger service tickets have been sold within fo...",
-    "tickers": []
-  },
-  {
-    "title": "Singapore envoy to Malaysia testifies in KL court over clinic robbery that left him injured",
-    "url": "https://www.channelnewsasia.com/asia/singapore-envoy-malaysia-vanu-gopala-menon-clinic-robbery-testify-court-6660256",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-10T00:41:00.000Z",
-    "excerpt": "Mr Vanu Gopala Menon told the court he was testifying voluntarily, as he could not be compelled to give evidence under the Vienna Convention on Diplomatic Relations.",
-    "tickers": []
-  },
-  {
-    "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-    "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T23:56:21.000Z",
-    "excerpt": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
-    "tickers": []
-  },
-  {
-    "title": "Hong Kong Follows Fed With Rate Hike, Testing Property Rebound",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-09T23:48:38.000Z",
-    "excerpt": "The Hong Kong Monetary Authority followed the US Federal Reserve in raising interest rates for the second time in three months, a move that adds pressure on banks and a property market recovery.",
-    "tickers": []
-  },
-  {
-    "title": "PKF accounting firms in US and UK in advanced talks to merge",
-    "url": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T23:41:30.000Z",
-    "excerpt": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
-    "tickers": []
-  },
-  {
-    "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-09T23:33:11.000Z",
-    "excerpt": "Gold declined — giving up a 2% gain on Wednesday — as investors weighed strong signals from the Federal Reserve for more interest-rate hikes next year.",
-    "tickers": []
-  },
-  {
-    "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-09T23:05:36.000Z",
-    "excerpt": "Stocks fluctuated as traders debated the implications of the Federal Reserve’s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes may undermine economic growth. Bonds rose.",
-    "tickers": []
-  },
-  {
-    "title": "Latest Oil Market News and Analysis for Dec. 10",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-09T23:02:18.000Z",
-    "excerpt": "Oil held a decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
-    "tickers": []
-  },
-  {
-    "title": "Can China remain competitive in AI without the world’s most advanced chips?",
-    "url": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T22:00:00.000Z",
-    "excerpt": "US chip curbs could set back China&#039;s efforts to develop cutting-edge AI models, but analysts say Beijing’s ability to make AI applications cheaper and more efficient to run could help it remain commercially competitive.",
-    "tickers": []
-  },
-  {
-    "title": "JBS, National Beef Probed as US Aims at Foreign Meatpackers",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-09T20:59:55.000Z",
-    "excerpt": "The US Department of Agriculture is investigating Brazilian-owned meatpackers JBS NV and National Beef Inc. in the Trump administration’s latest move targeting the industry for high beef prices.",
-    "tickers": []
-  },
-  {
-    "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
-    "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T20:46:57.000Z",
-    "excerpt": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
-    "tickers": []
-  },
-  {
-    "title": "Hargreaves Lansdown client data obtained in cyber attack",
-    "url": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T18:29:35.000Z",
-    "excerpt": "Investment platform says customers’ money and investments have not been compromised",
-    "tickers": []
-  },
-  {
-    "title": "US stocks waver ahead of Fed decision",
-    "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T17:22:42.000Z",
-    "excerpt": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report ",
-    "tickers": []
-  },
-  {
-    "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO  ",
-    "url": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T14:26:06.000Z",
-    "excerpt": "Move comes with shake-up of executive pay structure using all-or-nothing milestones",
-    "tickers": []
-  },
-  {
-    "title": "Cinven tries a high-stakes way to beat the private equity cash drought",
-    "url": "https://www.ft.com/content/2268b715-b715-41a8-9d78-bce3e77811af?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T13:19:41.000Z",
-    "excerpt": "Stake sale could signal confidence in firm’s long-term prospects, but if buyer only invests at a low valuation, it could have the reverse effect",
-    "tickers": []
-  },
-  {
-    "title": "Melrose in talks over £8.8bn private equity takeover ",
-    "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T12:45:53.000Z",
-    "excerpt": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain ",
-    "tickers": []
-  },
-  {
-    "title": "China executes former official in US$330 million corruption case",
-    "url": "https://www.channelnewsasia.com/east-asia/china-executes-former-official-yang-youlin-corruption-6652691",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T11:06:00.000Z",
-    "excerpt": "Yang Youlin, a former official in the eastern Chinese city of Nanjing, took advantage of his position to embezzle millions in public funds between 1993 and 2023, says China&#039;s top court.",
-    "tickers": []
-  },
-  {
-    "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
-    "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T10:53:45.000Z",
-    "excerpt": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
-    "tickers": []
-  },
-  {
-    "title": "Ringgit closes higher against US dollar ahead of Fed decision",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-closes-higher-against-us-dollar-ahead-of-fed-decision/246614",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T10:50:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 9 — The ringgit ended higher against the US dollar on Wednesday as market participants awaited the out...",
-    "tickers": []
-  },
-  {
-    "title": "Indonesia steps up security in riot-hit Papua ahead of further protests",
-    "url": "https://www.channelnewsasia.com/asia/indonesia-papua-riots-security-6651251",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T10:43:11.000Z",
-    "excerpt": "Protests turned into the deadliest unrest in years last week in restive Papua,&amp;nbsp;killing 62 people and displacing thousands.",
-    "tickers": []
-  },
-  {
-    "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
-    "url": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T10:14:24.000Z",
-    "excerpt": "Exemptions will make city’s levy for fund managers one of lowest globally",
-    "tickers": []
-  },
-  {
-    "title": "Vietnam seeks to broaden defence ties, reduce reliance on Russian arms",
-    "url": "https://www.channelnewsasia.com/asia/vietnam-defence-expo-russian-arms-6645411",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T09:52:00.000Z",
-    "excerpt": "From South Korean artillery to Indian cruise missiles, Vietnam is turning to a wider range of weapons suppliers while seeking to develop its own defence industry. Its latest international defence exhibition in Hanoi comes amid this push.",
-    "tickers": []
-  },
-  {
-    "title": "Indonesia can raise life expectancy to Malaysian levels within five years, health minister says",
-    "url": "https://www.channelnewsasia.com/asia/indonesia-malaysia-life-expectancy-health-reforms-minister-budi-gunadi-sadikin-6642421",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T09:02:59.000Z",
-    "excerpt": "Boosting Indonesia&#039;s life expectancy from 74 to 76 years is a goal of ongoing healthcare reforms, Health Minister Budi Gunadi Sadikin told CNA.",
-    "tickers": []
-  },
-  {
-    "title": "Airline system problems disrupt flights and check-ins at Japan, Hong Kong airports",
-    "url": "https://www.channelnewsasia.com/asia/japan-hong-kong-airports-flights-delay-cancellations-system-malfunction-6649331",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T08:46:00.000Z",
-    "excerpt": "Nearly 15,000 Japan Airlines passengers were affected by cancellations, while travellers at Hong Kong airport faced longer check-in times after a separate reported system disruption.",
-    "tickers": []
-  },
-  {
-    "title": "Global markets slip as Fed rate decision looms and tech jitters mount",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/global-markets-slip-as-fed-rate-decision-looms-and-tech-jitters-mount/246584",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T08:34:00.000Z",
-    "excerpt": "HONG KONG, Dec 9 — Stocks fell Wednesday as investors jockeyed for position ahead of the Federal Reserve’s policy meetin...",
-    "tickers": []
-  },
-  {
-    "title": "North Korea fires multiple ballistic missiles: Seoul",
-    "url": "https://www.channelnewsasia.com/east-asia/north-korea-fire-missiles-seoul-6648371",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T08:31:00.000Z",
-    "excerpt": "North Korea fired multiple short-range ballistic missiles into the East Sea, prompting an emergency security meeting in Seoul.",
-    "tickers": []
-  },
-  {
-    "title": "Australian Coal Magnate Latimore Wins Race for Whyalla Plant",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/australian-coal-magnate-latimore-wins-bid-for-whyalla-steelworks",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-09T08:29:20.000Z",
-    "excerpt": "M Resources, the company founded by coal magnate Matt Latimore, has been named as the preferred bidder for the Whyalla steelworks in South Australia, beating Indian rival Jindal Steel Ltd.",
-    "tickers": []
-  },
-  {
-    "title": "Not the kind of ‘Wrapped’ employees wanted: Spotify slashes 5pc of global staff",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/not-the-kind-of-wrapped-employees-wanted-spotify-slashes-5pc-of-global-staff/246578",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T08:06:00.000Z",
-    "excerpt": "STOCKHOLM, Dec 9 — Music streaming giant Spotify said Wednesday that it would reduce its number of employees by five per...",
-    "tickers": []
-  },
-  {
-    "title": "Palm oil shipment papers at odds: Certificates of Origin say refined, bill of lading says crude",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/palm-oil-shipment-papers-at-odds-certificates-of-origin-say-refined-bill-of-lading-says-crude/246566",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T07:06:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 9 — Four Certificates of Origin (COOs) for a palm oil shipment describe the cargo as refined palm olei...",
-    "tickers": []
-  },
-  {
-    "title": "South Korea approves abortion pill seven years after landmark ruling against ban",
-    "url": "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T06:51:00.000Z",
-    "excerpt": "Until 2019, South Korea was one of a handful of industrialised nations that broadly criminalised abortion, except in cases of rape, incest or when the mother&#039;s health was in jeopardy.",
-    "tickers": []
-  },
-  {
-    "title": "Malaysian court allows landmark deforestation case to proceed",
-    "url": "https://www.channelnewsasia.com/asia/malaysian-court-landmark-deforestation-case-proceed-6645636",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T06:30:27.000Z",
-    "excerpt": "Malaysia&#039;s government is opposing the case on the grounds that forestry is a matter of public policy beyond the court&#039;s jurisdiction.",
-    "tickers": []
-  },
-  {
-    "title": "Does the Federal Reserve need a bigger balance sheet?",
-    "url": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-09T06:30:03.000Z",
-    "excerpt": "Plus, how not to shrink it",
-    "tickers": []
-  },
-  {
-    "title": "Nurses beyond borders",
-    "url": "https://www.channelnewsasia.com/interactive/nurses-beyond-borders/%2E",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-09T06:15:29.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Megaspeed spy scandal: US charges ‘CFO’ over illegal Nvidia shipments to Chinese military",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/megaspeed-spy-scandal-us-charges-cfo-over-illegal-nvidia-shipments-to-chinese-military/246520",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T02:07:00.000Z",
-    "excerpt": "NEW YORK, Dec 9 — The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordi...",
-    "tickers": []
-  },
-  {
-    "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T01:36:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 9 — The ringgit opened slightly higher against the US dollar on Wednesday, as sentiment remained cauti...",
-    "tickers": []
-  },
-  {
-    "title": "Claude AI code breaking: Anthropic prohibits cryptographic attacks amid NSA warnings",
-    "url": "https://www.malaymail.com/news/money/2026/12/09/claude-ai-code-breaking-anthropic-prohibits-cryptographic-attacks-amid-nsa-warnings/246506",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-09T01:07:00.000Z",
-    "excerpt": "SAN FRANCISCO, Dec 9 — Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit th...",
-    "tickers": []
-  },
-  {
-    "title": "Resettlement provides Penan with access to facilities, says Karim",
-    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/resettlement-provides-penan-with-access-to-facilities-says-karim",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:30:00.000Z",
-    "excerpt": "The GPS information chief dismisses objections from Western environmentalists and calls for federal authorities to be more flexible.",
-    "tickers": []
-  },
-  {
-    "title": "Penempatan semula beri masyarakat Penan akses pada kemudahan, kata Karim",
-    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/09/penempatan-semula-beri-masyarakat-penan-akses-pada-kemudahan-kata-karim",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:30:00.000Z",
-    "excerpt": "Ketua penerangan GPS tolak bantahan aktivis alam sekitar dari Barat dan gesa agensi persekutuan lebih fleksibel.",
-    "tickers": []
-  },
-  {
-    "title": "This Sarawak river fish can cost as much as a car",
-    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/09/this-sarawak-river-fish-can-cost-as-much-as-a-car",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:30:00.000Z",
-    "excerpt": "Prized for its delicate flesh, distinctive aroma and natural diet of forest fruits, the wild empurau commands extraordinary prices among discerning diners.",
-    "tickers": []
-  },
-  {
-    "title": "Proud Flick says Barca took ‘big step’ by beating Man City",
-    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/09/proud-flick-says-barca-took-big-step-by-beating-man-city",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:29:27.000Z",
-    "excerpt": "Hansi Flick hailed Barcelona's performance and mentality after the win, strengthening their bid to finish in the Champions League's top eight.",
-    "tickers": []
-  },
-  {
-    "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-08T23:26:45.000Z",
-    "excerpt": "Gold was steady ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
-    "tickers": []
-  },
-  {
-    "title": "Villa draw was one of PSG’s ‘worst matches’, says Enrique",
-    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/09/villa-draw-was-one-of-psg-s-worst-matches-says-luis-enrique",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:20:00.000Z",
-    "excerpt": "The French giants were on the brink of their first Champions League loss this season before Willian Pacho headed home a late equaliser.",
-    "tickers": []
-  },
-  {
-    "title": "‘Tax the rich’: NY’s leftist mayor Mamdani seeks US$8bil tax hike",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/09/tax-the-rich-ny-s-leftist-mayor-mamdani-seeks-us-8bil-tax-hike",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:19:28.000Z",
-    "excerpt": "The proposed increase on the city’s wealthiest residents and businesses to fund higher spending set Zohran Mamdani on a collision course with centrist Democrats.",
-    "tickers": []
-  },
-  {
-    "title": "Bayern must respond after ‘blow to the head’, says Kompany",
-    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/09/bayern-must-respond-after-blow-to-the-head-says-kompany",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-08T23:07:04.000Z",
-    "excerpt": "The 5-3 loss to Slavia Prague was Bayern's first home defeat in the group or league phase of the competition since 2013, a run of 40 matches. ",
     "tickers": []
   }
 ]
