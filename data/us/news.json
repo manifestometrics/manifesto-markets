@@ -1,5 +1,585 @@
 [
   {
+    "title": "Alex Pereira Knocks Sergei Pavlovich Cold In Statement Win",
+    "url": "https://www.forbes.com/sites/brianmazique/2026/12/12/alex-pereira-knocks-sergei-pavlovich-cold-in-statement-win/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-13T04:37:33.000Z",
+    "excerpt": "UFC 335 results: Alex Pereira knocked out Sergei Pavlovich in round two for his first heavyweight win. Full card results, reaction and what's next for Poatan.",
+    "tickers": []
+  },
+  {
+    "title": "The Trade Desk: Wall Street Is Betting On A 2025 Repeat",
+    "url": "https://seekingalpha.com/article/4977418-the-trade-desk-stock-wall-street-betting-on-2025-repeat?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T04:37:25.000Z",
+    "excerpt": "",
+    "tickers": [
+      "A"
+    ]
+  },
+  {
+    "title": "JETS: Why Plunging Oil, Strong Consumer Spending Is A Bullish Combo (Upgrade)",
+    "url": "https://seekingalpha.com/article/4977417-jets-why-plunging-oil-strong-consumer-spending-is-a-bullish-combo-upgrade?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T04:33:00.000Z",
+    "excerpt": "",
+    "tickers": [
+      "A"
+    ]
+  },
+  {
+    "title": "PAAA: Rate Hikes Are Giving Income Investors A Raise",
+    "url": "https://seekingalpha.com/article/4977416-paaa-rate-hikes-are-giving-income-investors-a-raise?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T04:31:31.000Z",
+    "excerpt": "",
+    "tickers": [
+      "A"
+    ]
+  },
+  {
+    "title": "CEF Weekly Review: Muni CEF Distributions Start To Reverse",
+    "url": "https://seekingalpha.com/article/4977415-cef-weekly-review-muni-cef-distributions-start-to-reverse?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T04:26:11.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Plunging Energy Prices Tame Inflation",
+    "url": "https://seekingalpha.com/article/4977420-plunging-energy-prices-tame-inflation?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T04:10:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "India Clears Parliament Expansion Law in Political Win for Modi",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-13T03:53:13.000Z",
+    "excerpt": "India has cleared the way to expand the lower house of Parliament by 50% and reserve a third of seats for women, handing Prime Minister Narendra Modi a major political victory.",
+    "tickers": []
+  },
+  {
+    "title": "Capital Southwest: Insufficient Dividend Coverage And Huge Premium (Downgrade)",
+    "url": "https://seekingalpha.com/article/4977414-capital-southwest-insufficient-dividend-coverage-and-huge-premium?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T03:45:40.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Air Canada: Lower Oil Prices Strengthen The Strong Buy Case",
+    "url": "https://seekingalpha.com/article/4977413-air-canada-lower-oil-prices-strengthen-the-strong-buy-case?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T03:38:48.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Docusign: An Undervalued AI-Driven Software Stock",
+    "url": "https://seekingalpha.com/article/4977411-docusign-an-undervalued-ai-driven-software-stock?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T03:21:03.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Netflix’s ‘In Waves’ Is Authentic, But Will Never Be Complete For AJ Dungo",
+    "url": "https://www.forbes.com/sites/laurasirikul/2026/12/12/netflixs-in-waves-is-authentic-but-will-never-be-complete-for-aj-dungo/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-13T03:17:17.000Z",
+    "excerpt": "'In Waves' author AJ Dungo and director Phuong Mai Nguyen talk about how they kept the story authentic, focusing on what was important: Hawaiian culture and Kristen.",
+    "tickers": []
+  },
+  {
+    "title": "Molson Coors: Not Turning The Corner Yet - Remains A Sell",
+    "url": "https://seekingalpha.com/article/4977410-molson-coors-stock-not-turning-corner-yet-remains-sell?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T03:15:07.000Z",
+    "excerpt": "",
+    "tickers": [
+      "A"
+    ]
+  },
+  {
+    "title": "FRP Holdings: The Land Is Valuable, But The Wait Still Costs Money",
+    "url": "https://seekingalpha.com/article/4977408-frp-holdings-the-land-is-valuable-but-the-wait-still-costs-money?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T02:59:30.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-13T02:54:44.000Z",
+    "excerpt": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.",
+    "tickers": []
+  },
+  {
+    "title": "Fair Isaac Corporation's Plunge Makes It Time For An Upgrade",
+    "url": "https://seekingalpha.com/article/4977407-fair-isaac-corporations-plunge-makes-it-time-for-an-upgrade?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-13T02:53:29.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-13T02:46:00.000Z",
+    "excerpt": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
+    "tickers": []
+  },
+  {
+    "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-13T02:00:00.000Z",
+    "excerpt": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.",
+    "tickers": []
+  },
+  {
+    "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-13T01:30:07.000Z",
+    "excerpt": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.",
+    "tickers": []
+  },
+  {
+    "title": "‘Dímelo En Secreto’ First Look: Prime Video Sets 2027 Premiere",
+    "url": "https://www.forbes.com/sites/veronicavillafane/2026/12/12/dmelo-en-secreto-first-look-prime-video-sets-2027-premiere/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-13T00:51:10.000Z",
+    "excerpt": "The streamer dropped a first look teaser and images of the sequel to Mercedes Ron's film &quot;Dímelo bajito,&quot; with Alicia Falcó, Fernando Lindez and Diego Vidales returning.",
+    "tickers": [
+      "D"
+    ]
+  },
+  {
+    "title": "Today’s Wordle #2003 Hints, Clues And Answer For Sunday, December 13",
+    "url": "https://www.forbes.com/sites/erikkain/2026/12/12/wordle-hints-clues-answer-sunday-december-13/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-13T00:17:51.000Z",
+    "excerpt": "Looking for help with today's New York Times Wordle? Here are some expert hints, clues and commentary to help you solve today's Wordle and sharpen your guessing game.",
+    "tickers": []
+  },
+  {
+    "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-13T00:00:00.000Z",
+    "excerpt": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of c",
+    "tickers": []
+  },
+  {
+    "title": "JD Vance warns against socialism, then demands companies share the wealth with workers and give them ownership stakes via stock",
+    "url": "https://fortune.com/2026/12/12/jd-vance-socialism-wealth-wages-workers-ownership-stakes-stock-trump-accounts/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T23:39:00.000Z",
+    "excerpt": "\"Make sure the executives aren't the only ones getting stock. Give ownership to the workers on the line, at the counter, to the guys driving the trucks.\" ",
+    "tickers": []
+  },
+  {
+    "title": "How Samba And OpenX Are Closing The Gaps In TV Advertising",
+    "url": "https://www.forbes.com/sites/rickellis/2026/12/12/how-samba-and-openx-are-closing-the-gaps-in-tv-advertising/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T23:23:39.000Z",
+    "excerpt": "For all the changes taking place in TV, one challenge remains stubbornly difficult for advertisers: making sure their messages reach the people they want to reach.",
+    "tickers": []
+  },
+  {
+    "title": "RTL Group S.A. (RGLXY) TF1 SA, M&#xE9;tropole T&#xE9;l&#xE9;vision S.A., - M&amp;A Call - Slideshow",
+    "url": "https://seekingalpha.com/article/4977406-rtl-group-s-a-rglxy-tf1-sa-metropole-television-s-a-m-and-a-call-slideshow?source=feed_all_articles",
+    "source": "Seeking Alpha — Stock Ideas",
+    "publishedAt": "2026-12-12T23:13:49.000Z",
+    "excerpt": "",
+    "tickers": [
+      "A",
+      "T",
+      "M",
+      "S"
+    ]
+  },
+  {
+    "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T23:00:00.000Z",
+    "excerpt": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
+    "tickers": []
+  },
+  {
+    "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T22:45:00.000Z",
+    "excerpt": "&#x201c;This is a luxury problem, I know, but I don&#x2019;t want to blow this opportunity.&#x201d;",
+    "tickers": []
+  },
+  {
+    "title": "I&#x2019;m giving my grandkids money when they turn 25 &#x2014; and the rest when I die. Is that a good plan?",
+    "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T22:30:00.000Z",
+    "excerpt": "&#x201c;I finally decided on two separate brokerage accounts.&#x201d;",
+    "tickers": []
+  },
+  {
+    "title": "Trump signs funding bill to avoid government shutdown",
+    "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T22:01:53.000Z",
+    "excerpt": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+    "tickers": []
+  },
+  {
+    "title": "A stock selloff is &#8216;a feature, not a bug&#8217; of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it",
+    "url": "https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T21:35:53.000Z",
+    "excerpt": "BofA pointed out that nominal consumer spending accelerated to an annual pace of 6.4%, but that's too high for the Fed's 2% inflation target.",
+    "tickers": [
+      "A"
+    ]
+  },
+  {
+    "title": "Getting ChatGPT And Other AI Chatbots To Be Emotionally Calm And Generate Level-Headed Responses",
+    "url": "https://www.forbes.com/sites/lanceeliot/2026/12/12/getting-chatgpt-and-other-ai-chatbots-to-be-emotionally-calm-and-generate-level-headed-responses/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T21:20:16.000Z",
+    "excerpt": "People don't realize they can control AI when it comes to AI generating emotionally laden responses. I explain how to accomplish this. An AI Insider analysis and scoop.",
+    "tickers": []
+  },
+  {
+    "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-12T20:45:47.000Z",
+    "excerpt": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
+    "tickers": []
+  },
+  {
+    "title": "The Electric Bill Says We’re Hypocrites. Can We Do Better In 2027?",
+    "url": "https://www.forbes.com/sites/walvanlierop/2026/12/12/the-electric-bill-says-were-hypocrites-can-we-do-better-in-2027/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T20:42:38.000Z",
+    "excerpt": "Will data center growth in 2027 continue, while driving up electric bills for households and small businesses, and further harming the environment?",
+    "tickers": []
+  },
+  {
+    "title": "NYT ‘Connections’ #1281 Hints And Answers For Sunday, December 13",
+    "url": "https://www.forbes.com/sites/erikkain/2026/12/12/nyt-connections-1281-hints-and-answers-for-sunday-december-13/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T20:34:58.000Z",
+    "excerpt": "Looking for today's NYT Connections hints? Some help and the answers for today's game are right here to help keep your streak alive.",
+    "tickers": [
+      "NYT"
+    ]
+  },
+  {
+    "title": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
+    "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T20:28:14.000Z",
+    "excerpt": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+    "tickers": []
+  },
+  {
+    "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
+    "url": "https://www.forbes.com/sites/blakeoestriecher/2026/12/12/wwe-wrestlepalooza-2026-results-hits-and-misses/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T20:27:01.000Z",
+    "excerpt": "WWE Wrestlepalooza 2026 featured some highs and lows from the likes of Kevin Owens, CM Punk and Seth Rollins in Perth.",
+    "tickers": []
+  },
+  {
+    "title": "Mao Shimada Is Undefeated — And Figure Skating’s New Gold Standard",
+    "url": "https://www.forbes.com/sites/carolineprice/2026/12/12/mao-shimada-is-undefeated---and-figure-skatings-new-gold-standard/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T20:12:18.000Z",
+    "excerpt": "The 18-year-old skater won the Grand Prix Final in her first senior season, leading a Japanese podium sweep and extending her winning streak midway through the season.",
+    "tickers": []
+  },
+  {
+    "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-12T20:00:00.000Z",
+    "excerpt": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
+    "tickers": []
+  },
+  {
+    "title": "Is The Lobster Salad A Leadership Lesson? Three Learnings From Nicky Hilton’s Comments",
+    "url": "https://www.forbes.com/sites/dougmelville/2026/12/12/is-the-lobster-salad-a-leadership-lesson-three-learnings-from-nicky-hiltons-comments/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T19:51:32.000Z",
+    "excerpt": "Your reputation is worth a lot more than the cost of bad generosity. Here are three tips all leaders can learn from lobster salad-gate.",
+    "tickers": [
+      "A"
+    ]
+  },
+  {
+    "title": "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T19:50:00.000Z",
+    "excerpt": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+    "tickers": []
+  },
+  {
+    "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+    "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T19:16:00.000Z",
+    "excerpt": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+    "tickers": []
+  },
+  {
+    "title": "&#8216;I don&#8217;t trust U.S. fiat currency&#8217; — Outgoing Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
+    "url": "https://fortune.com/2026/12/12/texas-gold-dollar-debasement-us-fiat-currency-debt-deficits-dedollarization/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T19:01:53.000Z",
+    "excerpt": "More than 133,000 troy ounces of pure gold arrived via five shipments carrying 334 bars.",
+    "tickers": [
+      "S",
+      "U"
+    ]
+  },
+  {
+    "title": "These investors didn&#x2019;t blink when their retirement accounts fell 30%",
+    "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T18:41:00.000Z",
+    "excerpt": "Lessons about whether to &#x201c;sell or stay&#x201d; as prices fall off a cliff.",
+    "tickers": []
+  },
+  {
+    "title": "Medicaid work-rule &#x2018;grace period&#x2019; allows millions to keep health insurance for now",
+    "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T18:28:00.000Z",
+    "excerpt": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+    "tickers": []
+  },
+  {
+    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+    "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T18:20:23.000Z",
+    "excerpt": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+    "tickers": []
+  },
+  {
+    "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T18:00:01.000Z",
+    "excerpt": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+    "tickers": []
+  },
+  {
+    "title": "I inherited my dad&#x2019;s Roth IRA five years ago. When did the clock start for me to empty it?",
+    "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T17:57:00.000Z",
+    "excerpt": "There are a few things to watch for when you are the beneficiary of a Roth.",
+    "tickers": []
+  },
+  {
+    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
+    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T17:45:00.000Z",
+    "excerpt": "&#x201c;My wife loves it and calls it her happy place.&#x201d;",
+    "tickers": []
+  },
+  {
+    "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio &#x2014; and it takes as little as 60 seconds",
+    "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+    "source": "MarketWatch — Top Stories",
+    "publishedAt": "2026-12-12T17:27:00.000Z",
+    "excerpt": "You can tiptoe into investing with just a few dollars &#x2014; but eventually you need a strategy for &#x201c;real wealth.&#x201d;",
+    "tickers": []
+  },
+  {
+    "title": "&#8216;I probably relate more to the millennials&#8217;: management is making Gen Z reevaluate things",
+    "url": "https://fortune.com/2026/12/12/gen-z-age-divide-older-gen-z-managers-millennials/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T17:18:15.000Z",
+    "excerpt": "\"I don’t think he can completely relate to what COVID-19 and some of the other things that happened during those years were like for us.\"",
+    "tickers": [
+      "Z"
+    ]
+  },
+  {
+    "title": "What Happens to Satoshi Nakamoto&#39;s $52B Bitcoin Stash? There Are 3 Options",
+    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64103002/what-happens-to-satoshi-nakamotos-52b-bitcoin-stash-there-are-3-options",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-12T17:00:06.000Z",
+    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Bitcoin&lt;/strong&gt; &lt;a data-ticker=&#34;BTC&#34; data-exchange=&#34;CRYPTO&#34; href=&#34;https://www.benzinga.com/quote/BTC-USD&#34; target=&#34;_blank&#34; class=&#34;ticker-",
+    "tickers": []
+  },
+  {
+    "title": "Blackpink’s Lisa Ties BTS Star Jung Kook’s Pop Radio Record",
+    "url": "https://www.forbes.com/sites/hughmcintyre/2026/12/12/blackpinks-lisa-ties-bts-star-jung-kooks-pop-radio-record/",
+    "source": "Forbes — Business",
+    "publishedAt": "2026-12-12T17:00:00.000Z",
+    "excerpt": "Blackpink’s Lisa ties BTS’s Jung Kook for the most Pop Airplay chart hits among K-pop soloists as “Tarantino” debuts at No. 40.",
+    "tickers": []
+  },
+  {
+    "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-12T16:51:04.000Z",
+    "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Wri",
+    "tickers": [
+      "G"
+    ]
+  },
+  {
+    "title": "The AI boom&#8217;s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
+    "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T16:49:00.000Z",
+    "excerpt": "\"The bottom line is that pricier financing through wider credit spreads may soon force a slowdown in AI capex.\"",
+    "tickers": []
+  },
+  {
+    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T16:28:45.000Z",
+    "excerpt": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+    "tickers": []
+  },
+  {
+    "title": "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T16:00:01.000Z",
+    "excerpt": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+    "tickers": []
+  },
+  {
+    "title": "Anduril CEO Says US Must Scale Up Weapons Production",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-12T15:50:16.000Z",
+    "excerpt": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also d",
+    "tickers": []
+  },
+  {
+    "title": "AI attacks hit jobless systems in at least 17 states this month — and repurposed security tools mean a break-in takes hours instead of months",
+    "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T15:25:56.000Z",
+    "excerpt": "The security firm Greynoise.io tracked more than 3 million attacks in the 90 days between Sept. 11 and Dec. 10, 2026, that may be attributable to AI.",
+    "tickers": []
+  },
+  {
+    "title": "New cars cost over $50,000 on average — but they&#8217;re still cheaper than they were in 1990",
+    "url": "https://fortune.com/2026/12/12/new-car-price-50000-weeks-of-pay-1990-insurance-maintenance/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T15:25:31.000Z",
+    "excerpt": "From 1990 to 2025, the cost of insuring a car increased by almost a factor of four, while inflation roughly doubled.",
+    "tickers": []
+  },
+  {
+    "title": "Nearly 70% of billionaires who signed the Giving Pledge since 2020 call giving a duty, up from 37% in 2010 — and none mention the tax breaks",
+    "url": "https://fortune.com/2026/12/12/giving-pledge-billionaires-moral-duty-tax-breaks/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T15:24:16.000Z",
+    "excerpt": "The total of more than 250 Giving Pledge signatories from over 30 countries represent 7%-8% of the world’s more than 3,000 billionaires.",
+    "tickers": []
+  },
+  {
+    "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-12T14:30:00.000Z",
+    "excerpt": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy.",
+    "tickers": []
+  },
+  {
+    "title": "Trump Media Bet The House On Bitcoin Just Before &#039;Holy Grail&#039; Nuke Merger Closes",
+    "url": "https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/",
+    "source": "Investor's Business Daily",
+    "publishedAt": "2026-12-12T13:18:08.000Z",
+    "excerpt": "Everything you want to know about DJT's nuclear fusion deal.\nThe post Trump Media Bet The House On Bitcoin Just Before &#039;Holy Grail&#039; Nuke Merger Closes appeared first on Investor&#039;s Business Daily.\n",
+    "tickers": []
+  },
+  {
+    "title": "Airbnb, GE, Hot Chip Play Lead 5 Stocks To Watch In Tough Market",
+    "url": "https://www.investors.com/news/airbnb-ge-lattice-semiconductor-caredx-unity-software/",
+    "source": "Investor's Business Daily",
+    "publishedAt": "2026-12-12T13:00:53.000Z",
+    "excerpt": "Airbnb, GE Aerospace and more are stocks to watch near buy points and showing relative strength. But market conditions are poor.\nThe post Airbnb, GE, Hot Chip Play Lead 5 Stocks To Watch In Tough Market appeared first on Investor&#039;s Bus",
+    "tickers": [
+      "GE"
+    ]
+  },
+  {
+    "title": "How This Biotech, Up 47% In 2026, Took On Chemo And Won",
+    "url": "https://www.investors.com/news/technology/beone-medicines-stock-brukinsa-mcl-treatment/",
+    "source": "Investor's Business Daily",
+    "publishedAt": "2026-12-12T13:00:30.000Z",
+    "excerpt": "BeOne Medicines said Saturday its blockbuster drug, Brukinsa, outperformed chemotherapy in patients with a rare form of lymphoma.\nThe post How This Biotech, Up 47% In 2026, Took On Chemo And Won appeared first on Investor&#039;s Business Da",
+    "tickers": []
+  },
+  {
+    "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+    "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T13:00:01.000Z",
+    "excerpt": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+    "tickers": []
+  },
+  {
+    "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
+    "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T12:00:01.000Z",
+    "excerpt": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+    "tickers": [
+      "S",
+      "U"
+    ]
+  },
+  {
+    "title": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
+    "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+    "source": "CNBC Top News",
+    "publishedAt": "2026-12-12T12:00:01.000Z",
+    "excerpt": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+    "tickers": []
+  },
+  {
+    "title": "Exclusive: Ex-tennis pro Megan Rose, the new boss of the first U.S. Rugby World Cup, wants rugby to be the anti-pay-to-play sport",
+    "url": "https://fortune.com/2026/12/12/megan-rose-rugby-world-cup-2031-usa/",
+    "source": "Fortune",
+    "publishedAt": "2026-12-12T11:39:00.000Z",
+    "excerpt": "In her first interview in the job, Rose talks NFL-season scheduling clashes, 27 bidding cities, and World Rugby's goal of a $1 billion-plus surplus from 2031.",
+    "tickers": [
+      "S",
+      "U"
+    ]
+  },
+  {
+    "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-12T07:04:45.000Z",
+    "excerpt": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 peop",
+    "tickers": []
+  },
+  {
     "title": "Cheniere Energy Partners: A Good LNG Expansion, But At A Fair Price",
     "url": "https://seekingalpha.com/article/4977298-cheniere-energy-partners-a-good-lng-expansion-but-at-a-fair-price?source=feed_all_articles",
     "source": "Seeking Alpha — Stock Ideas",
@@ -102,612 +682,6 @@
     "excerpt": "",
     "tickers": [
       "NOW"
-    ]
-  },
-  {
-    "title": "Blue Owl Capital Corporation:&#xA0; A 24% Discount Speaks Volumes About Direct Lending",
-    "url": "https://seekingalpha.com/article/4977290-blue-owl-capital-corporation-a-24-percent-discount-speaks-volumes-about-direct-lending?source=feed_all_articles",
-    "source": "Seeking Alpha — Stock Ideas",
-    "publishedAt": "2026-12-12T05:18:34.000Z",
-    "excerpt": "",
-    "tickers": [
-      "A"
-    ]
-  },
-  {
-    "title": "Kalshi’s Peer-To-Peer Model Is No Safe Harbor Under New York Gambling Law",
-    "url": "https://www.forbes.com/sites/danielwallach/2026/12/12/kalshis-peer-to-peer-model-is-no-safe-harbor-under-new-york-gambling-law/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T05:06:12.000Z",
-    "excerpt": "Kalshi’s argument that its peer-to-peer sports event contracts are not gambling runs counter to New York’s statutory framework and nearly 130 years of judicial precedent recognizing that gambling can occur without a bookmaker or a house.",
-    "tickers": []
-  },
-  {
-    "title": "NFL Week 14 Sunday Night Football Best Player Props—Packers Vs. Bills",
-    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/11/nfl-week-14-sunday-night-football-best-player-props-packers-vs-bills/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T04:55:50.000Z",
-    "excerpt": "Check out a compelling receiving over from the Green Bay Packers and a tasty rushing over from the Buffalo Bills on Sunday Night Football in NFL Week 14.",
-    "tickers": []
-  },
-  {
-    "title": "Democrats Cave, Fund The Iran War For Another 100 Days",
-    "url": "https://www.forbes.com/sites/juliagledhill/2026/12/11/democrats-cave-fund-the-iran-war-for-another-100-days/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T04:38:55.000Z",
-    "excerpt": "Senate Democrats voted for a stopgap funding bill without an Iran war funding restriction. Now, they own this war too.",
-    "tickers": []
-  },
-  {
-    "title": "China Orders State Firms to Back Property, Push Reforms",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-12T03:33:19.000Z",
-    "excerpt": "China urged its state-owned companies to help create a new model for property development as part of reforms to revive the crisis-stricken industry.",
-    "tickers": []
-  },
-  {
-    "title": "Anthony Joshua Outclassed Tyson Fury, Ignore The Terrible Scorecard And The Casuals",
-    "url": "https://www.forbes.com/sites/brianmazique/2026/12/11/anthony-joshua-outclassed-tyson-fury-ignore-the-terrible-scorecard-and-the-casuals/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T03:17:51.000Z",
-    "excerpt": "Joshua beat Fury by majority decision (116-112, 116-112, 114-114) in Cardiff on Netflix. Full results, scorecards and reaction to the 114-114 card.",
-    "tickers": []
-  },
-  {
-    "title": "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
-    "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-12T02:30:00.000Z",
-    "excerpt": "&#x201c;He was with a man in a black suit, asking her to sign a document.&#x201d;",
-    "tickers": []
-  },
-  {
-    "title": "Today’s Wordle #2002 Hints, Clues And Answer For Saturday, December 12",
-    "url": "https://www.forbes.com/sites/erikkain/2026/12/11/wordle-hints-clues-answer-saturday-december-12/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T02:19:32.000Z",
-    "excerpt": "Looking for help with today's New York Times Wordle? Here are some expert hints, clues and commentary to help you solve today's Wordle and sharpen your guessing game.",
-    "tickers": []
-  },
-  {
-    "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-12T02:05:02.000Z",
-    "excerpt": "The government funding bill will extend funding at current levels through March 2027.",
-    "tickers": []
-  },
-  {
-    "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-12T02:01:00.000Z",
-    "excerpt": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
-    "tickers": []
-  },
-  {
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
-    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-12T01:31:00.000Z",
-    "excerpt": "&#x201c;My wife loves it and calls it her happy place.&#x201d;",
-    "tickers": []
-  },
-  {
-    "title": "Deontay Wilder Got Destroyed By A 304-Pound Opponent In Cardiff, And It’s Time For The Bronze Bomber To Hang Up The Gloves",
-    "url": "https://www.forbes.com/sites/brianmazique/2026/12/11/deontay-wilder-got-destroyed-by-a-304-pound-opponent-in-cardiff-and-its-time-for-the-bronze-bomber-to-hang-up-the-gloves/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T01:30:18.000Z",
-    "excerpt": "Martin Bakole knocked out Deontay Wilder in round three in Cardiff on the Netflix Fury-Joshua card. Results, highlights and why it's time for Wilder to retire.",
-    "tickers": [
-      "A"
-    ]
-  },
-  {
-    "title": "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
-    "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-12T01:02:00.000Z",
-    "excerpt": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men&#x2019;s World Cup tournaments, according to reports. Some analysts wonder if that&#x2019;s too much.",
-    "tickers": [
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-12T00:48:35.000Z",
-    "excerpt": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
-    "tickers": []
-  },
-  {
-    "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-    "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-12T00:45:12.000Z",
-    "excerpt": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
-    "tickers": [
-      "A",
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "Exclusive: OpenAI will not reveal hardware device in 2026 as planned. CEO Sam Altman says leaks &#8216;could start to happen&#8217;",
-    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
-    "source": "Fortune",
-    "publishedAt": "2026-12-12T00:17:29.000Z",
-    "excerpt": "The delay in unveiling the highly anticipated gadget, created with the help of legendary ex-Apple designer Jony Ive, is curious since the design was thought to be finalized since at least July 2026. ",
-    "tickers": []
-  },
-  {
-    "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-12T00:12:49.000Z",
-    "excerpt": "This week, Big Law has never been more profitable, and yet firms keep collapsing because, as Yale professor John Morley argues, death spiral dynamics are built into the structure of partnerships. And, Democrats won Congress on affordability",
-    "tickers": []
-  },
-  {
-    "title": "For USA Coach Adam Krikorian A Gold Medal Mindset Comes First",
-    "url": "https://www.forbes.com/sites/timgenske/2026/12/11/for-usa-coach-adam-krikorian-a-gold-medal-mindset-comes-first/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T00:08:44.000Z",
-    "excerpt": "The head coach of the U.S. Women’s National Water Polo Team has helped establish an unprecedented standard of success, winning three gold medals in a row.",
-    "tickers": [
-      "A",
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "There’s Only One Way To Stream ‘A Charlie Brown Christmas’—And It’s Free This Weekend",
-    "url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/theres-only-one-way-to-stream-a-charlie-brown-christmas-and-its-free-this-weekend/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-12T00:00:00.000Z",
-    "excerpt": "Fans of “A Charlie Brown Christmas” have just two days to stream the beloved holiday special for free this season. Here’s when and where to watch it.",
-    "tickers": [
-      "A"
-    ]
-  },
-  {
-    "title": "Shopify, GE Among 13 Lucky Names Joining Best Stock Lists",
-    "url": "https://www.investors.com/research/shopify-ge-among-13-joining-best-stock-lists/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T23:51:27.000Z",
-    "excerpt": "IBD's top-performing stock lists have just been updated. See which stocks got added – and which got cut.\nThe post Shopify, GE Among 13 Lucky Names Joining Best Stock Lists appeared first on Investor&#039;s Business Daily.\n",
-    "tickers": [
-      "GE"
-    ]
-  },
-  {
-    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-    "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T23:39:15.000Z",
-    "excerpt": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-    "tickers": [
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T23:36:40.000Z",
-    "excerpt": "Buyers of a commercial mortgage backed security tied to New York’s largest mall suffered a 100% loss on their investment, marking an unprecedented blow for the asset class.",
-    "tickers": []
-  },
-  {
-    "title": "New Poll Has Very Bad News For President Donald Trump",
-    "url": "https://www.forbes.com/sites/forbestv/2026/12/11/new-poll-has-very-bad-news-for-president-donald-trump/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-11T23:25:55.000Z",
-    "excerpt": "On “Forbes Newsroom,” Matt Taglia, senior director of Emerson College Polling, spoke about President Trump's record-low approval rating.",
-    "tickers": []
-  },
-  {
-    "title": "These Are The Questions That Must Be Answered After ‘Missing’ Epstein Files Report: Expert",
-    "url": "https://www.forbes.com/sites/forbestv/2026/12/11/these-are-the-questions-that-must-be-answered-after-missing-epstein-files-report-expert/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-11T23:13:58.000Z",
-    "excerpt": "On &quot;Forbes Newsroom,&quot; Barry Levine, author of &quot;The Spider,&quot; gave his take on The New York Times report on &quot;missing&quot; Epstein Files.",
-    "tickers": []
-  },
-  {
-    "title": "‘Huge Spike In Transit Crime Since This Mayor Came Into Office’: Top NYC Republican Reacts To Jacky Liang Killing",
-    "url": "https://www.forbes.com/sites/forbestv/2026/12/11/huge-spike-in-transit-crime-since-this-mayor-came-into-office-top-nyc-republican-reacts-to-jacky-liang-killing/",
-    "source": "Forbes — Business",
-    "publishedAt": "2026-12-11T23:03:13.000Z",
-    "excerpt": "On “Forbes Newsroom,” David Carr, Republican Minority Leader of the New York City Council, shared his reaction to the subway killing of Jie Cai “Jacky” Liang.",
-    "tickers": []
-  },
-  {
-    "title": "Stock Market Fights Back But Ends Week Lower; Lutnick Testimony, Retail Sales Loom",
-    "url": "https://www.investors.com/market-trend/the-big-picture/stock-market-fights-back-dow-jones-nasdaq-howard-lutnick-testimony-retail-sales/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T22:39:14.000Z",
-    "excerpt": "The stock market, including the Dow Jones index, ended a painful week lower. Testimony from Commerce Secretary Howard Lutnick is now due.\nThe post Stock Market Fights Back But Ends Week Lower; Lutnick Testimony, Retail Sales Loom appeared f",
-    "tickers": []
-  },
-  {
-    "title": "19 stocks that were up at least 5% as the S&amp;P 500 sank this week",
-    "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-11T22:33:00.000Z",
-    "excerpt": "Stocks bucking the week&#x2019;s downward trend included Meta Platforms, Broadcom and Coinbase.",
-    "tickers": [
-      "P",
-      "S"
-    ]
-  },
-  {
-    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-    "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T22:29:18.000Z",
-    "excerpt": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
-    "tickers": []
-  },
-  {
-    "title": "Nvidia is changing the way it supplies its new chips. Here&#x2019;s what that could mean for revenue.",
-    "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-11T22:27:00.000Z",
-    "excerpt": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a &#x201c;modest&#x201d; hit for fiscal year 2028.",
-    "tickers": []
-  },
-  {
-    "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T22:24:33.000Z",
-    "excerpt": "Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade to $19.3 billion while in",
-    "tickers": []
-  },
-  {
-    "title": "Principal Financial&#x2019;s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-    "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-11T22:23:00.000Z",
-    "excerpt": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
-    "tickers": [
-      "A",
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "Inside Nike’s Basketball Strategy With Karie Conner",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T22:12:24.000Z",
-    "excerpt": "Karie Conner, VP and GM of Global Basketball at Nike, sat down with Bloomberg’s Romaine Bostick to discuss the company’s strategy around the sport, its China market and how it plans to stay ahead. (Source: Bloomberg)",
-    "tickers": [
-      "GM"
-    ]
-  },
-  {
-    "title": "The 5 most-traded S&amp;P 500 stocks during overnight hours since 23/5 trading began",
-    "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-11T22:08:00.000Z",
-    "excerpt": "While some S&amp;P 500 stocks saw increased volumes during the new &#x2018;overnight&#x2019; session, most of the investors who traded were based in Asia.",
-    "tickers": [
-      "P",
-      "S"
-    ]
-  },
-  {
-    "title": "Missed The Pop But Dodged The Chop On Eli Lilly",
-    "url": "https://www.investors.com/research/swing-trading/missed-the-pop-but-dodged-the-chop-on-eli-lilly/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T22:02:47.000Z",
-    "excerpt": "An early entry gave us a healthy gain before earnings. We missed the earnings pop of 6.6%, but also avoided the chop after.\nThe post Missed The Pop But Dodged The Chop On Eli Lilly appeared first on Investor&#039;s Business Daily.\n",
-    "tickers": []
-  },
-  {
-    "title": "Inside Trump’s White House as Covid-19 Took Hold",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T22:01:59.000Z",
-    "excerpt": "Newly released presidential records obtained by FOIA Files show photos of President Donald Trump meeting cabinet officials the day Covid-19 was declared a global pandemic, and images from his 2017 Saudi Arabia visit. Jason Leopold, Bloomber",
-    "tickers": []
-  },
-  {
-    "title": "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
-    "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-11T22:00:00.000Z",
-    "excerpt": "&#x201c;We tried emailing his uncle to ask why we didn&#x2019;t get our money, but he won&#x2019;t call or email us back.&#x201d;",
-    "tickers": []
-  },
-  {
-    "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T21:58:25.000Z",
-    "excerpt": "The Securities and Exchange Commission proposed overhauling reporting rules for short sellers and related lending, taking another step to ease regulatory requirements under Chairman Paul Atkins.",
-    "tickers": []
-  },
-  {
-    "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T21:51:14.000Z",
-    "excerpt": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.\nThe post Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due appeared first on Inves",
-    "tickers": []
-  },
-  {
-    "title": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-    "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T21:43:24.000Z",
-    "excerpt": "The agency first cleared Foundayo for weight management in April.",
-    "tickers": []
-  },
-  {
-    "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-    "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T21:42:31.000Z",
-    "excerpt": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-    "tickers": []
-  },
-  {
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T21:41:41.000Z",
-    "excerpt": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-    "tickers": []
-  },
-  {
-    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-    "source": "MarketWatch — Top Stories",
-    "publishedAt": "2026-12-11T21:41:00.000Z",
-    "excerpt": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years &#x2014; suggesting the rate peaked",
-    "tickers": []
-  },
-  {
-    "title": "Crypto&#39;s New Gold Rush: Nvidia, Micron Fuel a $1.1 Trillion Trading Boom",
-    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64099052/cryptos-new-gold-rush-nvidia-micron-fuel-a-1-1-trillion-trading-boom",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T21:30:06.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;Perpetual futures tied to stocks, ETFs and commodities traded $1.1 trillion on crypto exchanges in November, according to a new Glassnode study.&lt;/p&gt;\n\n\n\n&lt;p class=&#34;wp-block-paragraph&#3",
-    "tickers": []
-  },
-  {
-    "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T21:25:41.000Z",
-    "excerpt": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Vonnie Quinn, Hema Parmar, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
-    "tickers": [
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January",
-    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64098549/coinbase-100-of-stored-bitcoin-to-be-quantum-resistant-by-mid-january",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T21:10:06.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Coinbase Global Inc.&lt;/strong&gt; &lt;a data-ticker=&#34;COIN&#34; data-exchange=&#34;NASDAQ&#34; href=&#34;https://www.benzinga.com/quote/COIN&#34; target=&#34;_blank&#34; class=&",
-    "tickers": [
-      "COIN"
-    ]
-  },
-  {
-    "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-11T20:57:33.000Z",
-    "excerpt": "Distressed-debt investors who bet on Merlin Entertainments just a few months ago are already reaping a sizable windfall.",
-    "tickers": []
-  },
-  {
-    "title": "Younger Americans are expected to account for half of all holiday sales, as Gen Zers enter their ‘spending years’ and drive a 51% jump",
-    "url": "https://fortune.com/2026/12/11/younger-americans-half-holiday-sales-gen-z-spending-years-51/",
-    "source": "Fortune",
-    "publishedAt": "2026-12-11T20:55:16.000Z",
-    "excerpt": "While younger generations increase their spending projections, older generations are pulling back.",
-    "tickers": []
-  },
-  {
-    "title": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
-    "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64095962/airline-etfs-take-off-as-oil-prices-crash-can-jets-sustain-its-rally-in-2027",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T20:28:05.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;Airline stocks are suddenly back in the fast lane. A sharp decline in crude oil prices on Friday sent major US carriers soaring, giving investors fresh reasons to revisit an industry that has stru",
-    "tickers": [
-      "A"
-    ]
-  },
-  {
-    "title": "Visa, Top Picks For 2027 With Upside To 56% — And What We Think",
-    "url": "https://www.investors.com/news/visa-stock-financial-top-picks-2027-affirm-block-cof-bofa/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T20:24:26.000Z",
-    "excerpt": "Bank of America named its top financial picks for 2027, all tied to payments. And here's what we make of them.\nThe post Visa, Top Picks For 2027 With Upside To 56% — And What We Think appeared first on Investor&#039;s Business Daily.\n",
-    "tickers": []
-  },
-  {
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T20:23:20.000Z",
-    "excerpt": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-    "tickers": [
-      "A",
-      "S",
-      "U"
-    ]
-  },
-  {
-    "title": "IPO Stock Of The Week: Defense Leader Arxis Rebounds From Critical Support Level",
-    "url": "https://www.investors.com/stock-lists/ipo-analysis/arxis-stock-arxs-defense-aerospace-markets-ipo/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T20:17:52.000Z",
-    "excerpt": "Aerospace and defense leader Arxis stock is rebounding from a key support level Friday, moving closer to a new buy point.\nThe post IPO Stock Of The Week: Defense Leader Arxis Rebounds From Critical Support Level appeared first on Investor&#",
-    "tickers": []
-  },
-  {
-    "title": "Will Bitcoin Retest $40,000? 2018 Bear Market Echoes Say &#39;Maybe&#39;",
-    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64095045/will-bitcoin-retest-40000-2018-bear-market-echoes-say-maybe",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T20:11:05.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Bitcoin&lt;/strong&gt; &lt;a data-ticker=&#34;BTC&#34; data-exchange=&#34;CRYPTO&#34; href=&#34;https://www.benzinga.com/quote/BTC-USD&#34; target=&#34;_blank&#34; class=&#34;ticker-",
-    "tickers": []
-  },
-  {
-    "title": "IBD Live Q&#038;A, Stock Lists, Transcript For Friday, Dec. 11, 2026",
-    "url": "https://www.investors.com/research/ibd-live-qa/ibd-live-qa-stock-lists-tickerspltrpanwmumuandtqqqxbilqdalqxbi-transcript-for-friday-dec-11-2026/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T20:01:02.000Z",
-    "excerpt": "Welcome to IBD Live! This list of FAQs and useful links will speed your learning curve. The Ready List contains top stocks that meet our fundamental and technical screening criteria... Read More\nThe post IBD Live Q&#038;A, Stock Lists, Tran",
-    "tickers": [
-      "A",
-      "Q"
-    ]
-  },
-  {
-    "title": "Fed&apos;s Goolsbee worries that inflation is &apos;getting worse&apos;; Waller presses case for more hikes",
-    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T19:52:02.000Z",
-    "excerpt": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-    "tickers": []
-  },
-  {
-    "title": "Taco Bell Parent Recovers From Crisis As These 2 Airlines Top Buy Points",
-    "url": "https://www.investors.com/stock-lists/new-highs/taco-bell-yum-brands-airline-stocks-frontier-copa-airlines/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T19:24:40.000Z",
-    "excerpt": "Taco Bell's parent company pushes past a food-illness outbreak, with its stock at new highs. Airline stocks have also rallied. \nThe post Taco Bell Parent Recovers From Crisis As These 2 Airlines Top Buy Points appeared first on Investor&#03",
-    "tickers": []
-  },
-  {
-    "title": "Gold Stock Agnico Eagle Mines Holds Profit Prospects In A Short Strangle",
-    "url": "https://www.investors.com/research/options/gold-stock-agnico-eagle-mines-aem-options-commodities-markets-trading-strategy/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T19:24:01.000Z",
-    "excerpt": "Agnico Eagle Mines is showing high volatility. Consider an options trade that profits if shares move in a particular price range.  \nThe post Gold Stock Agnico Eagle Mines Holds Profit Prospects In A Short Strangle appeared first on Investor",
-    "tickers": [
-      "A"
-    ]
-  },
-  {
-    "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-    "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T19:18:54.000Z",
-    "excerpt": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.\nThe post Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck appeared first on Investor&#03",
-    "tickers": []
-  },
-  {
-    "title": "Nvidia Makes Changes To Block China&#039;s Access To Its AI Chips",
-    "url": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T19:07:04.000Z",
-    "excerpt": "Nvidia's plans to keep its AI processors away from China will mean added costs for the chipmaker. But Nvidia stock rose Friday.\nThe post Nvidia Makes Changes To Block China&#039;s Access To Its AI Chips appeared first on Investor&#039;s Bus",
-    "tickers": []
-  },
-  {
-    "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-    "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "source": "CNBC Top News",
-    "publishedAt": "2026-12-11T19:00:01.000Z",
-    "excerpt": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-    "tickers": []
-  },
-  {
-    "title": "OpenAI launches a new flagship model, GPT-6.3 Astra: ‘Clearly, there was stuff people didn’t like about 6.2,’ CEO Sam Altman says",
-    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-    "source": "Fortune",
-    "publishedAt": "2026-12-11T19:00:00.000Z",
-    "excerpt": "OpenAI’s new model promises advances in coding, visual design, and ability to collaborate.",
-    "tickers": []
-  },
-  {
-    "title": "Stock Of The Day GE Aerospace Surges. Analysts Tout These Markets.",
-    "url": "https://www.investors.com/research/ibd-stock-of-the-day/ge-aerospace-base-buy-point-defense-demand-commercial-outlook-ge-stock/",
-    "source": "Investor's Business Daily",
-    "publishedAt": "2026-12-11T18:57:31.000Z",
-    "excerpt": "GE Aerospace is Friday's IBD Stock Of The Day. Analysts highlight gains from defense spending growth, commercial demand.\nThe post Stock Of The Day GE Aerospace Surges. Analysts Tout These Markets. appeared first on Investor&#039;s Business ",
-    "tickers": [
-      "GE"
-    ]
-  },
-  {
-    "title": "How the AI trade combined the dynamics of both the 2000 and 2008 bubbles—and how we could still avoid a recession if it busts",
-    "url": "https://fortune.com/2026/12/11/ai-trade-2000-2008-bubbles-recession-nvidia-data-center-debt/",
-    "source": "Fortune",
-    "publishedAt": "2026-12-11T18:55:15.000Z",
-    "excerpt": "The AI trade is a stock bubble and a debt bubble at once. Which one breaks decides whether 2027 looks like 2001 or 2008.",
-    "tickers": []
-  },
-  {
-    "title": "Apple&#8217;s Siri settlement isn&#8217;t the only payout closing soon—here are 6 more big ones you might qualify for",
-    "url": "https://fortune.com/2026/12/11/apple-siri-settlement-class-action-equifax-goodrx-deere-realpage-roundup-bayer/",
-    "source": "Fortune",
-    "publishedAt": "2026-12-11T18:54:11.000Z",
-    "excerpt": "Apple's $250 million Siri deal closes Dec. 21, but renters, GoodRx users, farmers and Family Dollar shoppers also have money on the table.",
-    "tickers": []
-  },
-  {
-    "title": "Planet Labs Analyst Slashes Price Target Despite Solid Q3, Record Contract Win",
-    "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64090483/planet-labs-analyst-slashes-price-target-despite-solid-q3-record-contract-win",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T18:51:40.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Planet Labs PBC &lt;a data-ticker=&#34;PL&#34; data-exchange=&#34;NYSE&#34; href=&#34;https://www.benzinga.com/quote/PL&#34; target=&#34;_blank&#34; class=&#34;ticker-link&#34;&gt;(N",
-    "tickers": [
-      "PL"
-    ]
-  },
-  {
-    "title": "Elon Musk Debt Crisis Warning Reveals Why the Next AI ETF Winners May Not Be About Data Centers",
-    "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64089858/elon-musk-debt-crisis-warning-reveals-why-the-next-ai-etf-winners-may-not-be-about-data-centers",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T18:39:25.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Elon Musk&lt;/strong&gt; is betting $164 billion on expanding &lt;strong&gt;SpaceX&amp;#8217;s &lt;/strong&gt;&lt;a data-ticker=&#34;SPCX&#34; data-exchange=&#34;NASDAQ&#34; href=&#3",
-    "tickers": [
-      "SPCX"
-    ]
-  },
-  {
-    "title": "Robinhood Pulls In $9B as Crypto Trading Slumps, Prediction Markets Boom",
-    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64088796/robinhood-pulls-in-9b-as-crypto-trading-slumps-prediction-markets-boom",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T18:22:01.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Robinhood Markets&lt;/strong&gt; &lt;a data-ticker=&#34;HOOD&#34; data-exchange=&#34;NASDAQ&#34; href=&#34;https://www.benzinga.com/quote/HOOD&#34; target=&#34;_blank&#34; class=&#34",
-    "tickers": [
-      "HOOD"
-    ]
-  },
-  {
-    "title": "Why Is Affirm Stock Surging Friday?",
-    "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64088040/why-is-affirm-stock-surging-friday",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T18:10:01.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Affirm Holdings, Inc.&lt;/strong&gt; &lt;a target=&#34;_blank&#34; href=&#34;https://www.benzinga.com/quote/AFRM&#34; rel=&#34;noopener&#34;&gt;&lt;a href=&#34;https://www.benzinga.c",
-    "tickers": [
-      "AFRM"
-    ]
-  },
-  {
-    "title": "Why Is Coinbase Stock Falling Friday?",
-    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64087065/why-is-coinbase-stock-falling-friday",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-11T17:55:43.000Z",
-    "excerpt": "&lt;p class=&#34;wp-block-paragraph&#34;&gt;&lt;strong&gt;Coinbase Global Inc.&lt;/strong&gt; &lt;a href=&#34;https://www.benzinga.com/quote/COIN&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;(NASDAQ:COIN)&lt;/a&gt; stock is tradin",
-    "tickers": [
-      "COIN"
     ]
   }
 ]
