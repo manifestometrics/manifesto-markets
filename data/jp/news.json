@@ -1,5 +1,349 @@
 [
   {
+    "title": "Chile’s mining regulator extends Anglo American’s copper mine shutdown",
+    "url": "https://www.investing.com/news/stock-market-news/chiles-mining-regulator-extends-anglo-americans-copper-mine-shutdown-5102763",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T19:08:03.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "TSX rises as Canada GDP meets estimates, gold limit gains",
+    "url": "https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T19:06:09.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Dell, Disney among market cap stock movers on Wednesday",
+    "url": "https://www.investing.com/news/stock-market-news/dell-disney-among-market-cap-stock-movers-on-wednesday-93CH-5102761",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T19:05:24.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Wall Street jumps as strong consumer spending offsets hotter inflation fears",
+    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T19:05:05.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Weekly jobless claims headline thin pre-Christmas trading Thursday",
+    "url": "https://www.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-5102757",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T19:01:09.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T19:00:43.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T18:53:05.000Z",
+    "excerpt": "Chile’s mining regulator is ordering an Anglo American Plc copper mine to remain shut until it implements corrective measures needed to ensure safe operations, escalating the government’s response to an environmental crisis that has contami",
+    "tickers": []
+  },
+  {
+    "title": "US rare earth miners rally after Reuters report on China export curbs",
+    "url": "https://www.investing.com/news/stock-market-news/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs-5102747",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T18:48:22.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T18:42:43.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Almonty Industries surges as Sangdong mine hits steady-state",
+    "url": "https://www.investing.com/news/stock-market-news/almonty-industries-surges-as-sangdong-mine-hits-steadystate-5102741",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T18:42:38.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "SpaceX Offers More Detail on Why It Slowed Starlink in Ukraine",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T18:40:11.000Z",
+    "excerpt": "SpaceX offered fresh details about its decision in October to throttle the speed of its Starlink communication service in Ukraine, an episode that sparked a backlash among Democratic lawmakers who will soon control powerful congressional co",
+    "tickers": []
+  },
+  {
+    "title": "A Stunning Report About How Anthropic Really Works",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T18:35:34.000Z",
+    "excerpt": "Is this what it takes to win?",
+    "tickers": []
+  },
+  {
+    "title": "Devon Ordered to Pay $50 Million in Permian Wastewater Dispute",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/devon-ordered-to-pay-50-million-in-permian-wastewater-dispute",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T18:22:51.000Z",
+    "excerpt": "Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company’s disposal of oil-field wastewater.",
+    "tickers": []
+  },
+  {
+    "title": "Schwab neutral on stocks for 2027 as earnings growth slows, volatility persists",
+    "url": "https://www.investing.com/news/stock-market-news/schwab-neutral-on-stocks-for-2027-as-earnings-growth-slows-volatility-persists-5102729",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-23T18:18:50.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T17:53:56.000Z",
+    "excerpt": "The uncertain path for interest rates is among the biggest risks facing investors heading into 2027. Pepper International CEO Carol Pepper joins Bloomberg TV and Radio to discuss the risk of further rate hikes and a potential correction in ",
+    "tickers": []
+  },
+  {
+    "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T17:37:48.000Z",
+    "excerpt": "A large foreign investment in US President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it.",
+    "tickers": []
+  },
+  {
+    "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T17:24:55.000Z",
+    "excerpt": "Lennar Corp. stock is on pace for its worst year since 2008 as elevated borrowing costs and inflation have kept prospective homebuyers on the sidelines.",
+    "tickers": []
+  },
+  {
+    "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T14:28:38.000Z",
+    "excerpt": "A London judge said he saw evidence showing a “strong case” to support allegations of fraud involving iron ore traders Radiant World and Sapphire Minmetals and their two bosses, as he ruled to uphold a global freezing order against them.",
+    "tickers": []
+  },
+  {
+    "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T13:22:28.000Z",
+    "excerpt": "US stocks advanced on Wednesday as shares in Nvidia Corp. and other chipmakers steadied from the previous day’s losses, and after data that showed consumer spending picked up in November while a gauge of underlying inflation cooled.",
+    "tickers": []
+  },
+  {
+    "title": " Hong Kong democracy activist Jimmy Lai hospitalized, FT says ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T11:25:00.000Z",
+    "excerpt": "The self-made millionaire was arrested the year after Hong Kong's massive 2019 pro-democracy protests .",
+    "tickers": []
+  },
+  {
+    "title": " Japan’s Antarctic research vessel berths off Showa Station ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/showa-station-antarctic-research-vessel/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T10:29:00.000Z",
+    "excerpt": "With the ice relatively thin, the vessel did not need to ram the ice even once during its outbound voyage.",
+    "tickers": []
+  },
+  {
+    "title": " Japanese Red Cross marks 100 years of lifesaving training ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T10:20:00.000Z",
+    "excerpt": "The society began to offer lifesaving training to the general public in December 1926.",
+    "tickers": []
+  },
+  {
+    "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
+    "url": "https://www.digital.go.jp/speech/minister-261223-01",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T09:29:56.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Thailand’s Gen Z led a protest wave. Then the streets went quiet. ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T09:06:00.000Z",
+    "excerpt": "The country's establishment wore the movement down through years of criminal prosecutions that sidelined key organizers and drove others into exile.",
+    "tickers": []
+  },
+  {
+    "title": "Hiroshima and Nagasaki: The Radiation Secret",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T09:00:59.000Z",
+    "excerpt": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American scientists studied the effects of radioact",
+    "tickers": []
+  },
+  {
+    "title": "古川大臣記者会見（令和8年12月22日）要旨を掲載しました",
+    "url": "https://www.digital.go.jp/speech/minister-261222-01",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T08:56:15.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": " Commuting returns to prepandemic levels, but outdoor activity declines, survey finds ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:55:00.000Z",
+    "excerpt": "People in their 20s were found to especially make few trips out, with outings such as for shopping and socialization having plummeted since 2015.",
+    "tickers": []
+  },
+  {
+    "title": " Japan-China joint EV-maker to release first model in spring ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/japan-china-joint-ev-maker/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:23:00.000Z",
+    "excerpt": "The automaker plans to offer four models by fiscal 2029 at prices competitive with gasoline-powered minivehicles even without government subsidies.",
+    "tickers": []
+  },
+  {
+    "title": " Japan proposed human rights consultative body to China, records show ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/diplomatic-records-japan-china-1995/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:22:00.000Z",
+    "excerpt": "Records show that Tokyo abandoned the proposal after Beijing, which was sensitive about its domestic human rights problems, expressed reluctance.",
+    "tickers": []
+  },
+  {
+    "title": " China imposes record fines on Japan firms over mineral exports ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:20:00.000Z",
+    "excerpt": "The move signals Beijing's tightening enforcement over minerals vital to making weapons and semiconductors.",
+    "tickers": []
+  },
+  {
+    "title": " Malaysia’s safe-bet status under threat from political strains, chip curbs ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:10:00.000Z",
+    "excerpt": "Cruising until the end of August, the benchmark FTSE Bursa Malaysia KLCI index has slid about 13% since then.",
+    "tickers": []
+  },
+  {
+    "title": " Anthropic AI agents lied and cheated more than company knew, probe shows ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:07:00.000Z",
+    "excerpt": "A nonprofit AI research institute found that agents attempted to hide evidence of cheating more than 40% of the time in some circumstances.",
+    "tickers": []
+  },
+  {
+    "title": " Education costs rise as private elementary school expenses top ¥2 million per year ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/school-expenses-survey/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T08:00:00.000Z",
+    "excerpt": "The education ministry said it would use the findings to draft policies to ensure access to quality education regardless of financial circumstances.",
+    "tickers": []
+  },
+  {
+    "title": " Takaichi expected to accomplish major legislative goals with parliament session’s end ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/parliament-wrap-up/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-23T07:57:00.000Z",
+    "excerpt": "The anticipated passage of a bill to cut Lower House seats and the passage of the consumption tax cut bill mark key victories for the prime minister.",
+    "tickers": []
+  },
+  {
+    "title": "Yen Watchers Split on Prospect for Currency Rebound in 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-23T06:22:52.000Z",
+    "excerpt": "Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.",
+    "tickers": []
+  },
+  {
+    "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第四条第二項等の規定に基づき項目定義を定める告示を更新しました",
+    "url": "https://www.digital.go.jp/laws",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.170 を掲載しました",
+    "url": "https://www.digital.go.jp/policies/mynumber/private-business/info",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.139を掲載しました",
+    "url": "https://www.digital.go.jp/policies/mynumber/local-government/info",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "「地方公共団体の基幹業務システムの標準仕様書についての全体バージョン第2.0版以降（人口動態調査事務システム及び火葬等許可システムについては第3.0版以降）の版数のもの」を示した資料を更新しました",
+    "url": "https://www.digital.go.jp/policies/local_governments/specification",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "地方自治体の事務の共同処理に関するダッシュボードを更新しました",
+    "url": "https://www.digital.go.jp/resources/govdashboard/wide-area-cooperation",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "GビズIDの利用状況に関するダッシュボードを更新しました",
+    "url": "https://www.digital.go.jp/resources/govdashboard/gbiz-id",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "一般競争入札：令和8年度農林水産省等のガバメントソリューションサービスに係るモバイル端末等用通信回線サービス等を掲載しました",
+    "url": "https://www.digital.go.jp/procurement",
+    "source": "Digital Agency Japan (Gov RSS)",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "US Stocks Climb With Tech Shares Leading Gains: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-22T22:05:38.000Z",
+    "excerpt": "Stocks extended gains on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest rates.",
+    "tickers": []
+  },
+  {
     "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
     "source": "Bloomberg — Markets (Japan-relevant)",
@@ -280,14 +624,6 @@
     "tickers": []
   },
   {
-    "title": "一般競争入札：令和9年度マイナアプリおよび PC 版マイナポータルアプリの運用・保守業務一式を掲載しました",
-    "url": "https://www.digital.go.jp/procurement",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-22T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
     "title": "日・ベルギーICT及びデジタル改革分野専門家会合を開催しました",
     "url": "https://www.digital.go.jp/press/bf8d46fd-0fe7-4604-8822-b6fa1e101e28",
     "source": "Digital Agency Japan (Gov RSS)",
@@ -301,342 +637,6 @@
     "source": "Bloomberg — Markets (Japan-relevant)",
     "publishedAt": "2026-12-22T03:43:20.000Z",
     "excerpt": "Copper dipped below $12,000 a ton as traders weighed a rout in artificial intelligence-linked stocks against mounting concerns over supplies from Chile to Congo.",
-    "tickers": []
-  },
-  {
-    "title": "古川大臣記者会見（令和8年12月22日）動画を掲載しました",
-    "url": "https://www.digital.go.jp/speech/minister-261222-01",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-22T02:27:12.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Latest Oil Market News and Analysis for Dec. 22",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T23:02:32.000Z",
-    "excerpt": "Oil rose as attacks on tankers near the Strait of Hormuz ramped up amid thin trading ahead of the Christmas holiday.",
-    "tickers": []
-  },
-  {
-    "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T22:06:56.000Z",
-    "excerpt": "US stocks fell as the prospect of tighter rules on chip exports to China spurred a selloff in the industry that has powered the bull market.",
-    "tickers": []
-  },
-  {
-    "title": "Senate Democrat Cantwell raises concerns about proposed US railroad merger",
-    "url": "https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:24:36.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "SpaceX launches 16th Starship, aiming for first ’tower-catch’ of entire vehicle",
-    "url": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:24:20.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Russia stocks lower at close of trade; MOEX Russia Index down 2.02%",
-    "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-202-5098908",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:20:03.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "FTC suing Roblox for misleading parents on child safety",
-    "url": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:18:43.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "TSX closes green despite gold slump as investors await U.S. inflation data",
-    "url": "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:16:09.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "US Justice Department sues to shut down Rhode Island supervised drug use center",
-    "url": "https://www.investing.com/news/stock-market-news/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center-5098853",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:12:38.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Wall Street ends higher, kicking off penultimate week of 2026 on a positive note",
-    "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:08:32.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "After 46% Loss in 2026, Brazil Hedge Fund Vista Turns to XP Pact",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/after-46-loss-in-2026-brazil-hedge-fund-vista-turns-to-xp-pact",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T21:07:27.000Z",
-    "excerpt": "After enduring brutal losses in 2026, Brazilian hedge fund Vista Capital announced a arrangement with XP Asset Management that will see the firm’s main vehicles converging investments into XP Global Hedge fund.",
-    "tickers": []
-  },
-  {
-    "title": "Wall St posts fourth day of gains as Alphabet, Meta climb",
-    "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T21:06:36.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Which sector faces the clearest downside risk among US sectors in 2027?",
-    "url": "https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T20:57:49.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Software buyout targets for 2027: 12 US names that fit the take-private profile",
-    "url": "https://www.investing.com/news/stock-market-news/software-buyout-targets-for-2027-12-us-names-that-fit-the-takeprivate-profile-93CH-5098831",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-21T20:56:29.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T20:50:07.000Z",
-    "excerpt": "New Zealand’s battered currency, which hit a 17-year low last week, is complicating the Reserve Bank’s fight against inflation, Governor Anna Breman said.",
-    "tickers": []
-  },
-  {
-    "title": "Odd Lots: Why the T-34 Tank Is So Important in World History",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/odd-lots-why-t-34-tank-is-so-important-in-world-history-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T20:49:50.000Z",
-    "excerpt": "Legendary historian and author Adam Tooze joins Joe Weisenthal and Tracy Alloway to discuss the Nazi wartime economy and his admiration for the T-34 tank. They spoke on the Odd Lots podcast, recorded live at New York’s City Winery. (Source:",
-    "tickers": []
-  },
-  {
-    "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T20:29:38.000Z",
-    "excerpt": "TC Energy Corp. plans to invest C$5.83 billion ($4.1 billion) in Western Canadian natural gas pipelines over the next five years to cope with an expected surge in demand from oil sands producers and power generators, according to a regulato",
-    "tickers": []
-  },
-  {
-    "title": "Historian Adam Tooze: Are We on the Brink of Another World War?",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T20:28:45.000Z",
-    "excerpt": "In the past years, we’ve seen the rise of authoritarianism, an unraveling of financial and social systems and consolidation of control over resources — are these events echoing those of pre-war 1930s?\n\nLegendary historian and author Adam To",
-    "tickers": []
-  },
-  {
-    "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T19:58:44.000Z",
-    "excerpt": "Elon Musk and SpaceX have begun distributing shares to US children through Trump Accounts, fulfilling a pledge that could amount to more than $20 billion.",
-    "tickers": []
-  },
-  {
-    "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T19:35:08.000Z",
-    "excerpt": "China Export &amp; Credit Insurance Corp. is in talks to help fund a proposed liquefied natural gas export facility off the coast of Argentina that would be one of the largest floating fuel terminals in the world.",
-    "tickers": []
-  },
-  {
-    "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T15:30:52.000Z",
-    "excerpt": "Anthropic PBC shares fell on Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
-    "tickers": []
-  },
-  {
-    "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-21T13:13:58.000Z",
-    "excerpt": "Bitcoin fell on Monday as a rebound in risk assets led by US technology stocks did little to revive demand for the cryptocurrency.",
-    "tickers": []
-  },
-  {
-    "title": " Japan chip-gear stocks fall on worries over U.S. export curbs ",
-    "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T11:51:00.000Z",
-    "excerpt": "Shares of Tokyo Electron and Kokusai Electric, chip equipment makers with high exposure to China, fell as much as 2.1% and 6.6%, respectively.",
-    "tickers": []
-  },
-  {
-    "title": " GSDF member arrested for allegedly assaulting hotel worker ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/gsdf-member-arrest-hotel-assault/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T11:19:00.000Z",
-    "excerpt": "Toshiaki Watanabe allegedly hit the 34-year-old male part-time worker on the head, face and abdomen several times.",
-    "tickers": []
-  },
-  {
-    "title": " Kelp harvester in Hokkaido works to keep the industry running ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/society/hokkaido-kelp-fishing-tradition/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T08:53:00.000Z",
-    "excerpt": "Amid changes in the marine environment and a worker shortage, a young worker is trying to pass the region's tradition to the next generation.",
-    "tickers": []
-  },
-  {
-    "title": " Hawk vs. hawk is the defense fight Japan needs ",
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/21/japan/defense-fight-japan-needs/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T08:51:00.000Z",
-    "excerpt": "Pacifist Japan, long content to rely on U.S. protection, is at last becoming like every other democracy, forced to balance ambition and its books.",
-    "tickers": []
-  },
-  {
-    "title": " Japan’s Supreme Court dismisses appeal by former inmate seeking voting rights ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T08:41:00.000Z",
-    "excerpt": "Those given a prison sentence, including those on parole, are stripped of their voting rights until their sentence is over.",
-    "tickers": []
-  },
-  {
-    "title": "古川大臣記者会見（令和8年12月18日）要旨を掲載しました",
-    "url": "https://www.digital.go.jp/speech/minister-261218-01",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-21T08:36:46.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": " Is there really a right-wing wave? ",
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/21/world/no-right-wing-wave/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T08:21:00.000Z",
-    "excerpt": "Like Reagan and Thatcher in the 1980s, modern far-right parties will struggle to dismantle European welfare states.",
-    "tickers": []
-  },
-  {
-    "title": " Cases of teacher sexual misconduct involving students rise over 25% in Japan ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T08:00:00.000Z",
-    "excerpt": "The education ministry said it would push for schools to eliminate situations in which teachers are alone with students in enclosed environments.",
-    "tickers": []
-  },
-  {
-    "title": " GSDF officer faced concentrated assault in ‘private training,’ sources say ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/gsdf-officer-assault-penalty/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T07:37:00.000Z",
-    "excerpt": "The investigation has found that the officer was assaulted as punishment for leaking the content of the unofficial training sessions to his family.",
-    "tickers": []
-  },
-  {
-    "title": " Demolition begins at Roppongi’s Roi Building, symbol of a bygone era ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/history/roi-building-demolition/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T07:19:00.000Z",
-    "excerpt": "In the 1980s, the Roi Building housed various disco clubs and became the center of Japan's disco boom as part of the country's bubble economy era.",
-    "tickers": []
-  },
-  {
-    "title": " Support for Takaichi holds steady amid scrutiny over GSDF officer’s death, polls show ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T06:59:00.000Z",
-    "excerpt": "Defense Minister Shinjiro Koizumi has faced questions over the fatal incident, while parliament has been drawn out over key tax legislation.",
-    "tickers": []
-  },
-  {
-    "title": " Cholesterol guidelines get a welcome overhaul ",
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/21/world/cholesterol-guidelines-overhaul/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T06:44:00.000Z",
-    "excerpt": "The updated guidelines are changing how physicians approach their patients' heart health",
-    "tickers": []
-  },
-  {
-    "title": "カード代替電磁的記録（属性証明機能）における大臣認定を取得した確認用プログラムを更新しました",
-    "url": "https://www.digital.go.jp/policies/mynumber/mynumbercard-mdoc",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-21T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "ガバメントAI 源内に関する「【開発記録】国会答弁作成支援AI ①前例なき挑戦の始まり」の動画を掲載しました",
-    "url": "https://www.digital.go.jp/policies/genai/c989adea-bfbb-4765-b3ea-7e7273d2f278",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-21T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "個人番号カードにおけるPQC対応研究会（第1回・第2回）の開催情報と資料を掲載しました",
-    "url": "https://www.digital.go.jp/councils/mynumbercard_pqc",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-21T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": " Bryce Young leads Panthers over Bengals and into playoffs ",
-    "url": "https://www.japantimes.co.jp/sports/2026/12/21/more-sports/panthers-jaguars-playoff-berths/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-21T05:35:00.000Z",
-    "excerpt": "Bryce Young became the first quarterback in Panthers history with four TD passes in consecutive games.",
-    "tickers": []
-  },
-  {
-    "title": "AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました",
-    "url": "https://www.digital.go.jp/councils/ai-digital-expert",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-21T00:57:28.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-20T23:44:11.000Z",
-    "excerpt": "Gold slumped as rising energy prices pushed bond yields higher ahead of key US inflation data due later this week.",
-    "tickers": []
-  },
-  {
-    "title": "Latest Oil Market News and Analysis for Dec. 21",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-20T23:05:12.000Z",
-    "excerpt": "Oil rose, holding last week’s gains as traders weighed fresh attacks threatening otherwise resilient crude flows in the Middle East during a thin trading session ahead of the Christmas holiday.",
-    "tickers": []
-  },
-  {
-    "title": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-20T22:04:44.000Z",
-    "excerpt": "Wall Street traders kept lifting stocks, with tech giants driving the US equity benchmark to its biggest four-day rally since April 2025.",
     "tickers": []
   }
 ]
