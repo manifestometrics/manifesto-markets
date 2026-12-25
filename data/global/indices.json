@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24T19:21:40.518Z",
+  "asOf": "2026-12-25T19:10:32.466Z",
   "^GSPC": {
     "label": "S&P 500",
     "format": "decimal",
@@ -19,10 +19,10 @@
   "^TNX": {
     "label": "10Y",
     "format": "percent",
-    "price": 5.03,
-    "change": 0.13,
-    "changePct": 2.57,
-    "asOf": "2026-12-24T19:06:34.000Z"
+    "price": 5.028,
+    "change": 0.12,
+    "changePct": 2.53,
+    "asOf": "2026-12-24T19:59:54.000Z"
   },
   "DX-Y.NYB": {
     "label": "USD Index",
@@ -30,6 +30,6 @@
     "price": 106.064,
     "change": 2.25,
     "changePct": 2.17,
-    "asOf": "2026-12-24T19:11:38.000Z"
+    "asOf": "2026-12-24T23:04:34.000Z"
   }
 }
