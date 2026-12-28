@@ -1,5 +1,621 @@
 [
   {
+    "title": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
+    "url": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T23:19:00.000Z",
+    "excerpt": "Teheran nimmt Europäer als Faustpfand, um Zugeständnisse zu erpressen. Was mit einem Spionagevorwurf beginnt, endet oft in jahrelanger Haft. Vier Betroffene haben nun einen Hilferuf veröffentlicht, der ihnen sogar schaden könnte.",
+    "tickers": []
+  },
+  {
+    "title": "Sorgen wegen Export-Gesetz: US-Börsen erleben nach Kuba-Angriff kleinen Rücksetzer",
+    "url": "https://www.n-tv.de/wirtschaft/US-Boersen-erleben-nach-Kuba-Angriff-kleinen-Ruecksetzer-id31684958.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T22:48:10.000Z",
+    "excerpt": "Der US-Militärschlag gegen Kuba löst an der Wall Street keine Erschütterung aus, Begeisterung allerdings auch nicht. Dass vor allem Tech-Werte schwächeln, hat einen anderen Grund.",
+    "tickers": []
+  },
+  {
+    "title": "USA unter Trump: „Hier ergibt sich niemand, verdammt noch mal!“",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-diaz-canel-schwoert-kubaner-auf-widerstand-gegen-die-usa-ein-faz-19444916.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T22:04:13.000Z",
+    "excerpt": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+    "tickers": []
+  },
+  {
+    "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
+    "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T21:28:34.000Z",
+    "excerpt": "Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge ",
+    "tickers": []
+  },
+  {
+    "title": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf",
+    "url": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T21:24:00.000Z",
+    "excerpt": "Der israelische Inlandsgeheimdienst warnt, Iran versucht die angespannte innenpolitische Lage auszunutzen. Benjamin Netanyahu ficht das offenbar nicht an. Er ruft zu mehr Protest gegen Neu-Premier Gadi Eisenkot auf.",
+    "tickers": []
+  },
+  {
+    "title": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
+    "url": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T21:14:00.000Z",
+    "excerpt": "Kritiker prangern Israels KI-Kriegsführung in Gaza an. Nun hat die Armee einen neuen Robotik-Zweig aufgebaut, Kommandeur wird ein bekannter Topmilitär. Das Ziel sind Spezialeinsätze autonomer Einheiten tief im Feindesland.",
+    "tickers": []
+  },
+  {
+    "title": "Sparprogramme: Jetzt müssen die Manager um ihren Job fürchten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jetzt-muessen-die-manager-um-ihren-job-fuerchten-201796246.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T20:32:19.000Z",
+    "excerpt": "Über Jahrzehnte haben sich in deutschen Unternehmen unzählige Hierarchiestufen gebildet. Doch die wollen sich viele Konzerne nicht mehr leisten.",
+    "tickers": []
+  },
+  {
+    "title": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\"",
+    "url": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T20:30:00.000Z",
+    "excerpt": "Novak Djokovic war stärker: Alexander Zverev kann sich das Jahresende nicht vergolden. Das lukrative Turnier hätte eigentlich im Oktober stattfinden sollen, musste wegen der Huthi-Angriffe auf das saudische Königreich aber verschoben werden",
+    "tickers": []
+  },
+  {
+    "title": "Liveblog Ukrainekrieg: Selenskyj: Russland plant Großangriffe auf ukrainische Infrastruktur",
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-russland-plant-grossangriffe-auf-ukrainische-infrastruktur-faz-110683325.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T19:49:54.000Z",
+    "excerpt": "Trotz bevorstehendem Waffenstillstand +++ Putin und Stubb sprechen über Rakete in finnischem Luftraum +++ Gefangenenaustausch vor Jahresende geplant +++ alle Neuigkeiten im Liveblog",
+    "tickers": []
+  },
+  {
+    "title": "Nordirland: Rückt die Einheit Irlands näher?",
+    "url": "https://www.faz.net/aktuell/politik/ausland/donald-trump-und-die-irische-einheit-rueckt-das-referendum-naeher-201809563.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T19:33:37.000Z",
+    "excerpt": "Donald Trump wünscht sich ein vereinigtes Irland. Das setzt Dublin unter Druck und London in eine Abwehrhaltung.",
+    "tickers": []
+  },
+  {
+    "title": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht",
+    "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T19:32:00.000Z",
+    "excerpt": "»Hier ergibt sich niemand, verdammt noch mal!«: Kubas Präsident schwört die Bevölkerung auf Widerstand ein. In den USA wird die Kritik an Donald Trump lauter. Alle Entwicklungen in der Liveanalyse.",
+    "tickers": []
+  },
+  {
+    "title": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
+    "url": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T19:25:00.000Z",
+    "excerpt": "Elitesoldaten, Drohnenspezialisten, Geheimdienstler: Die Ukraine hat laut einem Bericht der »New York Times« aktiv beim Sturz der Assad-Diktatur mitgeholfen. Auch russische Stützpunkte haben sie demnach in Syrien angegriffen.",
+    "tickers": []
+  },
+  {
+    "title": "Unpünktliche Bahn: Das Chaos beenden",
+    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-bahn-chaos-durch-schlechtes-baustellenmanagement-201809858.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T19:08:06.000Z",
+    "excerpt": "Viele Baustellen sorgen für Zugausfälle und Verspätungen. Doch das ist längst nicht das einzige Problem.",
+    "tickers": []
+  },
+  {
+    "title": "Angriff auf Kuba: Trump erhöht den Druck im Kessel von Havanna",
+    "url": "https://www.faz.net/aktuell/politik/ausland/trumps-angriffe-auf-kuba-erhoehter-druck-auf-das-regime-in-havanna-201810006.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T19:01:05.000Z",
+    "excerpt": "Dass Amerika mit den Schlägen in Havanna eine akute Bedrohung abwehren musste, ist nicht ersichtlich. Aber das Regime ist angeschlagener denn je.",
+    "tickers": []
+  },
+  {
+    "title": "Gespräche mit Havanna: Rubios Chance, sich seinen Lebenstraum zu erfüllen",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/kann-sich-marco-rubio-mit-kuba-seinen-lebenstraum-erfuellen-201810349.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T19:01:00.000Z",
+    "excerpt": "US-Außenminister Marco Rubio, Kind kubanischer Einwanderer, setzt sich seit jeher für einen Regimewechsel in Kuba ein. In der jüngsten Operation spielt er offenbar eine Schlüsselrolle.",
+    "tickers": []
+  },
+  {
+    "title": "Libyen: Khalifa Haftar lässt Sohn Saddam als neuen Oberbefehlshaber im Osten des Landes vereidigen",
+    "url": "https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T18:53:00.000Z",
+    "excerpt": "Sein Vorname weckt Erinnerungen, sein genaues Alter ist nicht bekannt: Saddam Haftar ist neuer Oberbefehlshaber in Ostlibyen. Sein 83-jähriger Vater ist »stolz«.",
+    "tickers": []
+  },
+  {
+    "title": "Shanghai: Zwölf Tipps für die Glitzermetropole zwischen Dumplings und Skyline",
+    "url": "https://www.spiegel.de/ausland/shanghai-zwoelf-tipps-fuer-die-glitzermetropole-zwischen-dumplings-und-skyline-a-9fa708a5-91b8-4a62-8337-fc3684149fb6#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T18:49:00.000Z",
+    "excerpt": "Nach China dürfen Deutsche derzeit ohne Visum reisen, Shanghai ist der ideale Start. Unsere Korrespondentin verrät, wo die Dumplings schmecken, wo man abends tanzt und welche berühmte Promenade Sie sich sparen können.",
+    "tickers": []
+  },
+  {
+    "title": "USA greifen Ziele in Kuba an: Drei Erkenntnisse aus Donald Trumps Pressekonferenz",
+    "url": "https://www.spiegel.de/ausland/usa-greifen-ziele-in-kuba-an-drei-erkenntnisse-aus-donald-trumps-pressekonferenz-a-d07a944a-f6e4-4323-b113-9f7e2f47878a#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T18:46:00.000Z",
+    "excerpt": "In seinem Privatclub Mar-a-Lago erklärt US-Präsident Trump seine Entscheidung, militärische Ziele in Kuba anzugreifen. Doch wie belastbar sind die Rechtfertigungen der Regierung? Die drei wichtigsten Erkenntnisse.",
+    "tickers": []
+  },
+  {
+    "title": "Kurzfristig viel Geld gesetzt: Dutzende machen mit Polymarket nach Kuba-Angriff Reibach",
+    "url": "https://www.n-tv.de/wirtschaft/Dutzende-machen-mit-Polymarket-nach-Kuba-Angriff-Reibach-id31684688.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T18:34:21.000Z",
+    "excerpt": "Bei Polymarket können Nutzer auf alles mögliche wetten, unter anderem auf Angriffe der USA auf andere Länder. In der vergangenen Nacht nutzen einige neue User die Chance und gewinnen Zehntausende Dollar. Analysten vermuten Insiderinfos.",
+    "tickers": []
+  },
+  {
+    "title": "Friedrich Merz: Diese Fragen zum Umgang mit der AfD müssen der Kanzler und seine CDU jetzt klären",
+    "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-diese-fragen-zum-umgang-mit-der-afd-muessen-der-kanzler-und-seine-cdu-jetzt-klaeren-a-8a00dee3-df50-408d-a1b2-6aa9b6aff77b#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T18:27:00.000Z",
+    "excerpt": "Kanzler Merz drängt die CDU zu Geschlossenheit gegen die extreme Rechte. Er will die politische Auseinandersetzung forcieren. Doch die Union ist sich alles andere als einig.",
+    "tickers": []
+  },
+  {
+    "title": "Textildiscounter in der Krise: Warum die Billigstrategie von KiK an ihre Grenzen stößt",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kik-schliesst-filialen-warum-die-billigstrategie-an-ihre-grenzen-stoesst-201771119.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T18:18:52.000Z",
+    "excerpt": "KiK kämpft mit stagnierenden Umsätzen, höheren Kosten und neuen Konkurrenten. 2026 schrumpft das Filialnetz erstmals.",
+    "tickers": []
+  },
+  {
+    "title": "Kuba: Nicaragua, Panama, Grenada – in Lateinamerika haben US-Präsidenten schon oft interveniert",
+    "url": "https://www.spiegel.de/ausland/kuba-nicaragua-panama-grenada-in-lateinamerika-haben-us-praesidenten-schon-oft-interveniert-a-a6c1795f-0139-497e-919e-d52b17a2bff1#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T18:02:00.000Z",
+    "excerpt": "Von der Invasion an der Schweinebucht über die Unterstützung für Augusto Pinochet bis zur Entführung von Nicolás Maduro: In Washington betrachten sie Lateinamerika seit Jahrzehnten als ihren Hinterhof. Eine Chronik.",
+    "tickers": []
+  },
+  {
+    "title": "Guantanamo Bay – der 117 Quadratkilometer große US-Außenposten in Kuba",
+    "url": "https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-28T18:00:00.000Z",
+    "excerpt": "Es ist die älteste genutzte US-Militärbasis in Übersee: Guantanamo Bay. Rund 3000 Soldaten sind aktuell dort stationiert. Das Regime in Havanna soll Szenarien für mögliche Angriffe diskutiert haben.",
+    "tickers": []
+  },
+  {
+    "title": "Putin admits Russian missile strayed into Finnish airspace",
+    "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T17:37:09.000Z",
+    "excerpt": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+    "tickers": []
+  },
+  {
+    "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts ",
+    "url": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T17:30:29.000Z",
+    "excerpt": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+    "tickers": []
+  },
+  {
+    "title": "Hormus-Krise: Wie die Blockade die globalen Machtverhältnisse verändert",
+    "url": "https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T17:23:00.000Z",
+    "excerpt": "Die Blockade der Hormus-Meerenge hat die Energiewelt für immer verändert. Die USA sind vollends zur fossilen Supermacht geworden, China läutet die postfossile Ära ein. Was aber wird aus Europa?",
+    "tickers": []
+  },
+  {
+    "title": "Märkte Insight: Was Anleger aus den Kurszielen für den S&P 500 lernen können",
+    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktien-was-anleger-aus-den-kurszielen-von-analysten-lernen-koennen/100279073.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T17:12:35.000Z",
+    "excerpt": "Analysten erwarten, dass die US-Börsen 2027 wieder besonders gut laufen. Doch diese Prognosen sind mit Vorsicht zu genießen, meint Handelsblatt-Redakteur Andreas Neuhaus.",
+    "tickers": []
+  },
+  {
+    "title": "Cutting the digital cord in 2027",
+    "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T17:00:35.000Z",
+    "excerpt": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar",
+    "tickers": []
+  },
+  {
+    "title": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T16:50:00.000Z",
+    "excerpt": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz aus Washington: Zum Wochenstart gab es viele geopolitische Unsicherheitsfaktoren. Der Dax aber zeigte sich unbeirrt.",
+    "tickers": []
+  },
+  {
+    "title": "Höhere Preise ab 2027 möglich: Verband erwartet Ansturm an Tankstellen",
+    "url": "https://www.n-tv.de/wirtschaft/Verband-erwartet-Ansturm-an-Tankstellen-id31684295.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T16:41:56.000Z",
+    "excerpt": "Zum Jahresende läuft die 12-Uhr-Regel an Tankstellen aus, zudem steigen Energiesteuer und weitere Abgaben. Der Freie-Tankstellen-Verband rechnet deshalb in den letzten Tagen dieses Jahres mit langen Schlangen an den Zapfsäulen.",
+    "tickers": []
+  },
+  {
+    "title": "Cybersicherheit: Karten und Online-Zugänge teils gesperrt: Hackerangriffe auf Finanzfirmen sorgen weiter für Störungen",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T16:35:58.000Z",
+    "excerpt": "Mehrere Banken und Finanzdienstleister sind um die Weihnachtsfeiertage Opfer von Cyberkriminellen geworden. In einigen Fällen dauern die Störungen auch nach den Feiertagen noch an.",
+    "tickers": []
+  },
+  {
+    "title": "Dow, S&P 500, Nasdaq: Kuba und Chipgesetz – US-Börsen schließen im Minus",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-schliessen-im-minus/100280659.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T16:20:18.000Z",
+    "excerpt": "In der vergangenen Woche standen noch alle Zeichen auf Jahresendrally. Doch zwei geopolitische Ereignisse drückten die Wall Street am Montag wieder ins Minus.",
+    "tickers": []
+  },
+  {
+    "title": "Fund in Rom: Michelangelos verborgener Dämon am Petersdom",
+    "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/daemon-von-michelangelo-im-petersdom-entdeckt-201799548.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T16:19:56.000Z",
+    "excerpt": "Nicht alle Tage wird ein neues Werk von Michelangelo entdeckt. Nun ist einem italienischen Forscher genau dies gelungen. Unser Autor war dafür auf dem Dach des Petersdoms in Rom.",
+    "tickers": []
+  },
+  {
+    "title": "„Direkte Bedrohung“: Und dann entschied sich Trump für einen Blitzangriff",
+    "url": "https://www.faz.net/aktuell/politik/ausland/warum-donald-trump-kuba-angegriffen-hat-201809107.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T15:57:27.000Z",
+    "excerpt": "Schnelle, kurze Angriffe auf andere Länder liefen für den US-Präsidenten bislang gut. Aber wie groß war die Gefahr durch Kuba wirklich?",
+    "tickers": []
+  },
+  {
+    "title": "The Cuban drones that the US claimed were a threat",
+    "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T15:46:07.000Z",
+    "excerpt": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+    "tickers": []
+  },
+  {
+    "title": "Zu magere Gehaltszuwächse?: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
+    "url": "https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T15:27:40.000Z",
+    "excerpt": "20.000 Angestellte der größten deutschen Fluggesellschaft sollen mehr Geld bekommen und entlastet werden. Das empfindet zwei Drittel von ihnen als zu wenig. Sie lehnen die Einigung ab. Jetzt geht der Tarifkonflikt von vorn los.",
+    "tickers": []
+  },
+  {
+    "title": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T15:21:22.000Z",
+    "excerpt": "Im Machtkampf mit Unicredit wehrt sich der Commerzbank-Aufsichtsrat gegen seine geplante Ablösung. Er fürchtet einen zu großen Einfluss der italienischen Großbank.",
+    "tickers": []
+  },
+  {
+    "title": "Dax-Sentiment: Die Weihnachtsrally hat die Marktstimmung komplett gedreht",
+    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-die-weihnachtsrally-hat-die-marktstimmung-komplett-gedreht/100278383.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T14:45:40.000Z",
+    "excerpt": "Der deutsche Aktienmarkt legt zum Jahresabschluss zu. Allerdings gibt es kaum Absicherungen gegen fallende Kurse. Das könnte in der aktuellen Weltlage ein Problem werden.",
+    "tickers": []
+  },
+  {
+    "title": "Deep Read: Crash oder Einstiegschance? Was Experten für den Bitcoin 2027 erwarten",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-experten-blicken-skeptisch-auf-die-entwicklung-der-kryptowaehrung/100274413.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T14:18:04.000Z",
+    "excerpt": "Zum ersten Mal überhaupt verbucht der Bitcoin zwei verlustreiche Jahre hintereinander. Für das Jahr 2027 sieht sich die Kryptobranche wieder einmal mit der Existenzfrage konfrontiert.",
+    "tickers": []
+  },
+  {
+    "title": "ZDF, denk nach!: Wer „Wetten, dass..?“ am besten moderieren sollte",
+    "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/wer-wetten-dass-im-zdf-wirklich-moderieren-sollte-201809929.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T14:11:31.000Z",
+    "excerpt": "Beim ZDF denken sie über eine Fortsetzung von „Wetten, dass..?“ nach. Aber müssten das unbedingt die Kaulitz-Brüder machen? Wir hätten da ein paar Vorschläge.",
+    "tickers": []
+  },
+  {
+    "title": "Atempause am Immobilienmarkt: Forscher sagen nur moderates Plus bei Mieten und Kaufpreisen voraus",
+    "url": "https://www.n-tv.de/wirtschaft/Forscher-sagen-nur-moderates-Plus-bei-Mieten-und-Kaufpreisen-voraus-id31670967.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T13:35:43.000Z",
+    "excerpt": "Besonders in Städten haben die Mieten in den vergangenen Jahren deutlich angezogen, die Kaufpreise für Immobilien liegen auf hohem Niveau. Doch Ökonomen sehen Entspannung für die kommenden Jahre.",
+    "tickers": []
+  },
+  {
+    "title": "Rewe: Hersteller ruft »ja!«-Fischstäbchen zurück",
+    "url": "https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck-a-aa35cbcf-08bf-4cc3-ab27-d30ba9112733#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T13:25:00.000Z",
+    "excerpt": "Rewe ruft für seine Supermärkte im Norden Backfischstäbchen zurück, weil sie Fremdkörper enthalten könnten. Betroffen sind Produkte der Eigenmarke.",
+    "tickers": []
+  },
+  {
+    "title": "Lufthansa: Flugbegleiter lehnen vereinbartes Tarifpaket ab",
+    "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T13:23:00.000Z",
+    "excerpt": "Nur gut ein Drittel der Ufo-Mitglieder stimmt für das mit der Lufthansa vereinbarte Tarifpaket. Jetzt lotet die Kabinengewerkschaft weitere Möglichkeiten aus.",
+    "tickers": []
+  },
+  {
+    "title": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich  ",
+    "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-sich-das-altersvorsorgedepot-steuerlich-besonders-lohnt/100268247.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T12:03:00.000Z",
+    "excerpt": "Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält. ",
+    "tickers": []
+  },
+  {
+    "title": "What the UK’s gin distillers can learn from Scotch",
+    "url": "https://www.ft.com/content/36cc2f04-02ce-429a-a26c-c89f18b24462?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T12:00:01.000Z",
+    "excerpt": "Reinvention is a time-honoured trick for alcoholic drinks makers",
+    "tickers": []
+  },
+  {
+    "title": "Immobilien: Neuer Energieausweis kommt: Was Hauseigentümer wissen sollten ",
+    "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-eigentuemer-ab-2027-beim-energieausweis-beachten-muessen/100274393.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T10:47:00.000Z",
+    "excerpt": "Ab dem 1. Januar gelten neue Regeln für Energieausweise: Es sind mehr Pflichtangaben nötig. Zudem müssen sie häufiger vorgelegt werden. Was sich im Detail ändert – und wann ein Bußgeld droht. ",
+    "tickers": []
+  },
+  {
+    "title": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot   ",
+    "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-was-sie-zum-start-des-altersvorsorgedepot-2027-wissen-muessen/100265976.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T09:52:00.000Z",
+    "excerpt": "Das Altersvorsorgedepot ersetzt ab 2027 die Riester-Rente und lockt mit staatlicher Förderung. Das sorgt bei vielen Fachleuten für Begeisterung. Doch die neue Förderrente ist nicht in allen Belangen spitze.    ",
+    "tickers": []
+  },
+  {
+    "title": "Student movement wins presidency in Serbia’s new era",
+    "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T09:37:00.000Z",
+    "excerpt": "Chemistry professor Radomir Saičić to replace former autocrat Aleksandar Vučić after Sunday’s election",
+    "tickers": []
+  },
+  {
+    "title": "Finanzamt: Das ändert sich 2027 bei der Steuer   ",
+    "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/finanzamt-diese-steueraenderungen-sollten-sie-fuer-2027-kennen/100267240.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T08:46:00.000Z",
+    "excerpt": "Gerade rechtzeitig vor Weihnachten hat der Bundesrat einigen Steuergesetzen zugestimmt, die schon ab Januar gelten sollen. Neben einigen Verschärfungen gibt es auch Steuervorteile.  ",
+    "tickers": []
+  },
+  {
+    "title": "Cybersicherheit: Gemeinsamer Dienstleister – Sicherheitsvorfälle bei GLS Bank und Banker-Gewerkschaft ",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-sicherheitsvorfaelle-bei-gls-bank-und-banker-gewerkschaft/100280564.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-28T08:39:54.000Z",
+    "excerpt": "Über die Weihnachtsfeiertage gab es bei der GLS Bank Sicherheitsvorfälle. Auch eine Gewerkschaft ist betroffen. Sie hatten offenbar jeweils mit einem externen Dienstleister zu tun.",
+    "tickers": []
+  },
+  {
+    "title": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
+    "url": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T07:31:00.000Z",
+    "excerpt": "Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.",
+    "tickers": []
+  },
+  {
+    "title": "Rente: Kommissions-Chef warnt vor »Versagen« bei Reformen",
+    "url": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T07:01:00.000Z",
+    "excerpt": "Die Koalition wollte die Rentenreform noch vor Weihnachten durchs Kabinett bringen, doch der Zeitplan geriet ins Stocken. Nun wächst die Sorge vor einem historischen Versagen.",
+    "tickers": []
+  },
+  {
+    "title": "Deutsche Bahn: Fahren bleibt auch 2027 eine Geduldsprobe",
+    "url": "https://www.spiegel.de/wirtschaft/bahnfahren-bleibt-auch-2027-eine-geduldsprobe-a-35e1bb35-6f10-47fd-805f-0c849d7822b9#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T06:46:00.000Z",
+    "excerpt": "Den Andrang zu Weihnachten hat die Bahn überraschend gut bewältigt. Trotzdem schwört Bahn-Manager Philipp Nagl die Reisenden auf 24 weitere Monate »Geduldsprobe« ein.",
+    "tickers": []
+  },
+  {
+    "title": "Umfassende Sanierungen: Deutsche Bahn stimmt Kunden auf zwei Jahre Geduldsprobe ein",
+    "url": "https://www.n-tv.de/wirtschaft/Deutsche-Bahn-stimmt-Kunden-auf-zwei-Jahre-Geduldsprobe-ein-id31682257.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T06:28:09.000Z",
+    "excerpt": "Bereits jetzt ist der Fernverkehr der Deutschen Bahn so unpünktlich wie nie. Dennoch schwört Bahn-Manager Philipp Nagl die Fahrgäste auf weitere zwei Jahre &quot;harte Zeiten&quot; ein. Grund sind demnach die umfassenden Sanierungen des Str",
+    "tickers": []
+  },
+  {
+    "title": "Arbeitsmarkt: Was sich 2027 für Minijobber ändert",
+    "url": "https://www.spiegel.de/wirtschaft/arbeitsmarkt-was-sich-2027-fuer-minijobber-aendert-a-58e0d27d-c6e6-43c5-9fe6-258b03c4dac7#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T06:20:00.000Z",
+    "excerpt": "Ab Januar 2027 ändern sich die Vorschriften für Minijobber. Wichtigster Punkt: Die Verdienstgrenze steigt auf monatlich 633 Euro.",
+    "tickers": []
+  },
+  {
+    "title": "Singapore charges Megaspeed over Nvidia chip transfers ",
+    "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T05:54:20.000Z",
+    "excerpt": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+    "tickers": []
+  },
+  {
+    "title": "Private equity is coming for your pension pot",
+    "url": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:46:01.000Z",
+    "excerpt": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+    "tickers": []
+  },
+  {
+    "title": "Slopes on the ropes: are Italy’s small ski resorts worth rescuing?",
+    "url": "https://www.ft.com/content/6e5e7d26-c1b2-47d4-8581-e9c754bb886f?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:21.000Z",
+    "excerpt": "Business at luxury skiing destinations booms, but Italian families complain they are being priced out",
+    "tickers": []
+  },
+  {
+    "title": "Politicians need to promise less and deliver more",
+    "url": "https://www.ft.com/content/87752d42-9b3b-45e0-9697-83ae373f8baf?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:21.000Z",
+    "excerpt": "The era of offering hope is over — mainstream leaders seeking to stop the far right must adopt the Nike slogan and just do it",
+    "tickers": []
+  },
+  {
+    "title": "London house prices set to fall further in 2027, according to FT poll ",
+    "url": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:21.000Z",
+    "excerpt": "High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years ",
+    "tickers": []
+  },
+  {
+    "title": "Botched mis-selling redress harms UK reputation",
+    "url": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:21.000Z",
+    "excerpt": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+    "tickers": []
+  },
+  {
+    "title": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
+    "url": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T05:00:21.000Z",
+    "excerpt": "Party wants to give individual pension savers greater choice ",
+    "tickers": []
+  },
+  {
+    "title": "Liquidity is not everything in markets",
+    "url": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-28T05:00:21.000Z",
+    "excerpt": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+    "tickers": []
+  },
+  {
+    "title": "Curator’s pick: ‘Venice from the Lagoon’ by JMW Turner",
+    "url": "https://www.ft.com/content/79388bc7-ced3-4b7d-9ce7-f8d69d4fd91c?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:12.000Z",
+    "excerpt": "Curator Charlotte Topsfield chooses her favourite work from ‘Turner in January’, a collection of 38 watercolours shown at Edinburgh’s National Galleries of Scotland: National at the start of every year",
+    "tickers": []
+  },
+  {
+    "title": "The Zetter 717 in Amsterdam. Now, even better",
+    "url": "https://www.ft.com/content/5aaae8d7-8982-403c-b6a5-dc24203fcf1c",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:12.000Z",
+    "excerpt": "The London-based hospitality group has transformed a former favourite into an elegant new hotel",
+    "tickers": []
+  },
+  {
+    "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+    "url": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:02.000Z",
+    "excerpt": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+    "tickers": []
+  },
+  {
+    "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+    "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:02.000Z",
+    "excerpt": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
+    "tickers": []
+  },
+  {
+    "title": "The year the UK’s hottest retirement trade cooled",
+    "url": "https://www.ft.com/content/6fe2e0e5-6612-485b-ab2c-5d618b9a4ded?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-28T05:00:02.000Z",
+    "excerpt": "Pension risk transfer deals have looked less appetising to US private capital giants facing higher prices and squeezed profit margins",
+    "tickers": []
+  },
+  {
+    "title": "Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
+    "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bernadine-bluntly-war-mal-tradwife-wie-sieht-sie-konservative-heute-accg-201777194.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-28T04:55:35.000Z",
+    "excerpt": "Bernadine Bluntly wurde als Tradwife berühmt – dann trennte sie sich von ihrem Mann. Ein Gespräch über konservative Scheinwelten in den USA und häusliche Gewalt unter dem Deckmantel der Bibel.",
+    "tickers": []
+  },
+  {
+    "title": "Viel weniger Ausbildungsplätze: Die Aussichten für den deutschen Arbeitsmarkt bleiben schlecht",
+    "url": "https://www.n-tv.de/wirtschaft/Die-Aussichten-fuer-den-deutschen-Arbeitsmarkt-bleiben-schlecht-id31682086.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T03:38:31.000Z",
+    "excerpt": "Mit dem Stellenabbau in der Industrie und so wenigen jungen Menschen in Ausbildung wie schon lange nicht mehr hat der Arbeitsmarkt hierzulande zwei große Sorgenkinder. Zeitnah wird keine Besserung erwartet.",
+    "tickers": []
+  },
+  {
+    "title": "Maßnahme ohne Wirkung?: BFT rechnet trotz Spritpreisdeckel mit deutlich höheren Preisen",
+    "url": "https://www.n-tv.de/wirtschaft/Tanken-Spritpreisdeckel-ohne-Effekt-fuer-Autofahrer-id31682023.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-28T03:09:13.000Z",
+    "excerpt": "In wenigen Tagen läuft der Tankrabatt aus. Kurz darauf tritt der Spritpreisdeckel in Kraft. Im Gegensatz zu Ersterem wird dieser Autofahrer aber wohl nicht entlasten.",
+    "tickers": []
+  },
+  {
+    "title": "Krankenhausreform: Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
+    "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-28T00:29:00.000Z",
+    "excerpt": "Die Krankenhausreform soll die Versorgung verbessern – doch die gesetzlichen Krankenkassen sehen ihre Ziele verfehlt. Die Patientenversorgung verbessere sich nicht, die bisherige Umsetzung sei ein »Trauerspiel«.",
+    "tickers": []
+  },
+  {
+    "title": "&quot;Es wird teurer werden&quot;: Netzagentur-Chef erwartet kräftige Gaspreis-Aufschläge",
+    "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-erwartet-kraeftige-Gaspreis-Aufschlaege-id31681761.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-27T23:02:58.000Z",
+    "excerpt": "Trotz niedriger Speicherstände hält der Chef der Bundesnetzagentur die Gasversorgung für gesichert. Allerdings rechnet Müller mit steigenden Preisen. Sorgen wegen der Abhängigkeit von Flüssiggas aus den USA hält er für unbegründet.",
+    "tickers": []
+  },
+  {
+    "title": "Deal mit Shein als Sargnagel?: Pariser Konsum-Tempel BHV schließt nach 170 Jahren seine Pforten",
+    "url": "https://www.n-tv.de/wirtschaft/Pariser-Konsum-Tempel-BHV-schliesst-nach-170-Jahren-seine-Pforten-id31681845.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-27T21:28:02.000Z",
+    "excerpt": "Seit Mitte des 19. Jahrhunderts ist das Bazar de l&apos;Hôtel de Ville gegenüber dem Pariser Rathaus die Einkaufsinstitution schlechthin. Doch in den letzten Jahren gerät das Kaufhaus in Schwierigkeiten. Eine umstrittene Partnerschaft mit e",
+    "tickers": []
+  },
+  {
+    "title": "Düsterer Ausblick der Verbände: Der Industrie droht 2027 der nächste Stellenschwund",
+    "url": "https://www.n-tv.de/wirtschaft/Der-Industrie-droht-2027-der-naechste-Stellenschwund-id31681740.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-27T20:13:20.000Z",
+    "excerpt": "Hohe Energiepreise, Bürokratie und ausbleibende Reformen: Wirtschaftsvertreter sehen für 2027 wenig Grund zur Zuversicht. Mehr als jedes vierte Industrieunternehmen will laut DIHK Personal streichen. Hoffnung macht vor allem ein Boom, von d",
+    "tickers": []
+  },
+  {
+    "title": "Amerikas große Energiereform: Die USA entfesseln die Erneuerbaren, die Ölkonzerne jubeln",
+    "url": "https://www.n-tv.de/wirtschaft/BAAJA-Oelkonzerne-und-Klimaschuetzer-feiern-Amerikas-grosse-Energiereform-id31671134.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-27T19:29:06.000Z",
+    "excerpt": "BAAJA ist Amerikas große Energiereform. Und ein Versprechen an die US-Bevölkerung: mehr Energie, niedrigere Strompreise. Das Gesetz unterstützen jedoch nicht nur Demokraten und Republikaner, sondern auch Ölkonzerne und Klimaschützer. Ein Ök",
+    "tickers": []
+  },
+  {
+    "title": "Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?",
+    "url": "https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-27T18:59:00.000Z",
+    "excerpt": "Immer wieder warnt er vor den Gefahren künstlicher Intelligenz. Nun schildert die »New York Times«, wie OpenAI-Chef Sam Altman sein Anwesen in Kalifornien offenbar zu einer Prepper-Burg macht.",
+    "tickers": []
+  },
+  {
     "title": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba",
     "url": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
     "source": "Spiegel Schlagzeilen",
@@ -21,622 +637,6 @@
     "source": "Spiegel Schlagzeilen",
     "publishedAt": "2026-12-27T17:57:00.000Z",
     "excerpt": "Wie ich das Schicksal eines gestrandeten Buckelwals recherchierte – und in eine Welt aus Millionären, Verschwörungstheorien und Morddrohungen geriet.",
-    "tickers": []
-  },
-  {
-    "title": "Finnland und Russland: »Nicht erwarten, dass solche Vorfälle folgenlos bleiben«",
-    "url": "https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T17:21:00.000Z",
-    "excerpt": "Absicht oder Versehen? Der russische Marschflugkörper über Finnland gibt Rätsel auf. Sicherheitsexperte Nico Lange sagt: »Die Flugrichtung ist ausgesprochen auffällig.«",
-    "tickers": []
-  },
-  {
-    "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T17:13:10.000Z",
-    "excerpt": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S&P 500 Ende 2027 sehen.",
-    "tickers": []
-  },
-  {
-    "title": "Mesut Özil wehrt sich gegen Fake-Zitate über Mohamed Salah",
-    "url": "https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T17:11:00.000Z",
-    "excerpt": "Mesut Özil erklärt Mohamed Salah, wie der seinen muslimischen Glauben zu leben hat? Was einigen Medien schlüssig erscheint, entpuppt sich als Falschmeldung. Özil schaltet seinen Anwalt ein.",
-    "tickers": []
-  },
-  {
-    "title": "Kremlin’s war against Ukraine spills across borders",
-    "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T17:03:44.000Z",
-    "excerpt": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
-    "tickers": []
-  },
-  {
-    "title": "Carl Icahn ist offenbar kein Milliardär mehr",
-    "url": "https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T17:02:00.000Z",
-    "excerpt": "Einst stand er Pate für den skrupellosen Börsenspekulanten Gordon Gekko im Hollywoodstreifen »Wall Street«. Inzwischen hat der US-Amerikaner Carl Icahn offenbar den Großteil seines Vermögens verloren.",
-    "tickers": []
-  },
-  {
-    "title": "AI debt insurance cost surges to record level ",
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T17:00:00.000Z",
-    "excerpt": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks ",
-    "tickers": []
-  },
-  {
-    "title": "Taiwan: Autofahren lernen in der Verkehrshölle",
-    "url": "https://www.spiegel.de/ausland/taiwan-autofahren-lernen-in-der-verkehrshoelle-a-42d3419e-4d7f-4a42-b80a-347088f640ba#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T16:59:00.000Z",
-    "excerpt": "Als ich in Taipeh meinen Führerschein machte, lernte ich einiges.",
-    "tickers": []
-  },
-  {
-    "title": "Netflix, Amazon Prime Video, Disney+, Apple TV: Wenn nicht einmal die teuerste Serie der Geschichte mehr reizt",
-    "url": "https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T16:49:00.000Z",
-    "excerpt": "Streamingdienste wie Netflix stecken in der Krise zwischen Kunst, Kommerz und hohen Kosten. Und mit YouTube haben sie einen mächtigen Konkurrenten bekommen. Müssen wir uns von guten Serien verabschieden?",
-    "tickers": []
-  },
-  {
-    "title": "Weihnachten: Warum der Papst vor den Gefahren der KI warnt",
-    "url": "https://www.faz.net/aktuell/politik/ausland/weihnachten-papst-warnt-vor-den-gefahren-von-ki-accg-201807365.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T16:43:26.000Z",
-    "excerpt": "Der Papst hat an den Weihnachtstagen zu einer Einhaltung des humanitären Völkerrechts in der Ukraine, im Sudan und im Gazastreifen aufgerufen. Die Adressaten nennt er nicht beim Namen.",
-    "tickers": []
-  },
-  {
-    "title": "Geschäftskunden: Qonto, Kontist, Revolut – Fintechs drängen ins Business Banking",
-    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T16:17:40.000Z",
-    "excerpt": "Im Kreditgeschäft mit dem Mittelstand konnten sich Fintechs bislang kaum etablieren. Nun setzen sie auf Kontoführung und Zahlungsverkehr für Klein- und Gewerbekunden. Haben sie dort bessere Chancen?",
-    "tickers": []
-  },
-  {
-    "title": "Marburg-WG: So lebt Deutschlands ungewöhnlichste Studenten-WG",
-    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/marburg-so-lebt-deutschlands-ungewoehnlichste-studenten-wg-accg-201788535.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T16:12:58.000Z",
-    "excerpt": "Im Frühjahr sind vier Studenten in ein Häuschen der Uni Marburg eingezogen. Sie wohnen mietfrei und posten als Gegenleistung auf Social Media aus ihrem Alltag. Ist die Marburg-WG eine echte Wohngemeinschaft?",
-    "tickers": []
-  },
-  {
-    "title": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
-    "url": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T16:00:00.000Z",
-    "excerpt": "Unter Gadi Eisenkot zeigt Israel ein freundlicheres Gesicht. Aber wird die Welt das Land nun mit anderen Augen sehen?",
-    "tickers": []
-  },
-  {
-    "title": "Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“",
-    "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-steht-im-angeblich-letzten-text-von-elfriede-jelinek-accg-201807526.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T15:59:21.000Z",
-    "excerpt": "Elfriede Jelinek scheut die Öffentlichkeit, ihre Lieblingspublikationsform ist die eigene Homepage. Dort hat die 80 Jahre alte Nobelpreisträgerin ihren nach eigener Aussage letzten Text veröffentlicht. Was besagt er, was besagt das?",
-    "tickers": []
-  },
-  {
-    "title": "»Tatort«-Finale heute aus Wien: »Dann sind wir Helden« im Schnellcheck",
-    "url": "https://www.spiegel.de/kultur/tv/tatort-finale-heute-aus-wien-dann-sind-wir-helden-im-schnellcheck-a-da02852b-4a79-4e62-8f76-e791559d9c79#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T15:49:00.000Z",
-    "excerpt": "Ihr Frust war unsere Lust: Adele Neuhauser und Harald Krassnitzer cruisen ein letztes Mal durch die Wiener Nacht – und mit ihnen die Hoffnung. Ein »Tatort«-Abgang mit Stil und Würde.",
-    "tickers": []
-  },
-  {
-    "title": "Karin Hanczewski fürchtet, dass Rollenbilder im TV wieder enger werden",
-    "url": "https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T15:44:00.000Z",
-    "excerpt": "Vor fünf Jahren outete sie sich mit 184 anderen Schauspielerinnen und Schauspielern. Trotz positiver Erfahrungen sieht Karin Hanczewski die Gefahr eines Backlashs bei Geschlechterdarstellungen.",
-    "tickers": []
-  },
-  {
-    "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T15:43:27.000Z",
-    "excerpt": "Nach dem Rekordjahr 2025 verzeichnet der spanische Aktienmarkt auch in diesem Jahr eine solide Wertentwicklung. Jetzt steht im Land ein Regierungswechsel an. Worauf es ankommt.",
-    "tickers": []
-  },
-  {
-    "title": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
-    "url": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T15:40:00.000Z",
-    "excerpt": "Die Ukraine hat erneut eine im eigenen Land entwickelte ballistische Rakete vom Typ FP-7 eingesetzt – diesmal angeblich im russischen Hinterland.",
-    "tickers": []
-  },
-  {
-    "title": "Friedrich Merz: Meinungsforscher sieht Kurs des Kanzlers als Treiber für AfD-Aufstieg",
-    "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-27T15:34:00.000Z",
-    "excerpt": "Schonungslose Analyse von Meinungsforscher Matthias Jung in einem Interview: Durch »eklatante handwerkliche Defizite« habe Friedrich Merz sein Image ramponiert. Das Vertrauen in die Wirtschaftskompetenz der Union sei dahin.",
-    "tickers": []
-  },
-  {
-    "title": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
-    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T15:16:22.000Z",
-    "excerpt": "Weder Sorgen vor einem Ende des KI-Booms noch die hohe Staatsverschuldung schrecken Anleger ab, beobachtet Jakob Blume. Sie kaufen im großen Stil US-Wertpapiere – und stützen so den Dollar.",
-    "tickers": []
-  },
-  {
-    "title": "Toxisch und Trigger?: Was bedeuten diese ganzen Therapie-Begriffe?",
-    "url": "https://www.faz.net/aktuell/besser-leben/stil/von-red-flag-bis-safe-space-was-bedeuten-diese-therapie-begriffe-accg-201763091.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T15:11:35.000Z",
-    "excerpt": "Therapiesprech ist längst in die Alltagssprache eingedrungen. Die Begriffe sind aber nicht immer verständlich. Wie kann man mitreden, wenn man über Gefühle sprechen möchte?",
-    "tickers": []
-  },
-  {
-    "title": "Von Portugal bis Finnland: Das sind Europas wichtigste Rüstungs-Einhörner",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/iceye-destinus-uforce-das-sind-europas-wichtigste-ruestungs-einhoerner-accg-201785848.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T15:05:34.000Z",
-    "excerpt": "Der Krieg in der Ukraine hat die Entwicklung neuer Verteidigungsunternehmen in Europa befeuert. Deutsche Start-ups bilden die Spitze, doch auch in den Nachbarländern tut sich einiges.",
-    "tickers": []
-  },
-  {
-    "title": "Außenpolitische Wende: Ein Weihnachtsgeschenk der SPD für Putin",
-    "url": "https://www.faz.net/aktuell/politik/inland/kluessendorf-ein-weihnachtsgeschenk-der-spd-fuer-putin-accg-201807537.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T14:46:30.000Z",
-    "excerpt": "Der SPD-Bundesvorstand will „wieder mehr“ über Friedensperspektiven im Ukrainekrieg diskutieren. Für Putin ist das ein Weihnachtsgeschenk, für Friedrich Merz ein Risiko ersten Ranges.",
-    "tickers": []
-  },
-  {
-    "title": "Fußball-Winterpause: Stille Zeit, heilige Zeit!",
-    "url": "https://www.faz.net/aktuell/sport/fussball/boxing-day-in-premier-league-keine-fussball-bundesliga-an-weihnachten-201807229.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T13:42:16.000Z",
-    "excerpt": "Fußball an Festtagen als wahre Bescherung? Der Boxing Day in England hat Tradition. In der Bundesliga ruht der Ball rund um den Jahreswechsel – zumindest 18 Tage lang. Das ist gut so.",
-    "tickers": []
-  },
-  {
-    "title": "Wirtschaft in Deutschland: Bürger blicken sorgenvoll auf das Jahr 2027",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T13:31:00.000Z",
-    "excerpt": "Zum Jahreswechsel überwiegt in vielen Wirtschaftsbranchen die Zuversicht, es gibt positive Vorzeichen. Doch die Industrie plant den weiteren Abbau von Stellen, und viele Menschen blicken sorgenvoll auf 2027.",
-    "tickers": []
-  },
-  {
-    "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T13:24:53.000Z",
-    "excerpt": "Gelder von Privatkunden seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen.",
-    "tickers": []
-  },
-  {
-    "title": "Russischer Flugkörper: Ein Vorfall, wie aus einem Lehrbuch der hybriden Kriegführung",
-    "url": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-war-es-ein-gezielter-angriff-gegen-finnland-accg-201807035.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T12:49:54.000Z",
-    "excerpt": "Wurde Finnland über die Weihnachtstage von Russland angegriffen? Russische Behörden warnten zwar, dass sich ein Objekt dem finnischen Luftraum nähert, aber auch das könnte Teil der Täuschung sein.",
-    "tickers": []
-  },
-  {
-    "title": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
-    "url": "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T12:22:00.000Z",
-    "excerpt": "2026 gilt als »Jahr des Elektroautos«. Doch bedingt durch die starke Nachfrage ist der Preisabstand zu Verbrennern auf durchschnittlich 3327 Euro gestiegen. Auch die Lieferzeiten sind länger.",
-    "tickers": []
-  },
-  {
-    "title": "Serbs vote for president to succeed Vučić in new political era",
-    "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T11:44:46.000Z",
-    "excerpt": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
-    "tickers": []
-  },
-  {
-    "title": "Teure Fehlgriffe des Carl Icahn: Legendärer Investor verzockt 85 Prozent seines Vermögens",
-    "url": "https://www.n-tv.de/wirtschaft/Legendaerer-Investor-verzockt-85-Prozent-seines-Vermoegens-id31681100.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-27T11:07:49.000Z",
-    "excerpt": "Auf dem Höhepunkt sind Carl Icahn und seine nach ihm benannte Beteiligungsgesellschaft mehr als 13 Milliarden Dollar wert. Einige Fehlgriffe später ist das Vermögen des 90-Jährigen auf einen Bruchteil zusammengeschmolzen.",
-    "tickers": []
-  },
-  {
-    "title": "Hydropower crunch opens new faultline in US-Canada relations",
-    "url": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T11:00:00.000Z",
-    "excerpt": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity ",
-    "tickers": []
-  },
-  {
-    "title": "What if we all lived to 120?",
-    "url": "https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T11:00:00.000Z",
-    "excerpt": "Four extra decades would reshape work, wealth — and the family Christmas",
-    "tickers": []
-  },
-  {
-    "title": "Deutsche Bahn: Bundesnetzagenturchef kritisiert Chaos bei Baustellen",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen-a-93cd42cc-cbc6-4050-908f-50469f6738cc#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T10:46:00.000Z",
-    "excerpt": "Nur 17 Prozent der Baustellen im Fernverkehr kündigt die Bahn rechtzeitig an. Der Chef der Bundesnetzagentur spricht von »Chaos« und verpflichtet den Konzern zu Entschädigungen und einem Zeitplan.",
-    "tickers": []
-  },
-  {
-    "title": "Goldpreis: So könnte Gold 2027 performen",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/goldpreis-nach-den-kursverlusten-kann-sich-gold-2027-erholen/100273677.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T09:55:56.000Z",
-    "excerpt": "Das Edelmetall hat das schlechteste Jahr seit mehr als einem Jahrzehnt hinter sich. 2027 jedoch ändern sich manche Faktoren, die den Preis beeinflussen. Was Analysten prognostizieren.",
-    "tickers": []
-  },
-  {
-    "title": "Blinder Fleck in Reformdebatte: Im Rentenstreit wird das gewichtigste Detail bislang ignoriert",
-    "url": "https://www.n-tv.de/wirtschaft/Im-Rentenstreit-wird-das-gewichtigste-Detail-bislang-ignoriert-id31672528.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-27T09:35:39.000Z",
-    "excerpt": "Der Streit um die &quot;Rente mit 63&quot; hat die Rentenreform der schwarz-roten Koalition ins kommende Jahr verschoben. Neue Modellrechnungen zeigen, dass andere Vorschläge weit schwerer wiegen. Besonders brisant ist ein bislang kaum beac",
-    "tickers": []
-  },
-  {
-    "title": "Subventionen greifen um sich: Deutsche Schiffbauer beklagen globale Wettbewerbsverzerrung",
-    "url": "https://www.n-tv.de/wirtschaft/Deutsche-Schiffbauer-beklagen-globale-Wettbewerbsverzerrung-id31680953.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-27T08:33:46.000Z",
-    "excerpt": "China dominiert den Schiffbau - mithilfe von Subventionen. Mehrere Staaten reagieren auf die chinesische Dominanz ihrerseits mit Industrieprogrammen. Die deutschen Schiffsbauer gucken in die Röhre.",
-    "tickers": []
-  },
-  {
-    "title": "Niedrigere Beiträge: Welche Krankenkassen jetzt günstiger werden",
-    "url": "https://www.faz.net/aktuell/finanzen/welche-krankenkassen-jetzt-guenstiger-werden-accg-201799841.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-27T08:31:55.000Z",
-    "excerpt": "Das gab es schon lange nicht mehr: Mindestens 20 Krankenkassen senken im Januar die Beiträge. Sie werden bis zu 230 Euro im Jahr billiger. Hier kommen die günstigsten.",
-    "tickers": []
-  },
-  {
-    "title": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T08:30:00.000Z",
-    "excerpt": "Günstige E-Autos aus China sind für deutsche Hersteller eine starke Konkurrenz. Doch aktuelle Zahlen zeigen: Trotz hoher Exporte sind die Gewinne der chinesischen Produzenten abgesackt.",
-    "tickers": []
-  },
-  {
-    "title": "Giftige Schwermetalle in Fluss: Chile legt Skandal-Mine still und verhängt Umweltnotstand",
-    "url": "https://www.n-tv.de/wirtschaft/Chile-legt-Skandal-Mine-still-und-verhaengt-Umweltnotstand-id31680814.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-27T08:19:20.000Z",
-    "excerpt": "Der chilenische Präsident Kast ruft einen Umweltnotstand in der Hauptstadt Santiago aus. Grund ist kontaminiertes Flusswasser durch Schwermetalle aus einer Kupfermine. Das verantwortliche Unternehmen muss den Betrieb zunächst einstellen. Ex",
-    "tickers": []
-  },
-  {
-    "title": "Aktien: Wie die Gen Z Geld ausgibt – und wie Anleger davon profitieren können",
-    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-wie-die-gen-z-geld-ausgibt-und-wie-anleger-davon-profitieren/100274351.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T08:16:46.000Z",
-    "excerpt": "Die Gen Z wird kaufkräftiger und bestimmt die Trends der Zukunft. Was zu ihren Lieblingsausgaben zählt und welchen Unternehmen es besonders gut gelingt, die Zielgruppe zu erreichen.",
-    "tickers": []
-  },
-  {
-    "title": "Geldanlage: »Von einer Blase zu sprechen wäre absurd. Die Ausgangslage für ETF-Investoren ist gut«",
-    "url": "https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T07:16:00.000Z",
-    "excerpt": "Auch wenn die Börsen wackeln: Fondsexperte Gerd Kommer glaubt weiter an ordentliche Renditen. Hier erklärt er außerdem, warum 2027 zum Schnäppchenjahr für Immobilienkäufer werden könnte.",
-    "tickers": []
-  },
-  {
-    "title": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
-    "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-27T07:00:00.000Z",
-    "excerpt": "Der Wohnimmobilienmarkt verliert aktuell an Schwung. Wie aber geht es im kommenden Jahr weiter? Diese grundlegenden Entwicklungen erwarten Experten.",
-    "tickers": []
-  },
-  {
-    "title": "Krankenkassen halten Sieben-Tage-Garantie für Facharzttermin für unzureichend",
-    "url": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T06:39:00.000Z",
-    "excerpt": "Kassenpatienten sollen schneller an Facharzttermine kommen, Gesundheitsminister Linnemann strebt eine Sieben-Tage-Garantie an. Aus Sicht des GKV-Spitzenverbands reicht das nicht aus.",
-    "tickers": []
-  },
-  {
-    "title": "Ruinöser Exportboom: Gewinne chinesischer Autobauer brechen um 30 Prozent ein",
-    "url": "https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-27T06:15:32.000Z",
-    "excerpt": "China exportiert so viele Autos wie nie zuvor. In den Büchern der Autobauer spiegelt sich der Boom jedoch nicht wider. Auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Eine Rabattschlacht hinterlässt tiefe Spuren.",
-    "tickers": []
-  },
-  {
-    "title": "Rente: Reformstau in Berlin – warum die Frührente zum Fluch wird",
-    "url": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-27T05:40:00.000Z",
-    "excerpt": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
-    "tickers": []
-  },
-  {
-    "title": "Mehr Chancen, weniger Kosten: Das hat Deutschland aus dem Riester-Debakel gelernt",
-    "url": "https://www.n-tv.de/wirtschaft/Das-hat-Deutschland-aus-dem-Riester-Debakel-gelernt-id31627218.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-27T05:13:39.000Z",
-    "excerpt": "Die Riester-Rente war für die meisten Sparer ein teurer Flop. Das neue Altersvorsorgedepot soll nun die Lehren aus ihrem Scheitern ziehen. Ein wichtiger Baustein dafür fehlt allerdings bisher.",
-    "tickers": []
-  },
-  {
-    "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation ",
-    "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T05:00:20.000Z",
-    "excerpt": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
-    "tickers": []
-  },
-  {
-    "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
-    "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T05:00:20.000Z",
-    "excerpt": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
-    "tickers": []
-  },
-  {
-    "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T05:00:20.000Z",
-    "excerpt": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-    "tickers": []
-  },
-  {
-    "title": "Puddles, pucks and a probe at Britain’s biggest ice rink chain",
-    "url": "https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T05:00:20.000Z",
-    "excerpt": "Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies",
-    "tickers": []
-  },
-  {
-    "title": "‘Rome did not want this’: how Italy’s banking plan backfired",
-    "url": "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy",
-    "tickers": []
-  },
-  {
-    "title": "Inside Ukraine’s $12bn scam call centre industry",
-    "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-    "tickers": []
-  },
-  {
-    "title": "Why I buy the best winemakers’ cheapest wines",
-    "url": "https://www.ft.com/content/854a0c2a-3f33-482b-bbdf-4d11dfe34901",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "You needn’t spend hundreds of pounds to discover what makes a celebrated grower special. In many cases, £35 will do nicely, writes Noble Rot’s Dan Keeling",
-    "tickers": []
-  },
-  {
-    "title": "EU refuses to surrender frontier AI race to US and China ",
-    "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
-    "tickers": []
-  },
-  {
-    "title": "Private equity deal with corporate climate data group causes investor disquiet",
-    "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information",
-    "tickers": []
-  },
-  {
-    "title": "Gazans repay loans for destroyed homes",
-    "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "Palestinian banks are deducting payments for assets that often no longer exist ",
-    "tickers": []
-  },
-  {
-    "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T05:00:11.000Z",
-    "excerpt": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
-    "tickers": []
-  },
-  {
-    "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
-    "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-27T02:00:10.000Z",
-    "excerpt": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
-    "tickers": []
-  },
-  {
-    "title": "&quot;Kommunikation inakzeptabel&quot;: Bundesnetzagentur wirft Bahn Baustellen-Chaos vor",
-    "url": "https://www.n-tv.de/wirtschaft/Bundesnetzagentur-wirft-Bahn-Baustellen-Chaos-vor-id31680558.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-26T23:03:43.000Z",
-    "excerpt": "Die vielen Großbaustellen der Bahn rufen die Behörden auf den Plan. Netzagentur-Chef Müller bemängelt eine unzureichende Kommunikation und kündigt Entschädigungszahlungen an die Wettbewerber an, die schlecht informiert werden.",
-    "tickers": []
-  },
-  {
-    "title": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
-    "url": "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-26T20:12:00.000Z",
-    "excerpt": "Weniger Promille, mehr Disziplin: Viele Deutsche verzichten auf Alkohol – zum Leidwesen von Bars und Restaurants. Ein Gastronom rechnet vor, wie teuer sein Essen werden muss, wenn die Deutschen so abstinent bleiben.",
-    "tickers": []
-  },
-  {
-    "title": "Lebensmittel und Energiepreise: Verbraucherzentralen rechnen mit teurem Jahr 2027",
-    "url": "https://www.n-tv.de/wirtschaft/Verbraucherzentralen-rechnen-mit-teurem-Jahr-2027-id31680361.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-26T18:09:14.000Z",
-    "excerpt": "Hoffnung auf Preissenkungen für das kommende Jahr macht Ramona Pop nicht. Die Vorsitzende des Bundesverbands der Verbraucherzentralen fordert deshalb unter anderem, die Stromsteuern längerfristig zu senken.",
-    "tickers": []
-  },
-  {
-    "title": "Kriegsführung: Russlands Sabotage wird billiger",
-    "url": "https://www.faz.net/premium/weltwirtschaft/sicherheit/ki-und-robotik-veraendern-kriegsfuehrung-wie-europa-reagieren-muss-accg-201799120.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-26T17:51:59.000Z",
-    "excerpt": "Künstliche Intelligenz und Robotik werden zukünftige Kriege radikal verändern. Es ist höchste Zeit, die europäische Verteidigungsarchitektur anzupassen.",
-    "tickers": []
-  },
-  {
-    "title": "Nigeria: Etwa 40 Menschen sterben bei Gedränge um Spendenausgabe",
-    "url": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-bei-gedraenge-um-spendenausgabe-a-45371ed9-07e2-47ce-8bd5-b64463a18aff#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T17:44:00.000Z",
-    "excerpt": "Sie haben verzweifelt versucht, an Lebensmittel zu kommen. In Nigeria sind innerhalb von zwei Tagen mehrere Dutzend Menschen bei einem Massenandrang zu Tode gekommen.",
-    "tickers": []
-  },
-  {
-    "title": "Sachsen-Anhalt nach Siegmund-Wahl: Tote Bäume, geschlossene Fabriken, wachsende Angst",
-    "url": "https://www.spiegel.de/panorama/gesellschaft/sachsen-anhalt-nach-siegmund-wahl-tote-baeume-geschlossene-fabriken-wachsende-angst-a-47c26068-4c60-4d65-9f5b-0eebd61be42e#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T17:36:00.000Z",
-    "excerpt": "Helmut Engelmann ist der bekannteste lebende Wanderer im Harz. Auf seinen Touren sieht er tote Bäume, geschlossene Fabriken und ein Land, das nach rechts gekippt ist. Wie behält er seinen Mut?",
-    "tickers": []
-  },
-  {
-    "title": "Jahresrückblick SPIEGEL TV: Das Beben von Magdeburg, Kinder als Killer und die ukrainischen Drohnenjäger",
-    "url": "https://www.spiegel.de/panorama/jahresrueckblick-spiegel-tv-das-beben-von-magdeburg-kinder-als-killer-und-die-ukrainischen-drohnenjaeger-a-3cba2156-503c-451b-8206-8c5cc20284c3#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T17:29:00.000Z",
-    "excerpt": "Extremisten von rechts und links, ein Kanzler am Limit und Putins Vernichtungsfeldzug in der Ukraine. Worüber SPIEGEL-TV-Reporter in diesem Jahr berichtet haben – und wo sie in größte Gefahr gerieten.",
-    "tickers": []
-  },
-  {
-    "title": "Rheinland-Pfalz: Eine Koalition in Geberlaune",
-    "url": "https://www.faz.net/aktuell/politik/inland/rheinland-pfalz-neue-schulden-statt-priorisierung-accg-201777185.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-26T17:21:28.000Z",
-    "excerpt": "Der rheinland-pfälzische Ministerpräsident Gordon Schnieder hat bundespolitisch an Statur gewonnen. Doch im Land setzt er auf hohe Verschuldung und geht Konflikten aus dem Weg.",
-    "tickers": []
-  },
-  {
-    "title": "Polen fängt russischen Aufklärungsflieger über der Ostsee ab",
-    "url": "https://www.spiegel.de/ausland/polen-faengt-russischen-aufklaerungsflieger-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T17:18:00.000Z",
-    "excerpt": "Die polnische Luftwaffe hat ein russisches Aufklärungsflugzeug im Ostseeraum abgefangen. Der Verteidigungsminister spricht von einer Provokation.",
-    "tickers": []
-  },
-  {
-    "title": "Kuba-Krise: US-Militär verlegt offenbar Tankflugzeuge nach Florida",
-    "url": "https://www.spiegel.de/ausland/kuba-krise-us-militaer-verlegt-offenbar-tankflugzeuge-nach-florida-a-58001b51-fdbc-4731-b2e9-c299f063a4d2#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T17:11:00.000Z",
-    "excerpt": "Die Krise zwischen Washington und Havanna spitzt sich zu. Ein Kriegsschiff wird gesichtet, Tankflugzeuge landen in Florida. Offenbar zieht Donald Trump in der Region Militär zusammen.",
-    "tickers": []
-  },
-  {
-    "title": "Testament: Vererben wie Warren Buffett",
-    "url": "https://www.faz.net/aktuell/finanzen/warren-buffetts-testament-was-deutschland-bei-der-erbschaftsteuer-aendern-muss-201784847.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-26T17:02:15.000Z",
-    "excerpt": "Warren Buffett hat Mitarbeitern und Nachbarn Geld vererbt. In Deutschland müssten die Bedachten darauf hohe Steuern zahlen. Das muss sich ändern.",
-    "tickers": []
-  },
-  {
-    "title": "Malediven: Inselstaat wollte Weihnachtsfeiern verbieten",
-    "url": "https://www.spiegel.de/ausland/malediven-inselstaat-wollte-weihnachtsfeiern-verbieten-a-a34ba3a2-0a14-4e14-bf6a-e1d9d5b8f061#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T16:36:00.000Z",
-    "excerpt": "Keine Weihnachtsbäume, keine Weihnachtsmänner: Auf den Malediven sollten Touristen auf das Fest verzichten. Nun wurde das Verbot einkassiert – womöglich aufgrund von Druck aus Washington.",
-    "tickers": []
-  },
-  {
-    "title": "Wohnungsmarkt in Hamburg: Wie 15 junge Menschen im Großraumbüro wohnen",
-    "url": "https://www.spiegel.de/start/wohnungsmarkt-in-hamburg-wie-15-junge-menschen-im-grossraumbuero-wohnen-a-b641a2b0-1766-460d-89fe-e360691605e2#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T16:26:00.000Z",
-    "excerpt": "In deutschen Großstädten sehnen sich Tausende nach einer Wohnung, während riesige Büroflächen leer stehen. Aber kann man in Gewerberäumen wirklich leben? 15 Menschen versuchen es.",
-    "tickers": []
-  },
-  {
-    "title": "Patrice Aminati spricht über Metastasen und Gehirn-OP",
-    "url": "https://www.spiegel.de/panorama/leute/patrice-aminati-spricht-ueber-metastasen-und-gehirn-op-a-7a4131a9-925b-4172-946a-3b03abae63b1#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T16:24:00.000Z",
-    "excerpt": "»Ich habe nur noch wenige Asse im Ärmel«: Influencerin Patrice Aminati berichtet in einem Podcast über ihren Kampf gegen den Krebs. Sie bete jeden Morgen.",
-    "tickers": []
-  },
-  {
-    "title": "Umgang mit Familien: Wie die Politik prokrastiniert, wenn es um Kinder geht",
-    "url": "https://www.faz.net/aktuell/politik/inland/wie-die-politik-prokrastiniert-wenn-es-um-kinder-geht-accg-201759562.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-26T15:52:03.000Z",
-    "excerpt": "An Weihnachten feiern wir das Kind in der Krippe. Unsere eigenen Kinder werden von Politik und Gesellschaft aber viel zu oft übersehen.",
-    "tickers": []
-  },
-  {
-    "title": "Deutschland Liveblog: Syrische Mutter und Tochter aus dem Münchner Transitbereich abgeschoben",
-    "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-syrerinnen-vom-muenchner-flughafen-abgeschoben-faz-110093143.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-26T15:47:20.000Z",
-    "excerpt": "Nach sechs Wochen im Flughafen München sind Mutter und Tochter wohl in Damaskus gelandet +++ DGB-Chefin warnt vor chinesischen Dumpingprodukten +++ alle Entwicklungen im Liveblog",
-    "tickers": []
-  },
-  {
-    "title": "Premier League: Nicolas Jackson führt Aston Villa zum Sieg gegen Leeds United",
-    "url": "https://www.spiegel.de/sport/fussball/premier-league-nicolas-jackson-fuehrt-aston-villa-zum-sieg-gegen-leeds-united-a-1d43aa60-a3a8-4e39-b8ed-1dc4a71ae21b#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T15:09:00.000Z",
-    "excerpt": "Nur Erling Haaland hat in dieser Premier-League-Saison mehr Tore erzielt als Nicolas Jackson. Auch am Weihnachtsspieltag trifft der Ex-Bayern-Stürmer. Danach profitiert sein Club Aston Villa von einem absurden Eigentor.",
-    "tickers": []
-  },
-  {
-    "title": "Journalismus im Wandel: »Ich werde mir von meinem Gehalt vermutlich kein Haus leisten können, das nervt« – »In deinem Alter hat bei uns allerdings niemand davon geträumt, ein Haus zu kaufen«",
-    "url": "https://www.spiegel.de/kultur/journalismus-im-wandel-ich-werde-mir-von-meinem-gehalt-vermutlich-kein-haus-leisten-koennen-das-nervt-in-deinem-alter-hat-bei-uns-allerdings-niemand-davon-getraeumt-ein-haus-zu-kaufen-a-6bd1316e-1314-46d5-ad3e-d118937b3f23#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-26T15:08:00.000Z",
-    "excerpt": "Als Barbara Supp beim SPIEGEL anfing, gab es in der Redaktion viel Geld, wenige Frauen und reichlich Selbstbewusstsein. Sylvie Gühmann erlebt ein anderes Haus. Zwei Reporterinnen darüber, was besser geworden ist. Und was schlechter.",
-    "tickers": []
-  },
-  {
-    "title": "Börse: Warum Strategen auch 2027 auf Japan setzen",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-26T15:00:00.000Z",
-    "excerpt": "Die KI-Euphorie ist verflogen, doch Japans Börse bleibt der heimliche Gewinner des Jahres. Drei Risiken könnten das Bild 2027 trüben. Dennoch erwarten Strategen neue Höchststände.",
-    "tickers": []
-  },
-  {
-    "title": "Arbeiten ohne Ablenkung: Wieso ich meinem Macbook das Internet genommen habe",
-    "url": "https://www.faz.net/aktuell/besser-leben/stil/writer-deck-wieso-ich-meinem-macbook-die-wlan-karte-ausgebaut-habe-accg-201683355.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-26T14:46:47.000Z",
-    "excerpt": "Der Job unserer Autorin ist es, zu schreiben. Doch die modernen Geräte machen es ihr so schwer, konzentriert zu arbeiten, dass sie einen drastischen Schritt geht. Seitdem weiß sie wieder, was Fokus ist.",
     "tickers": []
   }
 ]
