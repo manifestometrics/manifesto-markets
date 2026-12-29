@@ -1,10 +1,194 @@
 [
   {
-    "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+    "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T17:58:09.000Z",
+    "excerpt": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
+    "tickers": []
+  },
+  {
+    "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T17:42:24.000Z",
+    "excerpt": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
+    "tickers": []
+  },
+  {
+    "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T17:26:00.000Z",
+    "excerpt": "Soybeans edged higher with top importer China reportedly snatching up US cargoes in the wake of an easing in prices Monday, bringing the Asia nation closer to meeting a commitment to buy 25 million tons of American supplies this year.",
+    "tickers": []
+  },
+  {
+    "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T17:11:52.000Z",
+    "excerpt": "Traders are loading up on call options on technology stocks, expecting a rally in early 2027 following a bleak end to the year.",
+    "tickers": []
+  },
+  {
+    "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T17:10:29.000Z",
+    "excerpt": "Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms’ fortunes there.",
+    "tickers": []
+  },
+  {
+    "title": "S&P 500 Forms ‘Death Cross’ Signal as Stocks Slip on Cuba, Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T13:41:04.000Z",
+    "excerpt": "US stocks deepened their slide on Tuesday, dragged down by worries over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
+    "tickers": []
+  },
+  {
+    "title": "(5th LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+    "url": "https://en.yna.co.kr/view/AEN20261229002255315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T12:46:58.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- The Constitutional Court on Tuesday held the first pr...",
+    "tickers": []
+  },
+  {
+    "title": "(4th LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+    "url": "https://en.yna.co.kr/view/AEN20261229002254315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T11:14:00.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- The Constitutional Court on Tuesday held the first pr...",
+    "tickers": []
+  },
+  {
+    "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T10:31:20.000Z",
+    "excerpt": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
+    "tickers": []
+  },
+  {
+    "title": "398,000 records of foreigners' personal info leaked in cyberattack on justice ministry websites",
+    "url": "https://en.yna.co.kr/view/AEN20261229009600315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T10:30:06.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- South Korea&apos;s justice ministry said Tuesday that arou...",
+    "tickers": []
+  },
+  {
+    "title": "(3rd LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+    "url": "https://en.yna.co.kr/view/AEN20261229002253315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T09:51:32.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- The Constitutional Court on Tuesday held the first pr...",
+    "tickers": []
+  },
+  {
+    "title": "Official in charge of hiring nat'l football team coaches resigns",
+    "url": "https://en.yna.co.kr/view/AEN20261229009300315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T08:44:17.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- The lead official of a subcommittee at the national f...",
+    "tickers": []
+  },
+  {
+    "title": "(2nd LD) Lee reiterates push for balanced development, says nation's fate depends on it",
+    "url": "https://en.yna.co.kr/view/AEN20261229002852315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T08:12:10.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- President Lee Jae Myung on Tuesday reiterated his com...",
+    "tickers": []
+  },
+  {
+    "title": "S. Korea to issue 219.8 tln won in state bonds in 2027",
+    "url": "https://en.yna.co.kr/view/AEN20261229005800320",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T08:00:04.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- South Korea plans to issue state bonds worth 219.8 tr...",
+    "tickers": []
+  },
+  {
+    "title": "(LEAD) PM pledges to uncover truth behind 2024 plane crash on second anniversary",
+    "url": "https://en.yna.co.kr/view/AEN20261229005151315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T08:00:04.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- Prime Minister Han Seong-sook pledged Tuesday to thor...",
+    "tickers": []
+  },
+  {
+    "title": "Gov't finalizes 4 cities, counties to host new correctional facilities",
+    "url": "https://en.yna.co.kr/view/AEN20261229008600315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T07:59:05.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- Four cities and counties have been chosen to host new...",
+    "tickers": []
+  },
+  {
+    "title": "Yonhap News Summary",
+    "url": "https://en.yna.co.kr/view/AEN20261229008200315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T07:55:58.000Z",
+    "excerpt": "The following is the second summary of major stories moved by Yonhap News Agency...",
+    "tickers": []
+  },
+  {
+    "title": "Seoul to maintain heightened cybersecurity measures over year-end, New Year period",
+    "url": "https://en.yna.co.kr/view/AEN20261229007900315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T07:53:37.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- The government will maintain heightened cybersecurity...",
+    "tickers": []
+  },
+  {
+    "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+    "url": "https://en.yna.co.kr/view/AEN20261229007800315",
+    "source": "Yonhap News (English)",
+    "publishedAt": "2026-12-29T07:49:48.000Z",
+    "excerpt": "SEOUL, Dec. 29 (Yonhap) -- The U.S. airstrikes on Cuba are likely to deepen Nort...",
+    "tickers": []
+  },
+  {
+    "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T03:58:23.000Z",
+    "excerpt": "US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.",
+    "tickers": []
+  },
+  {
+    "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T02:46:48.000Z",
+    "excerpt": "Aluminum declined as trading resumed in London after the Christmas break, with the biggest squeeze the market has seen in decades continuing to show signs of cooling.",
+    "tickers": []
+  },
+  {
+    "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-29T00:07:45.000Z",
+    "excerpt": "Gold fell as Treasury yields rose on concerns that American airstrikes against Cuba will impact the US fiscal outlook and stoke inflation.",
+    "tickers": []
+  },
+  {
+    "title": "Latest Oil Market News and Analysis for Dec. 29",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-28T23:08:52.000Z",
+    "excerpt": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
+    "tickers": []
+  },
+  {
+    "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
     "source": "Bloomberg — Markets",
     "publishedAt": "2026-12-28T22:17:00.000Z",
-    "excerpt": "Asian stocks were poised for broad gains on Tuesday as investors looked past the initial fallout from US strikes on Cuba, which sparked a haven-driven dollar rally and weighed on riskier assets and commodities.",
+    "excerpt": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose.",
     "tickers": []
   },
   {
@@ -453,190 +637,6 @@
     "source": "Yonhap News (English)",
     "publishedAt": "2026-12-26T00:39:56.000Z",
     "excerpt": "SEOUL, Dec. 26 (Yonhap) -- The coldest weather of the season hit South Korea on ...",
-    "tickers": []
-  },
-  {
-    "title": "Top headlines in major S. Korean newspapers",
-    "url": "https://en.yna.co.kr/view/AEN20261226000500315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-26T00:09:57.000Z",
-    "excerpt": "SEOUL, Dec. 26 (Yonhap) -- The following are the top headlines in major South Ko...",
-    "tickers": []
-  },
-  {
-    "title": "N. Korean leader attends opening ceremony of new ski resort",
-    "url": "https://en.yna.co.kr/view/AEN20261226000200315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T23:08:58.000Z",
-    "excerpt": "SEOUL, Dec. 26 (Yonhap) -- North Korean leader Kim Jong-un has attended an openi...",
-    "tickers": []
-  },
-  {
-    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T22:13:06.000Z",
-    "excerpt": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates  and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest pu",
-    "tickers": []
-  },
-  {
-    "title": "Charley Ellis on the Power of Compounding ",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T22:01:32.000Z",
-    "excerpt": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates  and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest pu",
-    "tickers": []
-  },
-  {
-    "title": "More than 100 flights to, from Jeju canceled amid strong winds",
-    "url": "https://en.yna.co.kr/view/AEN20261225003900315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T13:17:42.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- More than 100 flights to and from the southern resort...",
-    "tickers": []
-  },
-  {
-    "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T11:10:06.000Z",
-    "excerpt": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened?\n\nJavier Blas joins Stacey Vanek Smith and Max Chafkin on the ",
-    "tickers": []
-  },
-  {
-    "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T11:06:16.000Z",
-    "excerpt": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-    "tickers": []
-  },
-  {
-    "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T10:41:03.000Z",
-    "excerpt": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
-    "tickers": []
-  },
-  {
-    "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T10:26:54.000Z",
-    "excerpt": "How is McDonald’s restaurant decor “brilliantly designed for fast food”?\n\nOn this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everythin",
-    "tickers": []
-  },
-  {
-    "title": "Lee prays for national peace, unity at Christmas services",
-    "url": "https://en.yna.co.kr/view/AEN20261225003800315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T10:26:23.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- President Lee Jae Myung attended Christian and Cathol...",
-    "tickers": []
-  },
-  {
-    "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T10:20:18.000Z",
-    "excerpt": "Eleven Madison Park was featured in The World’s 50 Best Restaurants list in past years, but it was Shake Shack that kept the restaurant afloat years prior.\n\nOn this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Da",
-    "tickers": []
-  },
-  {
-    "title": "(LEAD) 7 injured in fire at multiunit residential building in southern Seoul",
-    "url": "https://en.yna.co.kr/view/AEN20261225003751315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T09:51:37.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- Seven people were injured Friday in a fire that broke...",
-    "tickers": []
-  },
-  {
-    "title": "2 injured in fire at multi-unit residential building in southern Seoul",
-    "url": "https://en.yna.co.kr/view/AEN20261225003700315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T09:17:22.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- Two people were injured Friday in a fire that broke o...",
-    "tickers": []
-  },
-  {
-    "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T09:00:27.000Z",
-    "excerpt": "A conversation with the founder of Union Square Hospitality Group.",
-    "tickers": []
-  },
-  {
-    "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
-    "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T09:00:00.000Z",
-    "excerpt": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining rest",
-    "tickers": []
-  },
-  {
-    "title": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
-    "url": "https://en.yna.co.kr/view/AEN20261225002900315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T08:23:57.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- South Korea and Japan agreed Friday to work together ...",
-    "tickers": []
-  },
-  {
-    "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T08:04:38.000Z",
-    "excerpt": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
-    "tickers": []
-  },
-  {
-    "title": "(LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
-    "url": "https://en.yna.co.kr/view/AEN20261225002551320",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T07:44:10.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- The personal information of an estimated 860,000 peop...",
-    "tickers": []
-  },
-  {
-    "title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
-    "url": "https://en.yna.co.kr/view/AEN20261225002200315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T06:29:59.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to S...",
-    "tickers": []
-  },
-  {
-    "title": "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
-    "url": "https://en.yna.co.kr/view/AEN20261225002500320",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T06:22:51.000Z",
-    "excerpt": "SEOUL, Dec. 25 (Yonhap) -- The personal information of an estimated 860,000 peop...",
-    "tickers": []
-  },
-  {
-    "title": "(URGENT) Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers",
-    "url": "https://en.yna.co.kr/view/AEN20261225002400315",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T06:02:41.000Z",
-    "excerpt": "(END)",
-    "tickers": []
-  },
-  {
-    "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-25T05:08:12.000Z",
-    "excerpt": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
-    "tickers": []
-  },
-  {
-    "title": "Today in Korean history",
-    "url": "https://en.yna.co.kr/view/AEN20261225001300320",
-    "source": "Yonhap News (English)",
-    "publishedAt": "2026-12-25T05:00:00.000Z",
-    "excerpt": "Dec. 26\n",
     "tickers": []
   }
 ]

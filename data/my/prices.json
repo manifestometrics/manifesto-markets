@@ -1,10 +1,10 @@
 {
   "5326.KL": {
-    "price": 3.21,
-    "change": -0.16,
-    "changePct": -4.75,
+    "price": 3.23,
+    "change": -0.14,
+    "changePct": -4.15,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:59:44.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -89,11 +89,11 @@
     ]
   },
   "1015.KL": {
-    "price": 6.47,
-    "change": -0.23,
-    "changePct": -3.43,
+    "price": 6.6,
+    "change": -0.1,
+    "changePct": -1.49,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:48.000Z",
+    "asOf": "2026-12-29T08:54:11.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -178,11 +178,11 @@
     ]
   },
   "6888.KL": {
-    "price": 1.73,
-    "change": 0.15,
-    "changePct": 9.49,
+    "price": 1.76,
+    "change": 0.18,
+    "changePct": 11.39,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:58:01.000Z",
+    "asOf": "2026-12-29T08:50:01.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -267,11 +267,11 @@
     ]
   },
   "6947.KL": {
-    "price": 2.45,
-    "change": 0.08,
-    "changePct": 3.38,
+    "price": 2.48,
+    "change": 0.11,
+    "changePct": 4.64,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:52:40.000Z",
+    "asOf": "2026-12-29T08:50:20.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -356,11 +356,11 @@
     ]
   },
   "1023.KL": {
-    "price": 7.52,
-    "change": 0.23,
-    "changePct": 3.16,
+    "price": 7.61,
+    "change": 0.32,
+    "changePct": 4.39,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:55:46.000Z",
+    "asOf": "2026-12-29T08:56:49.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -445,11 +445,11 @@
     ]
   },
   "5398.KL": {
-    "price": 4.21,
-    "change": -0.31,
-    "changePct": -6.86,
+    "price": 4.31,
+    "change": -0.21,
+    "changePct": -4.65,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:59:42.000Z",
+    "asOf": "2026-12-29T08:55:50.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -534,11 +534,11 @@
     ]
   },
   "5819.KL": {
-    "price": 20.88,
-    "change": -0.2,
-    "changePct": -0.95,
+    "price": 20.9,
+    "change": -0.18,
+    "changePct": -0.85,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:01.000Z",
+    "asOf": "2026-12-29T08:50:01.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -627,7 +627,7 @@
     "change": -0.5,
     "changePct": -6.33,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:54:24.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -712,11 +712,11 @@
     ]
   },
   "1961.KL": {
-    "price": 4.18,
-    "change": -0.25,
-    "changePct": -5.64,
+    "price": 4.2,
+    "change": -0.23,
+    "changePct": -5.19,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:58:16.000Z",
+    "asOf": "2026-12-29T08:59:03.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -801,11 +801,11 @@
     ]
   },
   "2445.KL": {
-    "price": 21.3,
-    "change": -0.16,
-    "changePct": -0.75,
+    "price": 21.32,
+    "change": -0.14,
+    "changePct": -0.65,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:55:03.000Z",
+    "asOf": "2026-12-29T08:54:16.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -890,11 +890,11 @@
     ]
   },
   "1155.KL": {
-    "price": 10.12,
-    "change": -0.22,
-    "changePct": -2.13,
+    "price": 10.32,
+    "change": -0.02,
+    "changePct": -0.19,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:58:15.000Z",
+    "asOf": "2026-12-29T08:57:42.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -979,11 +979,11 @@
     ]
   },
   "6012.KL": {
-    "price": 3.68,
-    "change": -0.1,
-    "changePct": -2.65,
+    "price": 3.67,
+    "change": -0.11,
+    "changePct": -2.91,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:01.000Z",
+    "asOf": "2026-12-29T08:52:02.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1068,11 +1068,11 @@
     ]
   },
   "3816.KL": {
-    "price": 8.27,
-    "change": 0.17,
-    "changePct": 2.1,
+    "price": 8.37,
+    "change": 0.27,
+    "changePct": 3.33,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:59:04.000Z",
+    "asOf": "2026-12-29T08:50:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1157,11 +1157,11 @@
     ]
   },
   "5296.KL": {
-    "price": 1.08,
-    "change": 0.03,
-    "changePct": 2.86,
+    "price": 1.09,
+    "change": 0.04,
+    "changePct": 3.81,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:54:00.000Z",
+    "asOf": "2026-12-29T08:57:02.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1246,11 +1246,11 @@
     ]
   },
   "4707.KL": {
-    "price": 97.84,
-    "change": 2.18,
-    "changePct": 2.28,
+    "price": 97.68,
+    "change": 2.02,
+    "changePct": 2.11,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:50:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1335,11 +1335,11 @@
     ]
   },
   "5183.KL": {
-    "price": 3.72,
-    "change": -0.18,
-    "changePct": -4.62,
+    "price": 3.73,
+    "change": -0.17,
+    "changePct": -4.36,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:51:43.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1424,11 +1424,11 @@
     ]
   },
   "5681.KL": {
-    "price": 19.44,
-    "change": 0.04,
-    "changePct": 0.21,
+    "price": 19.5,
+    "change": 0.1,
+    "changePct": 0.52,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:01.000Z",
+    "asOf": "2026-12-29T08:53:51.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1513,11 +1513,11 @@
     ]
   },
   "6033.KL": {
-    "price": 18.1,
-    "change": 0.66,
-    "changePct": 3.78,
+    "price": 18.08,
+    "change": 0.64,
+    "changePct": 3.67,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:56:06.000Z",
+    "asOf": "2026-12-29T08:51:28.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1602,11 +1602,11 @@
     ]
   },
   "4065.KL": {
-    "price": 8.34,
-    "change": -0.81,
-    "changePct": -8.85,
+    "price": 8.37,
+    "change": -0.78,
+    "changePct": -8.52,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:55:10.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1691,11 +1691,11 @@
     ]
   },
   "8869.KL": {
-    "price": 6.57,
-    "change": -0.23,
-    "changePct": -3.38,
+    "price": 6.68,
+    "change": -0.12,
+    "changePct": -1.76,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:51:10.000Z",
+    "asOf": "2026-12-29T08:50:01.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1780,11 +1780,11 @@
     ]
   },
   "1295.KL": {
-    "price": 4.59,
-    "change": -0.11,
-    "changePct": -2.34,
+    "price": 4.61,
+    "change": -0.09,
+    "changePct": -1.91,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:59:54.000Z",
+    "asOf": "2026-12-29T08:59:57.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1869,11 +1869,11 @@
     ]
   },
   "7084.KL": {
-    "price": 3.72,
-    "change": -0.22,
-    "changePct": -5.58,
+    "price": 3.74,
+    "change": -0.2,
+    "changePct": -5.08,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:23.000Z",
+    "asOf": "2026-12-29T08:51:29.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -1958,11 +1958,11 @@
     ]
   },
   "1066.KL": {
-    "price": 7.42,
-    "change": -0.17,
-    "changePct": -2.24,
+    "price": 7.5,
+    "change": -0.09,
+    "changePct": -1.19,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:57:57.000Z",
+    "asOf": "2026-12-29T08:59:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2047,11 +2047,11 @@
     ]
   },
   "5285.KL": {
-    "price": 5.83,
-    "change": -0.17,
-    "changePct": -2.83,
+    "price": 5.89,
+    "change": -0.11,
+    "changePct": -1.83,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:53:54.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2136,11 +2136,11 @@
     ]
   },
   "4197.KL": {
-    "price": 2.18,
-    "change": 0.13,
-    "changePct": 6.34,
+    "price": 2.21,
+    "change": 0.16,
+    "changePct": 7.8,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:56:07.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2225,11 +2225,11 @@
     ]
   },
   "5211.KL": {
-    "price": 4.28,
-    "change": 0.07,
-    "changePct": 1.66,
+    "price": 4.37,
+    "change": 0.16,
+    "changePct": 3.8,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:55:26.000Z",
+    "asOf": "2026-12-29T08:50:02.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2314,11 +2314,11 @@
     ]
   },
   "4863.KL": {
-    "price": 7.15,
-    "change": -0.24,
-    "changePct": -3.25,
+    "price": 7.23,
+    "change": -0.16,
+    "changePct": -2.17,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:50:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2403,11 +2403,11 @@
     ]
   },
   "5347.KL": {
-    "price": 12.4,
-    "change": -0.1,
-    "changePct": -0.8,
+    "price": 12.54,
+    "change": 0.04,
+    "changePct": 0.32,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:57:46.000Z",
+    "asOf": "2026-12-29T08:57:55.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2492,11 +2492,11 @@
     ]
   },
   "4677.KL": {
-    "price": 1.6,
-    "change": -0.09,
-    "changePct": -5.33,
+    "price": 1.65,
+    "change": -0.04,
+    "changePct": -2.37,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:51:56.000Z",
+    "asOf": "2026-12-29T08:53:41.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2581,11 +2581,11 @@
     ]
   },
   "6742.KL": {
-    "price": 3.47,
-    "change": -0.42,
-    "changePct": -10.8,
+    "price": 3.55,
+    "change": -0.34,
+    "changePct": -8.74,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:53:09.000Z",
+    "asOf": "2026-12-29T08:59:34.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2670,11 +2670,11 @@
     ]
   },
   "2488.KL": {
-    "price": 4.54,
-    "change": -0.15,
-    "changePct": -3.2,
+    "price": 4.58,
+    "change": -0.11,
+    "changePct": -2.35,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:54:16.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2759,11 +2759,11 @@
     ]
   },
   "5258.KL": {
-    "price": 1.85,
-    "change": 0,
-    "changePct": 0,
+    "price": 1.87,
+    "change": 0.02,
+    "changePct": 1.08,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:54:20.000Z",
+    "asOf": "2026-12-29T08:50:26.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2852,7 +2852,7 @@
     "change": 0,
     "changePct": 0,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:50:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -2941,7 +2941,7 @@
     "change": 0.06,
     "changePct": 19.3,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:57:02.000Z",
+    "asOf": "2026-12-29T08:58:50.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3026,11 +3026,11 @@
     ]
   },
   "1818.KL": {
-    "price": 8.12,
-    "change": -0.09,
-    "changePct": -1.1,
+    "price": 8.07,
+    "change": -0.14,
+    "changePct": -1.71,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:51:58.000Z",
+    "asOf": "2026-12-29T08:54:37.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3115,11 +3115,11 @@
     ]
   },
   "3689.KL": {
-    "price": 20.32,
-    "change": 0.16,
-    "changePct": 0.79,
+    "price": 20.7,
+    "change": 0.54,
+    "changePct": 2.68,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:55:10.000Z",
+    "asOf": "2026-12-29T08:53:54.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3204,11 +3204,11 @@
     ]
   },
   "4715.KL": {
-    "price": 1.07,
-    "change": -0.04,
-    "changePct": -3.6,
+    "price": 1.09,
+    "change": -0.02,
+    "changePct": -1.8,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:59:04.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3293,11 +3293,11 @@
     ]
   },
   "3255.KL": {
-    "price": 13.48,
-    "change": 0.48,
-    "changePct": 3.69,
+    "price": 13.76,
+    "change": 0.76,
+    "changePct": 5.85,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:40:17.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3382,11 +3382,11 @@
     ]
   },
   "6599.KL": {
-    "price": 1.01,
-    "change": 0.05,
-    "changePct": 5.21,
+    "price": 1,
+    "change": 0.04,
+    "changePct": 4.17,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:43:16.000Z",
+    "asOf": "2026-12-29T08:50:27.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3471,11 +3471,11 @@
     ]
   },
   "5106.KL": {
-    "price": 1.78,
-    "change": 0.06,
-    "changePct": 3.49,
+    "price": 1.77,
+    "change": 0.05,
+    "changePct": 2.91,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:46.000Z",
+    "asOf": "2026-12-29T08:50:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3560,11 +3560,11 @@
     ]
   },
   "5248.KL": {
-    "price": 0.775,
-    "change": 0.01,
-    "changePct": 0.65,
+    "price": 0.79,
+    "change": 0.02,
+    "changePct": 2.6,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:57:02.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3653,7 +3653,7 @@
     "change": 0.03,
     "changePct": 7.32,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:02.000Z",
+    "asOf": "2026-12-29T08:54:02.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3738,11 +3738,11 @@
     ]
   },
   "7204.KL": {
-    "price": 0.315,
-    "change": -0.05,
-    "changePct": -13.7,
+    "price": 0.325,
+    "change": -0.04,
+    "changePct": -10.96,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:01.000Z",
+    "asOf": "2026-12-29T08:59:52.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3827,11 +3827,11 @@
     ]
   },
   "5216.KL": {
-    "price": 0.24,
-    "change": -0.04,
-    "changePct": -12.73,
+    "price": 0.25,
+    "change": -0.03,
+    "changePct": -9.09,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:59:42.000Z",
+    "asOf": "2026-12-29T08:53:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -3916,11 +3916,11 @@
     ]
   },
   "7277.KL": {
-    "price": 1.96,
-    "change": -0.04,
-    "changePct": -2,
+    "price": 1.95,
+    "change": -0.05,
+    "changePct": -2.5,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:56:11.000Z",
+    "asOf": "2026-12-29T08:51:04.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -4005,11 +4005,11 @@
     ]
   },
   "7148.KL": {
-    "price": 1.16,
-    "change": 0.07,
-    "changePct": 6.42,
+    "price": 1.12,
+    "change": 0.03,
+    "changePct": 2.75,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:56:12.000Z",
+    "asOf": "2026-12-29T08:50:01.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -4094,11 +4094,11 @@
     ]
   },
   "8206.KL": {
-    "price": 1.59,
-    "change": 0.02,
-    "changePct": 1.27,
+    "price": 1.61,
+    "change": 0.04,
+    "changePct": 2.55,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:50:01.000Z",
+    "asOf": "2026-12-29T08:50:57.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -4183,11 +4183,11 @@
     ]
   },
   "0128.KL": {
-    "price": 4.25,
-    "change": -0.18,
-    "changePct": -4.06,
+    "price": 4.35,
+    "change": -0.08,
+    "changePct": -1.81,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:51:33.000Z",
+    "asOf": "2026-12-29T08:50:15.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -4272,11 +4272,11 @@
     ]
   },
   "5168.KL": {
-    "price": 0.985,
-    "change": -0.01,
-    "changePct": -1.01,
+    "price": 1.01,
+    "change": 0.02,
+    "changePct": 1.51,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:57:15.000Z",
+    "asOf": "2026-12-29T08:56:29.000Z",
     "series": [
       {
         "time": "2026-11-30",
@@ -4361,11 +4361,11 @@
     ]
   },
   "1082.KL": {
-    "price": 17,
-    "change": 0.02,
-    "changePct": 0.12,
+    "price": 17.22,
+    "change": 0.24,
+    "changePct": 1.41,
     "currency": "MYR",
-    "asOf": "2026-12-28T08:53:15.000Z",
+    "asOf": "2026-12-29T08:50:05.000Z",
     "series": [
       {
         "time": "2026-11-30",
