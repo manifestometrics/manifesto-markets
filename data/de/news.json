@@ -1,5 +1,597 @@
 [
   {
+    "title": "Brandkatastrophe Crans-Montana: »Ich sehe wieder ein wenig Licht«",
+    "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:59:00.000Z",
+    "excerpt": "Fünfzig Prozent seiner Haut sind verbrannt. Leonardo überlebte die Brandkatastrophe von Crans-Montana nur knapp, 41 Menschen starben in der Silvesternacht. Im Video spricht er über seinen Weg zurück ins Leben.",
+    "tickers": []
+  },
+  {
+    "title": "Crans-Montana: Wie Arthurs Mutter ein Jahr nach der Katastrophe trauert",
+    "url": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:59:00.000Z",
+    "excerpt": "Arthur war 16, als er beim Barbrand von Crans-Montana starb. Fast ein Jahr später hat seine Mutter ihm ein Zimmer eingerichtet. Sie wirft den Behörden Versagen vor und ringt um die Kraft, für ihr zweites Kind da zu sein.",
+    "tickers": []
+  },
+  {
+    "title": "Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
+    "url": "https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:58:00.000Z",
+    "excerpt": "Fast die gesamte Militärführung hat Xi Jinping zuletzt ausgewechselt. Das Budget der chinesischen Armee ist derweil explodiert. Das Ziel: Taiwan – und der Aufbau der KI-Kapazitäten.",
+    "tickers": []
+  },
+  {
+    "title": "Alexander Zverev verliert Spiel um Platz drei beim »Six Kings Slam«",
+    "url": "https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:54:00.000Z",
+    "excerpt": "Das sonst so erfolgreiche Sportjahr endet für Alexander Zverev mit einer Enttäuschung: Beim »Six Kings Slam« in Saudi-Arabien verlor der Weltranglistenerste das kleine Finale deutlich – die zweite Pleite binnen 48 Stunden.",
+    "tickers": []
+  },
+  {
+    "title": "Streit um Thronfolge: Protestzug für eine Prinzessin",
+    "url": "https://www.faz.net/aktuell/politik/ausland/prinzessin-aiko-und-der-kampf-um-den-japanischen-kaiserthron-201785265.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T19:43:02.000Z",
+    "excerpt": "Viele Japaner wünschen sich die Tochter des Kaisers Naruhito als seine Nachfolgerin. Doch die konservativen Eliten haben andere Pläne.",
+    "tickers": []
+  },
+  {
+    "title": "Wust von Vorschriften: „Wer baut überhaupt noch ein neues Pflegeheim bei den hohen Baukosten?“",
+    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/uwe-ufer-wie-bauvorschriften-pflegeheime-in-deutschland-verteuern-201802578.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T19:42:17.000Z",
+    "excerpt": "Dass Pflege heute so teuer ist, liege auch an den Bauvorschriften, sagt der Kölner Diakonie-Chef Uwe Ufer. Nordrhein-Westfalens Bauministerin Scharrenbach stimmt zu. Aber haben sie ein Gegenmittel?",
+    "tickers": []
+  },
+  {
+    "title": "England: Ehepaar und Sohn nach Fund von 84 verwahrlosten Hunden verurteilt",
+    "url": "https://www.spiegel.de/panorama/justiz/england-ehepaar-und-sohn-nach-fund-von-84-verwahrlosten-hunden-verurteilt-a-fbc86fd3-9fe8-48f3-8bc7-c6c821f10be8#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:28:00.000Z",
+    "excerpt": "In einem Haus im nordenglischen Doncaster haben Polizisten 84 unter erbärmlichen Bedingungen gehaltene Hunde entdeckt. Ein Gericht hat nun das Ehepaar und seinen Sohn verurteilt.",
+    "tickers": []
+  },
+  {
+    "title": "Dow, S&P 500, Nasdaq: US-Börsen im Minus – Fed stellt Zinserhöhungen in Aussicht",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-fed-stellt-zinserhoehungen-in-aussicht/100281136.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T19:12:00.000Z",
+    "excerpt": "Fed-Protokolle, KI-Regulierung, Kuba – die Börsen rutschen kurz vor Jahresende weiter ins Minus. Der Ausblick für 2027 bleibt damit volatil.",
+    "tickers": []
+  },
+  {
+    "title": "Sudan wirft Äthiopien Unterstützung der »Reitenden Teufel« (RSF) vor",
+    "url": "https://www.spiegel.de/ausland/sudan-wirft-aethiopien-unterstuetzung-der-reitenden-teufel-rsf-vor-a-83da2e11-85cc-4164-b21a-1c179f19a7f8#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:10:00.000Z",
+    "excerpt": "Die Beziehungen zwischen Khartum und Addis Abeba sind maximal angespannt: Beide Seiten werfen einander Einmischung in Konflikte vor. Nun kam es zum Showdown beim Uno-Sicherheitsrat – hinter verschlossenen Türen.",
+    "tickers": []
+  },
+  {
+    "title": "Fabian Köster berichtet von Morddrohungen »nur nach Interviews mit AfD-Politikern«",
+    "url": "https://www.spiegel.de/kultur/tv/fabian-koester-berichtet-von-morddrohungen-nur-nach-interviews-mit-afd-politikern-a-43a964fa-9a2d-4f97-b7d5-58ce51700d7e#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T19:09:00.000Z",
+    "excerpt": "ZDF-»heute-show«-Reporter Fabian Köster führt Politiker aller Parteien aufs Glatteis, aber nur manchmal erhält er extreme Reaktionen. Über die politische Lage im Land fällte der Comedian in einem Interview ein klares Urteil.",
+    "tickers": []
+  },
+  {
+    "title": "Riesen-Investition in Grünheide: Tesla beantragt Bau großer neuer Werkshalle für Cybercabs",
+    "url": "https://www.n-tv.de/wirtschaft/Tesla-beantragt-Bau-grosser-neuer-Werkshalle-fuer-Cybercabs-id31690707.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T18:57:49.000Z",
+    "excerpt": "Bei Tesla in Grünheide arbeiten rund 13.000 Menschen. Bald könnten mehrere Tausend weitere hinzukommen: Der Autobauer möchte vor den Toren Berlins zeitnah autonome Zweisitzer bauen. Ein vorbereitender Schritt ist erfolgt.",
+    "tickers": []
+  },
+  {
+    "title": "Ende von Lufthansa Cityline: Die Kündigung kam zum Fest",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-cityline-kuendigungen-vor-weihnachten-und-sorgen-der-piloten-201815382.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T18:55:22.000Z",
+    "excerpt": "Das Aus für den Lufthansa-Betrieb Cityline ist besiegelt. Flugbegleitern, die eine Option nicht annahmen, wurde gekündigt. Auch Cityline-Piloten sind in Sorge – zumal eine Altersteilzeitregelung zum Problem wird.",
+    "tickers": []
+  },
+  {
+    "title": "Kuba: Rum, Rache, Regimewechsel – Bacardís langer Krieg gegen die Machthaber",
+    "url": "https://www.spiegel.de/ausland/kuba-rum-rache-regimewechsel-bacardis-langer-krieg-gegen-die-machthaber-a-ed71f9a9-6c02-4f31-8caf-d439217db698#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T18:55:00.000Z",
+    "excerpt": "Bacardí steht für Palmen und Leichtigkeit. Doch die Rumdynastie kämpft seit Jahrzehnten gegen das Regime in Havanna, auch mithilfe eines umstrittenen US-Gesetzes. Nun scheint sie ihrem Ziel so nah wie nie.",
+    "tickers": []
+  },
+  {
+    "title": "Luftabwehrsystem S-400: Überflüssiges NATO-Theater",
+    "url": "https://www.faz.net/aktuell/politik/ausland/die-tuerkei-und-das-luftabwehrsystem-s-400-ueberfluessiges-nato-theater-201815968.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T18:51:18.000Z",
+    "excerpt": "Die Türkei hat das russische Luftabwehrsystem S-400 außer Landes geschafft. Das ist gut. Aber sie hätte es gar nicht kaufen dürfen.",
+    "tickers": []
+  },
+  {
+    "title": "US-Angriff auf Kuba: Die Heuchler im UN-Sicherheitsrat",
+    "url": "https://www.faz.net/aktuell/politik/ausland/russland-und-china-im-un-sicherheitsrat-heuchler-als-hueter-des-voelkerrechts-201815518.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T18:50:47.000Z",
+    "excerpt": "Russland und China als Verteidiger des Völkerrechts? Das ist ein schlechter Witz. Trump steht vor den Trümmern seiner Buddy-Diplomatie.",
+    "tickers": []
+  },
+  {
+    "title": "Endzeit als Erlösung: Die Zeit geht einfach weiter",
+    "url": "https://www.faz.net/aktuell/rhein-main/kultur/endzeit-stimmung-warum-das-gefuehl-der-apokalypse-nicht-verschwindet-201801317.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T18:47:54.000Z",
+    "excerpt": "Warum glauben so viele, das Ende stehe bevor? So eine kleine Dosis Apokalypse ist genau das Richtige für eine kurze Rache-Phantasie, in der man es der Welt mal heimzahlt.",
+    "tickers": []
+  },
+  {
+    "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+    "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T18:43:56.000Z",
+    "excerpt": "WilmerHale says it is co-operating with an official investigation",
+    "tickers": []
+  },
+  {
+    "title": "Indien: Schneestürme im Norden fordern 28 Tote – Urlauber evakuiert",
+    "url": "https://www.spiegel.de/ausland/indien-schneestuerme-im-norden-fordern-28-tote-urlauber-evakuiert-a-aa556105-aff2-49da-b6b7-8761b856fef2#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T18:34:00.000Z",
+    "excerpt": "Tagelange Schneefälle haben im Norden Indiens eine dramatische Lage ausgelöst. Lawinen und Erdrutsche forderten dort mindestens 28 Todesopfer. Mehr als 1000 Urlauber mussten in Sicherheit gebracht werden.",
+    "tickers": []
+  },
+  {
+    "title": "Ordnung der Wirtschaft: Die Risiken der Künstlichen Intelligenz einfangen",
+    "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/fuehrende-fachleute-ueber-ki-gefahren-was-haftung-technik-und-europa-leisten-koennen-201659898.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T18:32:57.000Z",
+    "excerpt": "Wie lässt sich Künstliche Intelligenz kontrollieren? Ein Jurist, ein Informatiker und ein Ökonom prüfen die Optionen.",
+    "tickers": []
+  },
+  {
+    "title": "Iran wirft Israel Ermordung von Wissenschaftlern vor - beide waren wohl Chemiewaffen-Experten",
+    "url": "https://www.spiegel.de/ausland/iran-wirft-israel-ermordung-von-wissenschaftlern-vor-beide-waren-wohl-chemiewaffen-experten-a-a75e1e19-a5fd-4d17-9468-00d288611a87#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T18:31:00.000Z",
+    "excerpt": "Am Stadtrand von Teheran ist vor einigen Tagen ein Auto explodiert. Darin saßen offenbar zwei regimetreue Wissenschaftler. Einer war wohl maßgeblich verantwortlich für die Entwicklung von C-Waffen.",
+    "tickers": []
+  },
+  {
+    "title": "Geldanlage: Das lehrt Nvidias Fall über Investmentchancen nach Skandalen",
+    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-lehrt-nvidias-fall-ueber-investmentchancen-nach-skandalen/100278927.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T18:28:13.000Z",
+    "excerpt": "Die Affären des Nvidia-Chefs haben den Aktienkurs des Konzerns stark bewegt. Ein Blick in die Daten früherer Eklats zeigt, wann Anleger bei Skandalen ein- beziehungsweise aussteigen sollten.",
+    "tickers": []
+  },
+  {
+    "title": "Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus",
+    "url": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T18:12:00.000Z",
+    "excerpt": "»Wir werden weitermachen, wir werden ein freies Kuba haben«: Bei seinem Dinner mit Staatschefs aus ganz Lateinamerika hat Donald Trump einen neuen Grund für den Angriff auf das Regime in Havanna geliefert.",
+    "tickers": []
+  },
+  {
+    "title": "Rio de Janeiro: Massive Stromausfälle nach Temperaturen bis zu 40 Grad",
+    "url": "https://www.spiegel.de/ausland/rio-de-janeiro-massive-stromausfaelle-nach-temperaturen-bis-zu-40-grad-a-1a7add94-98b3-44ce-b575-b4eb40e40eeb#ref=rss",
+    "source": "Spiegel Schlagzeilen",
+    "publishedAt": "2026-12-30T18:07:00.000Z",
+    "excerpt": "In Rio de Janeiro sorgen Temperaturen von bis zu 40 Grad für eine Überlastung des Stromnetzes. Zehntausende Haushalte sind ohne Strom, auch in den beliebten Touristenvierteln Copacabana und Ipanema.",
+    "tickers": []
+  },
+  {
+    "title": "„Eurotrash“: Der passende Film zum Jahresende",
+    "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/christian-krachts-eurotrash-im-kino-201815797.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T18:04:37.000Z",
+    "excerpt": "Loswerden, was sich nicht loswerden lässt: Frauke Finsterwalder schickt Mutter und Sohn mit schmutzigem Geld im Taxi durch die Schweiz. Nun kommt Christian Krachts Roman „Eurotrash“ ins Kino.",
+    "tickers": []
+  },
+  {
+    "title": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
+    "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T17:53:13.000Z",
+    "excerpt": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem. Auf der Mitarbeiterversammlung versucht der Konzernboss, die Belegschaft zu besänftigen - und schießt dab",
+    "tickers": []
+  },
+  {
+    "title": "Treffen Sanktionen ins Schwarze?: Russische LNG-Tanker stauen sich vor norwegischer Küste",
+    "url": "https://www.n-tv.de/wirtschaft/Russische-LNG-Tanker-stauen-sich-vor-norwegischer-Kueste-id31690258.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T17:47:24.000Z",
+    "excerpt": "Im neuen Jahr dürfen EU-Staaten kein russisches Flüssigerdgas mehr importieren. Neue Absatzmärkte sind Moskau zufolge bereits gefunden. Eine Umweltorganisation meldet jedoch Probleme beim Beladen und beim Abtransport der LNG-Tanker.",
+    "tickers": []
+  },
+  {
+    "title": "Kultmarke: Warum der Hype um die Veja-Sneaker vorbei ist",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-ist-der-hype-um-veja-vorbei-201790380.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T17:33:07.000Z",
+    "excerpt": "Wer sich einen weißen Sneaker kaufen wollte, kam lange nicht an den Franzosen vorbei. Inzwischen sind die Zahlen bedrückend, und der große Hype ist vorbei.",
+    "tickers": []
+  },
+  {
+    "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+    "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T17:15:26.000Z",
+    "excerpt": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+    "tickers": []
+  },
+  {
+    "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
+    "url": "https://www.faz.net/aktuell/feuilleton/debatten/levent-alpoege-und-das-langlands-programm-war-er-es-wieder-201814850.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T17:15:24.000Z",
+    "excerpt": "Am vorvorletzten Tag des Jahres lädt jemand anonym einen offenbar KI-generierten mathematischen Beweis im Internet hoch. Seine Bedeutung übersteigt den der Riemannschen Vermutung bei Weitem.",
+    "tickers": []
+  },
+  {
+    "title": "Versicherung: Branchenexperten erwarten mehr Zukäufe bei Versicherern – und sehen drei Trends in Deutschland",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-branchenexperten-erwarten-2027-mehr-zukaeufe-bei-versicherern/100276826.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T16:43:33.000Z",
+    "excerpt": "Nach einem „verhaltenen“ Jahr 2026 rechnen Beobachter mit mehr Deals im neuen Jahr. Vor allem die Banken spielen eine wichtige Rolle, aber auch Finanzinvestoren zeigen sich interessiert.",
+    "tickers": []
+  },
+  {
+    "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+    "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T15:36:20.000Z",
+    "excerpt": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
+    "tickers": []
+  },
+  {
+    "title": "Künstliche Intelligenz: Zuckerbergs KI-Chef bezeichnet Menschen als „dumm“ und unterlegen",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-chef-alexandr-wang-bringt-meta-in-erklaerungsnot-201815522.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T15:33:21.000Z",
+    "excerpt": "Alexandr Wang zeichnet in einer jetzt publik gewordenen Aufnahme eine düstere Zukunftsvision für KI auf und warnt vor einer Aushöhlung der Gesellschaft. Damit schlägt er ganz andere Töne an als Mark Zuckerberg.",
+    "tickers": []
+  },
+  {
+    "title": "Rohstoffe: Weiterhin Krieg im Iran – Was heißt das für Öl und Gas 2027?",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-weiterhin-krieg-im-iran-was-heisst-das-fuer-oel-und-gas-2027/100273678.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T14:58:33.000Z",
+    "excerpt": "Bei Öl und Gas blicken Anleger auf ein Krisenjahr zurück. Der Irankrieg hält an, doch Analysten rechnen nach einem turbulenten Jahr mit sinkenden Preisen.",
+    "tickers": []
+  },
+  {
+    "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+    "url": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T14:52:00.000Z",
+    "excerpt": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
+    "tickers": []
+  },
+  {
+    "title": "D-Mark vor 25 Jahren abgeschafft: Ökonom Sinn: &quot;Der Euro war kein Erfolgsmodell&quot;",
+    "url": "https://www.n-tv.de/wirtschaft/Oekonom-Sinn-Der-Euro-war-kein-Erfolgsmodell-id31690039.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T14:47:27.000Z",
+    "excerpt": "Als vor 25 Jahren das Euro-Bargeld eingeführt wurde, sah der damalige Ifo-Präsident Hans-Werner Sinn darin einen Schritt zur Einigung Europas. Inzwischen fällt sein Urteil deutlich kritischer aus. Der Ökonom warnt vor den Folgen für Deutsch",
+    "tickers": []
+  },
+  {
+    "title": "UAE to try Flydubai co-pilot for terrorism",
+    "url": "https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T14:11:01.000Z",
+    "excerpt": "Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say ",
+    "tickers": []
+  },
+  {
+    "title": "Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027",
+    "url": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T14:03:00.000Z",
+    "excerpt": "Ab 1. Januar droht beim Kauf einer neuen Solaranlage eine Förderlücke. Grund ist die ausstehende EU-Genehmigung für das neue EEG. Die Grünen machen Wirtschaftsministerin Reiche verantwortlich.",
+    "tickers": []
+  },
+  {
+    "title": "George Soros gives Open Society Foundations control of family office",
+    "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T14:00:03.000Z",
+    "excerpt": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+    "tickers": []
+  },
+  {
+    "title": "Wall Street’s elite investment banks leave rivals in the dust",
+    "url": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T14:00:03.000Z",
+    "excerpt": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking",
+    "tickers": []
+  },
+  {
+    "title": "Theologie und Gesellschaft: Der Tod des Kulturprotestantismus",
+    "url": "https://www.faz.net/aktuell/wissen/geist-soziales/der-kulturprotestantismus-ist-tot-accg-201710531.html",
+    "source": "FAZ Aktuell",
+    "publishedAt": "2026-12-30T13:46:43.000Z",
+    "excerpt": "Durch Anpassung der kirchlichen Botschaft an die bürgerliche Leitkultur wollten protestantische Theologen die Eliten und das Volk missionieren. Das Projekt war akademisch erfolgreich und ist praktisch gescheitert.",
+    "tickers": []
+  },
+  {
+    "title": "Dax aktuell: Dax beendet Börsenjahr 2026 im Plus – Achter Gewinntag in Folge",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-beendet-boersenjahr-2026-im-plus-achter-gewinntag-in-folge/100281042.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T13:16:00.000Z",
+    "excerpt": "Hierzulande wurde am Mittwoch nur verkürzt gehandelt. Ohnehin waren zuletzt nur noch wenige Investoren aktiv. In dieser kleinen Gruppe haben aber klar die Optimisten dominiert.",
+    "tickers": []
+  },
+  {
+    "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-belgische-und-niederlaendische-institute-sperren-dienste-weiter/100281100.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T12:57:42.000Z",
+    "excerpt": "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen. In China werden deshalb Zahlungen von Firmenkunden teils wieder von Hand kontrolliert.",
+    "tickers": []
+  },
+  {
+    "title": "Reckitt settles majority of baby formula claims for $425mn ",
+    "url": "https://www.ft.com/content/cbaea65d-0888-4ee0-a5b6-5f30a07244d9?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T12:42:45.000Z",
+    "excerpt": "Consumer group paves way for sale of division after clearing 15,000 US claims over allegations formula caused potentially life-threatening intestinal disease",
+    "tickers": []
+  },
+  {
+    "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+    "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T12:36:22.000Z",
+    "excerpt": "Move aims to end years-long source of friction with Washington over S-400 missile system",
+    "tickers": []
+  },
+  {
+    "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+    "url": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T12:21:46.000Z",
+    "excerpt": "Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%",
+    "tickers": []
+  },
+  {
+    "title": "Cyber-Risiko: Chinas Großbanken prüfen Firmenzahlungen wieder manuell",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyber-risiko-chinas-grossbanken-pruefen-firmenzahlungen-wieder-manuell/100281085.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T12:08:58.000Z",
+    "excerpt": "Hacker erteilten Insidern zufolge über Drittanbieter gefälschte Zahlungsaufträge. Die Banken fordern ihre Firmenkunden nun auf, diese Schnittstellen zu kappen und prüfen Zahlungen manuell.",
+    "tickers": []
+  },
+  {
+    "title": "British indie films miss out on £1bn cinema revival",
+    "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T12:00:03.000Z",
+    "excerpt": "Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office",
+    "tickers": []
+  },
+  {
+    "title": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
+    "url": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T11:52:00.000Z",
+    "excerpt": "»Es muss eine Art Pathologie vorliegen«: Was Luca de Meo über die elitären Vorzeigekunden von Gucci sagt, ist nicht schmeichelhaft. Und offenbar geschäftsschädigend.",
+    "tickers": []
+  },
+  {
+    "title": "Germany blames Russia for foiled arson attack on key defence supplier",
+    "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T11:51:18.000Z",
+    "excerpt": "Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month",
+    "tickers": []
+  },
+  {
+    "title": "Werke dicht, Gewinne schmal: So schlimm war 2026 für die deutsche Autoindustrie",
+    "url": "https://www.n-tv.de/wirtschaft/So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T11:49:02.000Z",
+    "excerpt": "Deutsche Autobauer melden 2026 teils historische Gewinneinbrüche, drohen ihren Beschäftigten mit Stellenabbau und Werksschließungen. Bei Mercedes fällt die 35-Stunden-Woche, bei VW blickt die IG Metall auf einen Forderungskatalog &quot;des ",
+    "tickers": []
+  },
+  {
+    "title": "Sprit wird deutlich teurer: Tankstellenverband erwartet drastischen Preissprung für Autofahrer",
+    "url": "https://www.n-tv.de/wirtschaft/Tankstellenverband-erwartet-drastischen-Preissprung-fuer-Autofahrer-id31689456.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T11:40:13.000Z",
+    "excerpt": "Zum Ende des Jahres läuft der Tankrabatt aus. Danach dürften die Preise für den Sprit an der Zapfsäule deutlich nach oben springen. Der Chef des Tankstellen-Interessenverbands hat einen Tipp für Autofahrer.",
+    "tickers": []
+  },
+  {
+    "title": "Denise Coates payout rises to £275mn even as Bet365 growth stalls",
+    "url": "https://www.ft.com/content/a6081b4c-8b71-4a38-b1d6-4525a47da41d?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T11:33:28.000Z",
+    "excerpt": "Pay of gambling group’s boss rises as it swings to operating loss",
+    "tickers": []
+  },
+  {
+    "title": "US solar industry fights back against Trump’s renewables crackdown",
+    "url": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+    "source": "Financial Times — Companies",
+    "publishedAt": "2026-12-30T11:00:03.000Z",
+    "excerpt": "Companies spend millions to lobby allies and undermine opponents  ",
+    "tickers": []
+  },
+  {
+    "title": "EZB: Kreditvergabe an Firmen im Euro-Raum mit größtem Plus seit 2023",
+    "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kreditvergabe-an-firmen-im-euro-raum-mit-groesstem-plus-seit-2023/100281072.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T10:43:13.000Z",
+    "excerpt": "Banken im Euro-Raum vergeben so viele Firmenkredite wie seit dreieinhalb Jahren nicht mehr. Bei Privathaushalten lässt das Wachstum dagegen nach.",
+    "tickers": []
+  },
+  {
+    "title": "Vermögen: Wie unbekannte US-Millionäre zu ihrem Reichtum kommen",
+    "url": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T09:41:00.000Z",
+    "excerpt": "Multimilliardäre wie Elon Musk mögen superreich und berühmt sein. Doch das Vermögen weitgehend unbekannter US-Millionäre ist zusammengenommen um ein Vielfaches höher. Ihren Reichtum verdanken sie oft vergleichsweise langweiligen Firmen.",
+    "tickers": []
+  },
+  {
+    "title": "Konjunktur: 3,4 Prozent – Spaniens Inflationsrate fällt zum Jahresende unerwartet stark",
+    "url": "https://www.handelsblatt.com/finanzen/geldpolitik/konjunktur-spaniens-inflationsrate-faellt-unerwartet-stark/100281050.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T09:34:35.000Z",
+    "excerpt": "Die spanische Inflation sinkt im Dezember den dritten Monat in Folge. Der Rückgang fällt stärker aus als von Volkswirten erwartet. Das Ziel der EZB bleibt damit aber noch weit entfernt.",
+    "tickers": []
+  },
+  {
+    "title": "Gesundheit: Krankenkassen lehnen „Strafgebühren“ für Patienten ab",
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/gesundheit-krankenkassen-lehnen-strafgebuehren-fuer-patienten-ab/100281046.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T09:06:33.000Z",
+    "excerpt": "Die Politik plant ein System, in dem Patienten verlässlicher zu Behandlungen bei Spezialisten kommen. Kassenpatienten sollen demnach für Facharzttermine immer erst eine Überweisung holen.",
+    "tickers": []
+  },
+  {
+    "title": "Dinosaurier des Jahres: Negativpreis für Energiepolitik der Bundesregierung",
+    "url": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T07:04:00.000Z",
+    "excerpt": "Der Nabu zeichnet die Bundesregierung als »Dinosaurier des Jahres« aus. Neue Gaskraftwerke und Hürden für Wind- und Solarenergie gefährden aus seiner Sicht das Klima. Und das Wirtschaftswachstum.",
+    "tickers": []
+  },
+  {
+    "title": "Geldanlage: Wie Gutverdiener ihr Altersvorsorgedepot noch besser machen  ",
+    "url": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/altersvorsorgedepot-wie-gutverdiener-am-besten-fuer-die-rente-vorsorgen-koennen/100256477.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T06:42:00.000Z",
+    "excerpt": "Der Riester-Nachfolger bietet neben der Förderung Steuervorteile. Das klingt für Gutverdiener verlockend. Doch es gibt Alternativen – auch ein Produkt, das früher umstritten war, zählt dazu.     ",
+    "tickers": []
+  },
+  {
+    "title": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
+    "url": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T06:20:00.000Z",
+    "excerpt": "Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.",
+    "tickers": []
+  },
+  {
+    "title": "Steuern: Wirtschaftsweiser hält höhere Abgaben für kaum vermeidbar",
+    "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T05:57:00.000Z",
+    "excerpt": "Im deutschen Staatshaushalt werden bis 2030 viele Milliarden Euro fehlen. Der Wirtschaftswissenschaftler Achim Truger, der die Regierung berät, rechnet daher mit höheren Einkommen- und Mehrwertsteuern.",
+    "tickers": []
+  },
+  {
+    "title": "Tesla: US-Behörde untersucht Sicherheitsmängel an Türgriffen",
+    "url": "https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T05:52:00.000Z",
+    "excerpt": "Tesla-Türen können bei einem Stromausfall zur gefährlichen Falle werden. Die US-Verkehrsaufsicht prüft deshalb Sicherheitsmängel. 3,7 Millionen Fahrzeuge sind demnach betroffen.",
+    "tickers": []
+  },
+  {
+    "title": "Northern Ireland’s fast-ageing population to further strain public finances",
+    "url": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T05:00:13.000Z",
+    "excerpt": "Over-65s will outnumber children under 16 in the region by mid-2027, with implications for pensions and healthcare services",
+    "tickers": []
+  },
+  {
+    "title": "German electricity grid faces hostile attacks ‘every day’",
+    "url": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T05:00:13.000Z",
+    "excerpt": "Head of country’s largest power network warns that state actors are ‘probably’ behind the incidents",
+    "tickers": []
+  },
+  {
+    "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
+    "url": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T05:00:04.000Z",
+    "excerpt": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
+    "tickers": []
+  },
+  {
+    "title": "What will you be drinking in 2027?",
+    "url": "https://www.ft.com/content/b5b01857-c13d-464b-b349-e8e319f2cb59",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T05:00:04.000Z",
+    "excerpt": "Apple brandy, Nordic whisky and new Negronis are all in the mix",
+    "tickers": []
+  },
+  {
+    "title": "Europe struggles to secure a place at talks on Russia-Ukraine war",
+    "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+    "source": "Financial Times — Europe",
+    "publishedAt": "2026-12-30T05:00:04.000Z",
+    "excerpt": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
+    "tickers": []
+  },
+  {
+    "title": "Bei privater Veranstaltung: Bericht: Metas KI-Chef nennt Menschen &quot;Idioten&quot;, die KI ersetzen wird",
+    "url": "https://www.n-tv.de/wirtschaft/Bericht-Metas-KI-Chef-nennt-Menschen-Idioten-die-KI-ersetzen-wird-id31687958.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-30T04:57:05.000Z",
+    "excerpt": "In den USA wächst der Widerstand gegen die Künstliche Intelligenz. Ein wichtiger Grund sind die riesigen KI-Rechenzentren, aber auch Entwicklungen auf dem Arbeitsmarkt spielen eine Rolle. Aussagen eines wichtigen Akteurs in der KI-Welt dürf",
+    "tickers": []
+  },
+  {
+    "title": "Nachlass: »In jeder Erbengemeinschaft mit Immobilien schlummert eine Zeitbombe«",
+    "url": "https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T04:30:00.000Z",
+    "excerpt": "Wer gemeinsam erbt, lernt die Familie kennen – das ist oft zermürbend. Anwältin Verena Höllthaler weiß, was da alles schiefgehen kann und wie Sie heil wieder rauskommen.",
+    "tickers": []
+  },
+  {
+    "title": "Vorsorge: Welche Dokumente in Ihren Notfallordner gehören",
+    "url": "https://www.spiegel.de/wirtschaft/service/vorsorge-welche-dokumente-in-ihren-notfallordner-gehoeren-a-5cd83c97-7e06-4748-8e1f-0b0f4a78f315#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-30T04:30:00.000Z",
+    "excerpt": "Tun Sie sich und Ihrer Familie einen Gefallen: Legen Sie einen Notfallordner an. Jetzt ist die Zeit, darüber zu sprechen. Und hier erfahren Sie, was hineingehört.",
+    "tickers": []
+  },
+  {
+    "title": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-csi-300-asiens-boersen-uneinheitlich-sorgen-ueber-cyberangriffe-belasten-tech-werte/100280995.html",
+    "source": "Handelsblatt Finanzen",
+    "publishedAt": "2026-12-30T04:22:23.000Z",
+    "excerpt": "Unbekannte Hacker haben Softwarecode von KI-Modellen von Google erbeutet. Es ist nicht der erste Versuch, KI-Technologie zu stehlen. anleger zeigen sich beunruhigt.",
+    "tickers": []
+  },
+  {
+    "title": "Benzin und Diesel: Verband erwartet Preissprung zum Jahreswechsel",
+    "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
+    "source": "Spiegel Wirtschaft",
+    "publishedAt": "2026-12-29T23:35:00.000Z",
+    "excerpt": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte spätestens bis zum Mittag des 31. Dezember noch einmal volltanken, rät der Tankstellen-Interessenverband.",
+    "tickers": []
+  },
+  {
+    "title": "Anleiherenditen legen zu: Alphabet zieht US-Börsen runter",
+    "url": "https://www.n-tv.de/wirtschaft/Alphabet-zieht-US-Boersen-runter-id31687970.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-29T22:30:00.000Z",
+    "excerpt": "An der Wall Street geht es an den letzten Handelstagen des Jahres ruhiger zu als sonst. Impulse setzt unter anderem Alphabet. Die Google-Mutter ist Opfer eines Hacker-Angriffs geworden. Künftige Exportbeschränkungen setzen außerdem den Chip",
+    "tickers": []
+  },
+  {
+    "title": "Für &quot;selbstwachsende Stadt&quot;: SpaceX will Satellitennetz um den Mond installieren",
+    "url": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-um-den-Mond-installieren-id31687875.html",
+    "source": "N-tv Wirtschaft",
+    "publishedAt": "2026-12-29T20:29:36.000Z",
+    "excerpt": "Die USA und China arbeiten daran, wieder Menschen auf den Mond zu bringen. Damit das erschwinglicher wird, arbeitet SpaceX an einem Satellitennetzwerk auf dem Erdtrabanten. Jetzt erfolgt ein erster Schritt.",
+    "tickers": []
+  },
+  {
     "title": "Für &quot;selbstwachsende Stadt&quot;: SpaceX will Satellitennetz auf dem Mond installieren",
     "url": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-auf-dem-Mond-installieren-id31687875.html",
     "source": "N-tv Wirtschaft",
@@ -45,598 +637,6 @@
     "source": "Spiegel Schlagzeilen",
     "publishedAt": "2026-12-29T19:39:00.000Z",
     "excerpt": "Donald Trump hat offenbar überlegt, den 95-jährigen Raúl Castro von Spezialkräften entführen zu lassen. Und: In Kuba wurden mehrere Oppositionelle festgenommen. Alle Entwicklungen in der Liveanalyse.",
-    "tickers": []
-  },
-  {
-    "title": "Kuba: Was Donald Trump mit dem Angriff bezweckt und was er für Havanna bedeutet - Podcast",
-    "url": "https://www.spiegel.de/ausland/kuba-was-donald-trump-mit-dem-angriff-bezweckt-und-was-er-fuer-havanna-bedeutet-podcast-a-40f56697-28ec-4a25-ad1f-f1574c0e5010#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T19:35:00.000Z",
-    "excerpt": "Die USA werfen Bomben auf Kuba, Havanna bricht die diplomatischen Beziehungen ab. Im Podcast spricht SPIEGEL-Auslandschef Mathieu von Rohr über die leeren Kassen in Havanna, das kubanische Militär als Wirtschaftsmacht und Rubios Kalkül.",
-    "tickers": []
-  },
-  {
-    "title": "Kuba: Donald Trump will Havanna gefügig machen. Aber wer regiert dort überhaupt?",
-    "url": "https://www.spiegel.de/ausland/kuba-donald-trump-will-havanna-gefuegig-machen-aber-wer-regiert-dort-ueberhaupt-a-2827eeea-725c-4eae-a786-feb9bbd7f1b3#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T19:33:00.000Z",
-    "excerpt": "Erst fielen 32 Präzisionsbomben, dann ließ sich der US-Präsident als Befreier feiern. Jetzt soll das Regime tun, was er sagt. Doch anders als in Venezuela gibt es in Havanna nicht den einen starken Mann, den er kidnappen könnte.",
-    "tickers": []
-  },
-  {
-    "title": "Spanien: 2026 mehr als 5700 Migranten auf dem Weg in das EU-Land gestorben",
-    "url": "https://www.spiegel.de/ausland/spanien-2026-mehr-als-5700-migranten-auf-dem-weg-in-das-eu-land-gestorben-a-5dc80fc4-1016-4471-b96b-8cd5ee857ed9#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T19:21:00.000Z",
-    "excerpt": "Spanien bekommt eine rechte Regierung. Die wird sich auch mit der Migration beschäftigen müssen. Allein von Januar bis November haben 30.000 Menschen die Überfahrt auf die Kanarischen Inseln geschafft.",
-    "tickers": []
-  },
-  {
-    "title": "Eventim: Linke fordert Verbot dynamischer Ticketpreise",
-    "url": "https://www.spiegel.de/politik/deutschland/eventim-linke-fordert-verbot-dynamischer-ticketpreise-a-f291b18d-235b-411f-982c-029ff7db61cf#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T19:20:00.000Z",
-    "excerpt": "Sind Konzerte hoch gefragt, steigen die Ticketpreise. Die Linke will diese Praxis verbieten und den Weiterverkauf von Eintrittskarten begrenzen. Fraktionschefin Reichinnek kritisiert besonders den Anbieter Eventim.",
-    "tickers": []
-  },
-  {
-    "title": "Dow, S&P 500, Nasdaq: US-Börsen schwächeln zum Jahresende – KI- und Chip-Sorgen",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schwaecheln-zum-jahresende-ki-und-chip-sorgen/100280881.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T19:15:00.000Z",
-    "excerpt": "Der Angriff der USA auf Kuba drückt auf die Stimmung. Auch Inflationssorgen kommen zurück. Schafft die Wall Street vor Jahresende wieder die Wende ins Plus?",
-    "tickers": []
-  },
-  {
-    "title": "FBI investigates theft of Google’s state of the art AI model ",
-    "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T19:11:29.000Z",
-    "excerpt": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning  ",
-    "tickers": []
-  },
-  {
-    "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert",
-    "url": "https://www.spiegel.de/kultur/tugan-sokhiev-wiener-philharmoniker-verteidigen-wahl-von-russischem-dirigenten-fuer-neujahrskonzert-a-53e4c15d-4769-44fc-a577-058afbe0c2ee#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T19:11:00.000Z",
-    "excerpt": "Das Neujahrskonzert der Wiener Philharmoniker ist weltbekannt. Nun gibt es Ärger. Der Grund: die Nationalität von Tugan Sokhiev.",
-    "tickers": []
-  },
-  {
-    "title": "Business-Ticker: SpaceX beantragt die Genehmigung für ein Mond-Satellitennetz",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-spacex-beantragt-die-genehmigung-fuer-ein-mond-satellitennetz-faz-200452404.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T19:02:44.000Z",
-    "excerpt": "Hacker greift KI-Modelle von Google an +++ Untersuchung wegen blockierender Tesla-Türgriffe ausgeweitet +++ Bund gibt Geld für Sanierung des Hamburger Fernsehturms +++ alle Neuigkeiten im Unternehmen-Liveblog",
-    "tickers": []
-  },
-  {
-    "title": "Italien: Parlament verabschiedet Haushalt für 2027",
-    "url": "https://www.spiegel.de/ausland/italien-parlament-verabschiedet-haushalt-fuer-2027-a-b6c58341-f72d-41e6-bd94-f8661f52d091#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T18:53:00.000Z",
-    "excerpt": "Italiens Parlament hat den Haushalt für nächstes Jahr gebilligt. Ministerpräsidentin Meloni kann damit einen Erfolg verbuchen. Doch die Neuverschuldung steigt, und die Opposition wirft ihr Wahlkampf auf Staatskosten vor.",
-    "tickers": []
-  },
-  {
-    "title": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
-    "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T18:51:00.000Z",
-    "excerpt": "Dreiklassengesellschaft in Oberstdorf: Erst enteilt Domen Prevc der Konkurrenz als slowenischer Skisprung-Phönix, dann legt Marius Lindvik noch mal einen drauf. Die Deutschen sind weiter abgeschlagen als je zuvor.",
-    "tickers": []
-  },
-  {
-    "title": "25 Jahre EuroBargeld: Ob der Euro sein Versprechen weiter hält?",
-    "url": "https://www.faz.net/aktuell/wirtschaft/25-jahre-bargeld-euro-ein-erfolg-mit-schwaechen-und-grossen-fragen-zur-zukunft-201800489.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T18:46:07.000Z",
-    "excerpt": "Die gemeinsame Währung hat sich trotz Krisen bewährt. Nun soll der digitale Euro Münzen und Scheine ergänzen. Entscheidend bleibt, dass die Menschen ihrem Geld vertrauen.",
-    "tickers": []
-  },
-  {
-    "title": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
-    "url": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T18:41:00.000Z",
-    "excerpt": "Der Kremlchef hat nach dem Abschuss eines russischen Marschflugkörpers persönlich beim finnischen Präsidenten Stubb angerufen und sich entschuldigt. Die Russlandexpertin Margarita Zavadskaya warnt vor falschen Hoffnungen.",
-    "tickers": []
-  },
-  {
-    "title": "Trauer-Bewältigung bei Kindern: »Mein Papa ist gestorben, weil eine Ader geplatzt ist«",
-    "url": "https://www.spiegel.de/psychologie/mein-papa-ist-gestorben-weil-eine-ader-geplatzt-ist-a-38d17353-4060-47f7-8c3c-ff5da2a5a238#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-29T18:27:00.000Z",
-    "excerpt": "Heidi ist sieben, als ihr Vater stirbt. Im Bremer »Trauerland« helfen Pädagoginnen ihr und anderen Kindern, den Verlust zu verarbeiten. Besuch an einem Ort, an dem gar nicht so viele Tränen fließen.",
-    "tickers": []
-  },
-  {
-    "title": "Russia and China condemn US strikes on Cuba",
-    "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-29T18:18:13.000Z",
-    "excerpt": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
-    "tickers": []
-  },
-  {
-    "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
-    "url": "https://www.faz.net/aktuell/sport/fussball/vorsatz-fuer-2027-seien-wir-selbst-oefter-unser-eigener-juergen-klopp-201808101.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T18:16:40.000Z",
-    "excerpt": "Wie praktisch wäre es, eine eigene Motivationsrede vom neuen Bundestrainer zu bekommen. Doch niemand muss darauf warten, dass andere eine Lösung präsentieren. Sie liegt so nahe wie das neue Jahr.",
-    "tickers": []
-  },
-  {
-    "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
-    "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T18:15:47.000Z",
-    "excerpt": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
-    "tickers": []
-  },
-  {
-    "title": "Wiener Neujahrskonzert 2027: Diesjähriger Dirigent sorgt für Diskussionen",
-    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/wiener-neujahrskonzert-2027-dirigent-tugan-sokhiev-sorgt-fuer-kontroversen-201813810.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T18:08:15.000Z",
-    "excerpt": "Ein ukrainischer Sender sagt die Übertragung des Wiener Neujahrskonzerts ab. Derweil hat das Konzert Neues im Programm.",
-    "tickers": []
-  },
-  {
-    "title": "USA unter Trump: China wirft den USA vor, den Frieden zu untergraben",
-    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-china-wirft-den-usa-bei-un-sitzung-vor-den-frieden-zu-untergraben-faz-19444916.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T18:06:06.000Z",
-    "excerpt": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-    "tickers": []
-  },
-  {
-    "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T17:50:04.000Z",
-    "excerpt": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
-    "tickers": []
-  },
-  {
-    "title": "‘Doomspending’ gives the US economy a bittersweet boost",
-    "url": "https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T17:28:31.000Z",
-    "excerpt": "Lower-income households now lead total credit and debit card spending growth despite consumer pessimism",
-    "tickers": []
-  },
-  {
-    "title": "Märkte Insight: Trotz höherer Bewertung schlagen Versicherer-Aktien den Markt",
-    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-trotz-hoeherer-bewertung-schlagen-versicherer-aktien-den-markt/100277132.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T17:11:26.000Z",
-    "excerpt": "Nach starken Kurszuwächsen ist die Branche nicht mehr günstig bewertet. Doch ein starkes Argument spricht für die Titel, analysiert Ulf Sommer.",
-    "tickers": []
-  },
-  {
-    "title": "Fünf Szenarien: Wie hätte Kuba Amerika gefährlich werden können?",
-    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/kubas-moegliche-angriffsziele-diese-szenarien-sehen-experten-201812800.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T17:03:51.000Z",
-    "excerpt": "Trump rechtfertigt den Angriff auf Kuba mit einer „direkten Bedrohung“ durch das Regime. Welche Ziele Havanna hätte anvisieren können.",
-    "tickers": []
-  },
-  {
-    "title": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T17:02:03.000Z",
-    "excerpt": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure bescheren dem Dax eine siebentägige Gewinnserie.",
-    "tickers": []
-  },
-  {
-    "title": "Leverkusen: Ermittlungen gegen 56-jährigen Bewohner nach Hauseinsturz",
-    "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-drittes-todesopfer-geborgen-accg-201811803.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T17:00:06.000Z",
-    "excerpt": "Ein Verdacht der Ermittler richtet sich gegen einen Bewohner des eingestürzten Hauses in Leverkusen. Helfer bergen unterdessen ein viertes Todesopfer aus dem Trümmerberg.",
-    "tickers": []
-  },
-  {
-    "title": "Doppelmoral zum Jahreswechsel: Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
-    "url": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T16:26:56.000Z",
-    "excerpt": "Mit Ende dieses Jahres macht Europa Schluss mit dem LNG-Import aus Russland. In den Wochen davor proben EU-Länder allerdings nicht den Verzicht, sondern nutzen die letzte Chance.",
-    "tickers": []
-  },
-  {
-    "title": "Trumps Militäreinsätze: Der Zorn der MAGA-Anhänger über den Angriff auf Kuba",
-    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T16:21:18.000Z",
-    "excerpt": "Trump hatte schon mit dem Irankrieg den Ärger vieler MAGA-Anhänger auf sich gezogen. Der Angriff auf Kuba verstärkt das Unverständnis.",
-    "tickers": []
-  },
-  {
-    "title": "Aktien, Anleihen, Bitcoin: Das wurde 2026 aus 100.000 Euro Startkapital",
-    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T16:04:47.000Z",
-    "excerpt": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
-    "tickers": []
-  },
-  {
-    "title": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen",
-    "url": "https://www.n-tv.de/wirtschaft/Hacker-stiehlt-Code-von-zwei-Google-KI-Modellen-id31687340.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T15:48:07.000Z",
-    "excerpt": "Die Weihnachtsfeiertage nutzt ein Hacker, um sich illegal Zutritt in den Code von Google Gemini zu verschaffen. Nutzerdaten erlangt er nicht. Mit leeren Händen rückt er dennoch nicht ab.",
-    "tickers": []
-  },
-  {
-    "title": "Nach dem US-Angriff: Der Eiertanz der AfD um Kuba",
-    "url": "https://www.faz.net/aktuell/politik/inland/afd-und-der-us-angriff-auf-kuba-ein-eiertanz-gegen-deutsche-interessen-201812792.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T15:37:03.000Z",
-    "excerpt": "Die Bundesregierung hat verhalten kritisch auf den amerikanischen Angriff auf Kuba reagiert. Nur die AfD zeigt mal wieder, dass ihr Deutschlands vitale Interessen egal sind.",
-    "tickers": []
-  },
-  {
-    "title": "Förderbank: Mehr Fördermittel aus eigener Kraft – KfW entlastet Bund",
-    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/foerderbank-mehr-foerdermittel-aus-eigener-kraft-kfw-entlastet-bund/100280890.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T14:25:21.000Z",
-    "excerpt": "Die Bundesregierung wollte KfW-Gewinne direkt in den Bundeshaushalt lenken, dafür wäre eine Gesetzesänderung nötig gewesen. Wie die Förderbank nun stattdessen Milliardenmittel mobilisiert.",
-    "tickers": []
-  },
-  {
-    "title": "What airlines can do to fix the sputtering engine market",
-    "url": "https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T14:14:09.000Z",
-    "excerpt": "Insourcing by the likes of Ryanair and IndiGo marks an attempt to redraw the boundaries between airlines and their biggest suppliers",
-    "tickers": []
-  },
-  {
-    "title": "Rabattaktion läuft aus: Mineralölwirtschaft rechnet mit Preishammer beim Tanken",
-    "url": "https://www.n-tv.de/wirtschaft/Mineraloelwirtschaft-rechnet-mit-Preishammer-beim-Tanken-id31687051.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T14:13:51.000Z",
-    "excerpt": "Zum Jahresende läuft der Tankrabatt in Deutschland aus. Anschließend werden die Preise für Sprit und Benzin kräftig steigen. Für den drohenden Preissprung gibt es aber gleich mehrere Gründe.",
-    "tickers": []
-  },
-  {
-    "title": "Künstliche Intelligenz: Wie der Streit um KI von wirtschaftlicher Macht geprägt ist",
-    "url": "https://www.spiegel.de/wirtschaft/kuenstliche-intelligenz-wie-der-streit-um-ki-von-wirtschaftlicher-macht-gepraegt-ist-a-c0e89443-be9f-4a0c-a88c-658aa752ea2a#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T14:12:00.000Z",
-    "excerpt": "In der KI-Welt tobt eine Debatte. Die einen sagen das Ende der Menschheit voraus, die anderen die Befreiung von allen Übeln. Das wahre Motiv beider Lager gerät dabei aus dem Blick: wirtschaftliche Macht.",
-    "tickers": []
-  },
-  {
-    "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-    "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T14:00:02.000Z",
-    "excerpt": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
-    "tickers": []
-  },
-  {
-    "title": "AI-driven megadeals push global M&A above $5tn",
-    "url": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T14:00:02.000Z",
-    "excerpt": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record",
-    "tickers": []
-  },
-  {
-    "title": "Geldhäuser: Drei niederländische Banken sperren Online-Dienste wegen Sorge vor Cyberangriffen",
-    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T13:29:51.000Z",
-    "excerpt": "Wegen der Gefahr, die von Hackerangriffen ausgeht, sperren die niederländischen Banken NIBC, Ayvens und BNG ihre Plattformen. Die EZB rät Bürgerinnen und Bürgern Bargeld zu Hause zu haben.",
-    "tickers": []
-  },
-  {
-    "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
-    "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T13:28:09.000Z",
-    "excerpt": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
-    "tickers": []
-  },
-  {
-    "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
-    "url": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T13:19:09.000Z",
-    "excerpt": "Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped",
-    "tickers": []
-  },
-  {
-    "title": "Aktien: Zweistelliges Kurspotenzial – Anti-KI-Wette rückt Indiens Börse in den Fokus",
-    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-die-anti-ki-wette-rueckt-indiens-boerse-in-den-fokus/100274843.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T13:16:57.000Z",
-    "excerpt": "Analysten sehen 2027 große Chancen in dem asiatischen Schwellenland, das den KI-Boom verpasst hat. Eine mögliche Neuordnung des MSCI-Emerging-Markets-Index könnte zudem weitreichende Folgen haben.",
-    "tickers": []
-  },
-  {
-    "title": "Discount retailer Poundstretcher on brink of collapse",
-    "url": "https://www.ft.com/content/e125e56b-3634-4773-a733-35924e84f175?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T12:58:04.000Z",
-    "excerpt": "UK chain says it is close to appointing administrators while efforts to find a buyer continue",
-    "tickers": []
-  },
-  {
-    "title": "Weihnachten bei der Post: Wunschzettel aus 84 Ländern gehen in Erfüllung",
-    "url": "https://www.spiegel.de/wirtschaft/weihnachtspostaemter-menschen-schicken-ueber-eine-halbe-million-briefe-a-2da9dea6-852c-4d3a-a2d6-3e3f3e69b089#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T12:07:00.000Z",
-    "excerpt": "Jedes Jahr trudeln Hunderttausende Briefe in den deutschen Weihnachtspostämtern ein. So auch 2026. Die Post kam aus mindestens 84 verschiedenen Ländern. Auf den Wunschzetteln der Kinder: nicht nur Materielles.",
-    "tickers": []
-  },
-  {
-    "title": "Drohende Übermacht: Commerzbank-Aufsichtsrat geht auf Konfrontationskurs mit Unicredit",
-    "url": "https://www.n-tv.de/wirtschaft/Commerzbank-Aufsichtsrat-geht-auf-Konfrontationskurs-mit-Unicredit-id31686322.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T11:42:50.000Z",
-    "excerpt": "Die Unicredit hat de facto inzwischen die Kontrollmehrheit bei der Commerzbank. Den Aufsichtsrat des Geldinstituts wollen die Italiener zeitig kräftig verändern. Das sorgt für lautstarke Proteste.",
-    "tickers": []
-  },
-  {
-    "title": "&quot;Importflut aus Volksrepublik&quot;: Deutschland hat &quot;gewaltiges&quot; Handelsdefizit mit China",
-    "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T11:42:45.000Z",
-    "excerpt": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro. Ursächlich dafür sind die Importflut aus dem Reich der Mitte und die Exportschwäche.",
-    "tickers": []
-  },
-  {
-    "title": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot   ",
-    "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-das-muessen-sie-zum-start-des-altersvorsorgedepot-2027-wissen/100265976.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T11:04:00.000Z",
-    "excerpt": "Das Altersvorsorgedepot ersetzt ab 2027 die Riester-Rente und lockt mit staatlicher Förderung. Das sorgt bei vielen Fachleuten für Begeisterung. Doch die neue Förderrente ist nicht in allen Belangen spitze.    ",
-    "tickers": []
-  },
-  {
-    "title": "Brazil’s corporate defaults reach highest level in a decade",
-    "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T11:00:02.000Z",
-    "excerpt": "Elevated interest rates put pressure on companies",
-    "tickers": []
-  },
-  {
-    "title": "US takes record share of private capital fundraising despite Trump turbulence",
-    "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-29T11:00:02.000Z",
-    "excerpt": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
-    "tickers": []
-  },
-  {
-    "title": "Immobilien: Zinsen rauf, Preise runter – das Eigenheim wird erschwinglicher ",
-    "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wo-der-immobilienkauf-jetzt-wieder-in-reichweite-rueckt/100279792.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T10:21:00.000Z",
-    "excerpt": "Der Erschwinglichkeitsindex von Interhyp und IW überrascht mit guten Aussichten für Kaufinteressierte. Zwischen den einzelnen Regionen gibt es aber erhebliche Unterschiede.",
-    "tickers": []
-  },
-  {
-    "title": "Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/unternehmer-krone-zur-afd-und-regierung-ich-halte-eine-brandmauer-fuer-falsch-accg-201633072.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-29T10:00:00.000Z",
-    "excerpt": "Bernard Krone leitet ein Familienunternehmen für Landtechnik und Nutzfahrzeuge. Er wünscht sich einen stärkeren Blick auf mittelständische Unternehmer – und spricht über die Bundespolitik und die Brandmauer.",
-    "tickers": []
-  },
-  {
-    "title": "Humanoide Roboter: Wie Rossmann mit einem teuren Testroboter experimentiert",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T09:46:00.000Z",
-    "excerpt": "Die Drogeriemarktkette Rossmann testet die Zukunft der Arbeit: Ein humanoider Roboter soll Menschen unangenehme Arbeiten abnehmen. Bislang stellt er sich dabei erstaunlich tollpatschig an.",
-    "tickers": []
-  },
-  {
-    "title": "Auch in den Metropolen: Kaufpreise für Wohnungen sinken etwas",
-    "url": "https://www.n-tv.de/wirtschaft/Kaufpreise-fuer-Wohnungen-sinken-etwas-id31685632.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T09:25:58.000Z",
-    "excerpt": "Der Kauf von Eigentumswohnungen ist in vielen Regionen machbarer geworden. Sinkende Preise und höhere Einkommen gleichen die hohen Finanzierungskosten aus. Besonders in den Metropolen zeigt sich der Effekt deutlich.",
-    "tickers": []
-  },
-  {
-    "title": "Kräftige Sprünge: Bei diesen Lebensmitteln stiegen die Preise am stärksten",
-    "url": "https://www.n-tv.de/wirtschaft/Bei-diesen-Lebensmitteln-stiegen-die-Preise-am-staerksten-id31685662.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-29T09:25:29.000Z",
-    "excerpt": "Lebensmittel haben sich für Verbraucher seit 2020 erheblich verteuert, zuletzt aber kaum noch. Ein Blick in die Daten zeigt aber: Bei einzelnen Produkten gab es in den vergangenen zwölf Monaten kräftige Preissprünge.",
-    "tickers": []
-  },
-  {
-    "title": "Geldanlage: Passives Einkommen mit Anleihen: Mit diesen ETFs bekommen Sie acht Mal im Jahr Zinsen     ",
-    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-mit-diesen-anleihe-etfs-bekommen-sie-achtmal-im-jahr-zinsen/100229874.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T09:14:00.000Z",
-    "excerpt": "Aus dem Handelsblatt-Archiv: Mit Laufzeitfonds von zwei Anbietern können sich Anleger ein Anleihe-Portfolio mit regelmäßigen Einnahmen zusammenstellen. Kursschwankungen spielen dabei kaum eine Rolle.      ",
-    "tickers": []
-  },
-  {
-    "title": "Handelsbilanz: Deutschlands Defizit mit China erreicht Rekordwert",
-    "url": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T09:12:00.000Z",
-    "excerpt": "Das Handelsbilanzdefizit mit China hat sich binnen zehn Jahren fast verdoppelt. Der chinesische Exportrekord ist allerdings nicht nur ein Zeichen der Stärke.",
-    "tickers": []
-  },
-  {
-    "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
-    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T08:42:28.000Z",
-    "excerpt": "Der Konflikt zwischen Kuba und den USA beschäftigt auch Investoren in Asien. Bei den Einzelwerten gewannen allerdings vor allem Aktien aus dem Bereich Cybersicherheit.",
-    "tickers": []
-  },
-  {
-    "title": "Altersvorsorge: Die Tücken des Altersvorsorgedepots im Erbfall ",
-    "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-das-sollten-erben-beim-neuen-altersvorsorgedepot-beachten/100267569.html",
-    "source": "Handelsblatt Finanzen",
-    "publishedAt": "2026-12-29T07:45:00.000Z",
-    "excerpt": "Ab 2027 fördert der Staat die Geldanlage am Kapitalmarkt mit dem Altersvorsorgedepot. Stirbt der Inhaber, bleibt für Kinder und andere Erben von dem Geld aber mitunter nicht mehr viel übrig. ",
-    "tickers": []
-  },
-  {
-    "title": "Immobilien-Krise: Wohnungen und Häuser sind überwiegend günstiger",
-    "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T07:24:00.000Z",
-    "excerpt": "Höhere Zinsen machen die Finanzierung von Eigentumswohnungen teurer. In den Metropolen und im Osten sind sie trotzdem erschwinglicher als vor einem Jahr.",
-    "tickers": []
-  },
-  {
-    "title": "Gesundheitsreform: Ärztechef warnt vor Engpässen bei Arztterminen",
-    "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T07:20:00.000Z",
-    "excerpt": "Ab Januar greift die Reform, die ausufernde Kosten im Gesundheitswesen begrenzen soll. Patienten dürften sie bei der Terminsuche zu spüren bekommen. KBV-Chef Gassen sieht das aber nicht als Drohung.",
-    "tickers": []
-  },
-  {
-    "title": "Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
-    "url": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
-    "source": "Spiegel Wirtschaft",
-    "publishedAt": "2026-12-29T06:25:00.000Z",
-    "excerpt": "Wenn man die Bewertung an den Börsen als Maßstab nimmt, war es kein gutes Jahr für die deutsche Wirtschaft. Im Ranking der wertvollsten Konzerne verlieren heimische Unternehmen deutlich.",
-    "tickers": []
-  },
-  {
-    "title": "11 jolly ways to spend it in January",
-    "url": "https://www.ft.com/content/187ad699-4f37-43ce-b040-dabdf8b261c0",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-29T05:00:12.000Z",
-    "excerpt": "Secret saunas, King cakes, the best new winter rugs and more",
-    "tickers": []
-  },
-  {
-    "title": "European IPOs buck global trend to shrink in 2026 ",
-    "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-29T05:00:12.000Z",
-    "excerpt": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
-    "tickers": []
-  },
-  {
-    "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
-    "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-29T05:00:12.000Z",
-    "excerpt": "The Rock’s British status is a visceral issue for many on the Spanish right",
-    "tickers": []
-  },
-  {
-    "title": "Why Copenhagen is the coolest place to knit ",
-    "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-29T05:00:04.000Z",
-    "excerpt": "Handicrafts have hit the big time in the Danish capital, embraced in workshops and on fashion runways — and attracting tourists who fly in for ‘yarn crawls’",
-    "tickers": []
-  },
-  {
-    "title": "Filmmaker Marine Atlan on La Gradiva: ‘When I saw 20 teenagers together, I realised my mistake!’",
-    "url": "https://www.ft.com/content/d7402ccd-c328-40fe-a62f-d725e60e642d",
-    "source": "Financial Times — Europe",
-    "publishedAt": "2026-12-29T05:00:04.000Z",
-    "excerpt": "The director’s acclaimed debut feature follows a French school class to Pompeii, exploring the uncertainties of adolescence against a backdrop of ancient catastrophe",
-    "tickers": []
-  },
-  {
-    "title": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
-    "url": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-28T23:19:00.000Z",
-    "excerpt": "Teheran nimmt Europäer als Faustpfand, um Zugeständnisse zu erpressen. Was mit einem Spionagevorwurf beginnt, endet oft in jahrelanger Haft. Vier Betroffene haben nun einen Hilferuf veröffentlicht, der ihnen sogar schaden könnte.",
-    "tickers": []
-  },
-  {
-    "title": "Sorgen wegen Export-Gesetz: US-Börsen erleben nach Kuba-Angriff kleinen Rücksetzer",
-    "url": "https://www.n-tv.de/wirtschaft/US-Boersen-erleben-nach-Kuba-Angriff-kleinen-Ruecksetzer-id31684958.html",
-    "source": "N-tv Wirtschaft",
-    "publishedAt": "2026-12-28T22:48:10.000Z",
-    "excerpt": "Der US-Militärschlag gegen Kuba löst an der Wall Street keine Erschütterung aus, Begeisterung allerdings auch nicht. Dass vor allem Tech-Werte schwächeln, hat einen anderen Grund.",
-    "tickers": []
-  },
-  {
-    "title": "USA unter Trump: „Hier ergibt sich niemand, verdammt noch mal!“",
-    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-diaz-canel-schwoert-kubaner-auf-widerstand-gegen-die-usa-ein-faz-19444916.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-28T22:04:13.000Z",
-    "excerpt": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-    "tickers": []
-  },
-  {
-    "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
-    "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-    "source": "Financial Times — Companies",
-    "publishedAt": "2026-12-28T21:28:34.000Z",
-    "excerpt": "Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge ",
-    "tickers": []
-  },
-  {
-    "title": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf",
-    "url": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-28T21:24:00.000Z",
-    "excerpt": "Der israelische Inlandsgeheimdienst warnt, Iran versucht die angespannte innenpolitische Lage auszunutzen. Benjamin Netanyahu ficht das offenbar nicht an. Er ruft zu mehr Protest gegen Neu-Premier Gadi Eisenkot auf.",
-    "tickers": []
-  },
-  {
-    "title": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
-    "url": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-28T21:14:00.000Z",
-    "excerpt": "Kritiker prangern Israels KI-Kriegsführung in Gaza an. Nun hat die Armee einen neuen Robotik-Zweig aufgebaut, Kommandeur wird ein bekannter Topmilitär. Das Ziel sind Spezialeinsätze autonomer Einheiten tief im Feindesland.",
-    "tickers": []
-  },
-  {
-    "title": "Sparprogramme: Jetzt müssen die Manager um ihren Job fürchten",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jetzt-muessen-die-manager-um-ihren-job-fuerchten-201796246.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-28T20:32:19.000Z",
-    "excerpt": "Über Jahrzehnte haben sich in deutschen Unternehmen unzählige Hierarchiestufen gebildet. Doch die wollen sich viele Konzerne nicht mehr leisten.",
-    "tickers": []
-  },
-  {
-    "title": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\"",
-    "url": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-28T20:30:00.000Z",
-    "excerpt": "Novak Djokovic war stärker: Alexander Zverev kann sich das Jahresende nicht vergolden. Das lukrative Turnier hätte eigentlich im Oktober stattfinden sollen, musste wegen der Huthi-Angriffe auf das saudische Königreich aber verschoben werden",
-    "tickers": []
-  },
-  {
-    "title": "Liveblog Ukrainekrieg: Selenskyj: Russland plant Großangriffe auf ukrainische Infrastruktur",
-    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-russland-plant-grossangriffe-auf-ukrainische-infrastruktur-faz-110683325.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-28T19:49:54.000Z",
-    "excerpt": "Trotz bevorstehendem Waffenstillstand +++ Putin und Stubb sprechen über Rakete in finnischem Luftraum +++ Gefangenenaustausch vor Jahresende geplant +++ alle Neuigkeiten im Liveblog",
-    "tickers": []
-  },
-  {
-    "title": "Nordirland: Rückt die Einheit Irlands näher?",
-    "url": "https://www.faz.net/aktuell/politik/ausland/donald-trump-und-die-irische-einheit-rueckt-das-referendum-naeher-201809563.html",
-    "source": "FAZ Aktuell",
-    "publishedAt": "2026-12-28T19:33:37.000Z",
-    "excerpt": "Donald Trump wünscht sich ein vereinigtes Irland. Das setzt Dublin unter Druck und London in eine Abwehrhaltung.",
-    "tickers": []
-  },
-  {
-    "title": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht",
-    "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-    "source": "Spiegel Schlagzeilen",
-    "publishedAt": "2026-12-28T19:32:00.000Z",
-    "excerpt": "»Hier ergibt sich niemand, verdammt noch mal!«: Kubas Präsident schwört die Bevölkerung auf Widerstand ein. In den USA wird die Kritik an Donald Trump lauter. Alle Entwicklungen in der Liveanalyse.",
     "tickers": []
   }
 ]

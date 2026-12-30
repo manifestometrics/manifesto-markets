@@ -1,17 +1,281 @@
 [
   {
-    "title": "A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI",
-    "url": "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
+    "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T19:58:10.000Z",
+    "excerpt": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)",
+    "tickers": []
+  },
+  {
+    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over ’tainted data’ dispute",
+    "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
     "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-29T20:34:02.000Z",
+    "publishedAt": "2026-12-30T19:48:21.000Z",
     "excerpt": "",
     "tickers": []
   },
   {
-    "title": "US judge blocks Kalshi, Coinnbase stock perpetuals",
+    "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T19:30:23.000Z",
+    "excerpt": "All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes of the Federal Open Mar",
+    "tickers": []
+  },
+  {
+    "title": "Kia to recall about 93,000 US vehicles over instrument panel display failure",
+    "url": "https://www.investing.com/news/stock-market-news/kia-to-recall-about-93000-us-vehicles-over-instrument-panel-display-failure-5107134",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T19:24:23.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Wall Street slightly extends losses after Fed minutes, Santa rally under threat",
+    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T19:11:38.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Cisco, Rubrik among market cap stock movers on Wednesday",
+    "url": "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T19:05:36.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
+    "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T19:00:54.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
     "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
     "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-29T20:24:21.000Z",
+    "publishedAt": "2026-12-30T19:00:43.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Initial jobless claims headline Thursday’s economic calendar on New Year’s Eve",
+    "url": "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T19:00:43.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Banks tighten cyber defences amid wave of year-end attacks",
+    "url": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T19:00:31.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
+    "url": "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T18:54:41.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
+    "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-30T18:52:54.000Z",
+    "excerpt": "",
+    "tickers": []
+  },
+  {
+    "title": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T18:32:47.000Z",
+    "excerpt": "The $4.6 trillion municipal bond market is set to close the year with a rare loss, as record issuance clashes with wide swings in interest rates.",
+    "tickers": []
+  },
+  {
+    "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T18:24:16.000Z",
+    "excerpt": "Aclara Resources Inc. is pushing back the targeted start of rare earth operations in Chile and the US as it works to secure financing and binding supply agreements as an alternative to Chinese production.",
+    "tickers": []
+  },
+  {
+    "title": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T17:37:02.000Z",
+    "excerpt": "An independent beef plant under construction in Texas is being postponed as ranchers reroute limited cattle to an existing Tyson Foods Inc. facility, highlighting the difficulties the Trump administration faces in challenging the largest me",
+    "tickers": []
+  },
+  {
+    "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T17:30:51.000Z",
+    "excerpt": "Ernesto Soberón Guzmán, Cuba’s ambassador to the United Nations, says that Cuban and US officials have not spoken before, during or after what he called the United States’ illegal attack on Cuba. Asked about his earlier categorical denial t",
+    "tickers": []
+  },
+  {
+    "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T16:51:28.000Z",
+    "excerpt": "South Africa’s rand weakened above 18 per dollar for the first time in more than a year, as the US currency advanced amid bets on further interest-rate hikes by the Federal Reserve.",
+    "tickers": []
+  },
+  {
+    "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T16:45:08.000Z",
+    "excerpt": "Kering CEO Luca de Meo apologized for his blunt remarks about clients in a video message published on Linkedin. Deirdre Hipwell has more. (Source: Bloomberg)",
+    "tickers": []
+  },
+  {
+    "title": "US Stocks Touch Session Low as Tech Drops on Mounting AI Worry",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T12:48:36.000Z",
+    "excerpt": "US stocks fell on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahe",
+    "tickers": []
+  },
+  {
+    "title": " Manager leads recovery efforts in quake-hit Wakura Onsen ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/ishikawa-quake-manager-recovery-efforts/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T11:35:00.000Z",
+    "excerpt": "Facing Nanao Bay in the central part of the Noto Peninsula, the Wakura Onsen resort has a 1,200-year history.",
+    "tickers": []
+  },
+  {
+    "title": " Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T11:20:00.000Z",
+    "excerpt": "As part of the deal, SMBC India's four onshore branches in India will be merged with Yes Bank.",
+    "tickers": []
+  },
+  {
+    "title": " Japan’s new foreign worker program may face language training crunch ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/japanese-language-training-capacity/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T08:37:00.000Z",
+    "excerpt": "A recent government survey has found that Japanese-language training capacity for its new program may not be sufficient over the medium to long term.",
+    "tickers": []
+  },
+  {
+    "title": " Burglaries targeting vacant homes more than quadrupled between 2020 and 2025 ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/crime-legal/vacant-homes-thefts/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T08:06:00.000Z",
+    "excerpt": "Property owners are being urged to take measures to deter intruders, such as by removing expensive home appliances and trimming the garden.",
+    "tickers": []
+  },
+  {
+    "title": " China making strides in options for invading Taiwan, Pentagon report says ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T07:29:00.000Z",
+    "excerpt": "The U.S. Defense Department also hinted that its earlier estimate of China possessing 1,000 nuclear warheads by 2030 was now in question.",
+    "tickers": []
+  },
+  {
+    "title": " Yen’s sudden spike puts traders on alert for intervention ",
+    "url": "https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T06:59:00.000Z",
+    "excerpt": "The Japanese currency jumped to ¥162.05 per dollar after touching a session low of ¥162.79, before paring some of its gains.",
+    "tickers": []
+  },
+  {
+    "title": " Land boundaries shift in quake-induced liquefaction in Ishikawa, delaying reconstruction ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/society/noto-quake-liquefaction-reconstruction/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T06:56:00.000Z",
+    "excerpt": "Soil liquefaction triggered by the Jan. 1, 2024, Noto Peninsula earthquake caused land to shift horizontally in the town by as much as 3 meters.",
+    "tickers": []
+  },
+  {
+    "title": " The climate news that made a bad year worse ",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/bad-2026-climate-news/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T06:50:00.000Z",
+    "excerpt": "Even with Middle Eastern conflict shutting down Gulf oil and gas fields, weak regulations in the U.S. and Europe allow wasteful gas flaring to thrive.",
+    "tickers": []
+  },
+  {
+    "title": " Can Onosato reach a number few <i>rikishi</i> ever have? ",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/30/sumo/onosato-80-wins/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T06:47:00.000Z",
+    "excerpt": "The yokuzuna has set himself a lofty target for 2027.",
+    "tickers": []
+  },
+  {
+    "title": " Alcaraz and Rybakina eye more success as tennis season begins in Australia ",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/30/tennis/australian-tennis-season/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T06:37:00.000Z",
+    "excerpt": "The new tennis campaign gets underway on Friday with the mixed-team United Cup in Perth and Sydney.",
+    "tickers": []
+  },
+  {
+    "title": " Miyazaki governor-elect considers monitoring foreign residents’ activity ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/miyazaki-higashikokubaru-foreigners-minitoring/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T05:38:00.000Z",
+    "excerpt": "Hideo Higashikokubaru is considering enlisting lifestyle supervisors to monitor foreign residents for compliance with laws and social expectations.",
+    "tickers": []
+  },
+  {
+    "title": " North Korea’s Kim calls Japan ‘most serious’ regional threat and offers Trump olive branch ",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+    "source": "Japan Times — News",
+    "publishedAt": "2026-12-30T05:28:00.000Z",
+    "excerpt": "Kim Jong Un used a key year-end policy speech to criticize Japan's military buildup, calling the country a \"cancerous presence\" in Northeast Asia.",
+    "tickers": []
+  },
+  {
+    "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-30T04:32:09.000Z",
+    "excerpt": "Aluminum fell to an 18-month low, with investors and analysts betting that rising supply will help bring an end to a historic squeeze that’s rocked the London Metal Exchange over recent weeks.",
+    "tickers": []
+  },
+  {
+    "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-29T23:32:32.000Z",
+    "excerpt": "Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes.",
+    "tickers": []
+  },
+  {
+    "title": "Stocks Fall After Hawkish Fed Minutes: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+    "source": "Bloomberg — Markets (Japan-relevant)",
+    "publishedAt": "2026-12-29T22:20:55.000Z",
+    "excerpt": "Stocks fell on Wednesday, as technology shares slid and minutes from the Federal Reserve’s most recent monetary policy showed broad support for future interest rate increases.",
+    "tickers": []
+  },
+  {
+    "title": "A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI",
+    "url": "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
+    "source": "Investing.com — Nikkei 225 News",
+    "publishedAt": "2026-12-29T20:34:02.000Z",
     "excerpt": "",
     "tickers": []
   },
@@ -372,270 +636,6 @@
     "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
     "source": "Investing.com — Nikkei 225 News",
     "publishedAt": "2026-12-28T21:31:08.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "World is in a transitional moment: NASDAQ’s Friedman",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T20:39:35.000Z",
-    "excerpt": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navi",
-    "tickers": []
-  },
-  {
-    "title": " The Japanese cultural figures we lost in 2026 ",
-    "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/obituary-japan-deaths-2026/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T20:35:00.000Z",
-    "excerpt": "A year of farewells to the voices, talents and creative minds that left their mark on Japanese culture.",
-    "tickers": []
-  },
-  {
-    "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T20:21:17.000Z",
-    "excerpt": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance",
-    "tickers": []
-  },
-  {
-    "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T18:58:41.000Z",
-    "excerpt": "Kim Forrest, founder and chief investment officer at Bokeh Capital Partners, expects 2027 to be rocky, similar to the second half of 2026, with substantial market volatility. Still, she says a longer investment horizon may reveal bargains. ",
-    "tickers": []
-  },
-  {
-    "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T14:58:45.000Z",
-    "excerpt": "US natural gas futures plunged by as much as 15%, the biggest one-day decline since early February as forecasts shifted to show substantially warmer weather in the coming weeks.",
-    "tickers": []
-  },
-  {
-    "title": "マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
-    "url": "https://www.digital.go.jp/press/20261228_01",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T11:18:52.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T09:37:00.000Z",
-    "excerpt": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cub",
-    "tickers": []
-  },
-  {
-    "title": " Trump calls Taiwan part of China in social media post ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/politics/trump-taiwan-china-chips/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T09:22:00.000Z",
-    "excerpt": "The U.S. president's statement was seemingly at odds with longstanding American policy regarding the island and Beijing.",
-    "tickers": []
-  },
-  {
-    "title": " Man indicted over kidnap of high schooler and abandonment of two bodies ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T09:16:00.000Z",
-    "excerpt": "Police continue to investigate the case, believing the suspect knows how the high school student and a 19-year-old university student each died.",
-    "tickers": []
-  },
-  {
-    "title": "ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）",
-    "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T08:59:41.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": " Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/first-sexual-harassment-plaintiff-change/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T08:57:00.000Z",
-    "excerpt": "Mayumi Haruno says the underlying social structure \"remains unchanged\" 34 years after a verdict was handed down in her case.",
-    "tickers": []
-  },
-  {
-    "title": " Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T08:50:00.000Z",
-    "excerpt": "Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
-    "tickers": []
-  },
-  {
-    "title": " Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses ",
-    "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T08:47:00.000Z",
-    "excerpt": "Japan's largest securities house halted much of Laser's trading after the unit lost millions of dollars on wrong-way bets last year.",
-    "tickers": []
-  },
-  {
-    "title": " Will 2027 be the year of the global euro? ",
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/2027-global-euro-year/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T08:35:00.000Z",
-    "excerpt": "U.S. President Donald Trump has opened the door to a dollar alternative, but will Europe step through it?",
-    "tickers": []
-  },
-  {
-    "title": " Trump will not sign China AI chip bill but will let it become law ",
-    "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T08:32:00.000Z",
-    "excerpt": "The bill will require companies to track chips to prevent smuggling and tighten restrictions on chipmaking equipment ⁠exports to China by U.S. allies.",
-    "tickers": []
-  },
-  {
-    "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T08:29:24.000Z",
-    "excerpt": "The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.",
-    "tickers": []
-  },
-  {
-    "title": " Trump says U.S. launched airstrike on military sites in Cuba ",
-    "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
-    "source": "Japan Times — News",
-    "publishedAt": "2026-12-28T08:15:00.000Z",
-    "excerpt": "The U.S. president has repeatedly suggested Cuba would be next in line for attack after Iran, which he bombed along with Israel in late February.",
-    "tickers": []
-  },
-  {
-    "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T07:02:37.000Z",
-    "excerpt": "The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.",
-    "tickers": []
-  },
-  {
-    "title": "古川大臣記者会見（令和8年12月25日）要旨を掲載しました",
-    "url": "https://www.digital.go.jp/speech/minister-261225-01",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "アナログ規制見直しの取組の「新規法令等のデジタル原則適合性確認等プロセス」の資料を更新しました",
-    "url": "https://www.digital.go.jp/policies/digital-extraordinary-administrative-research-committee",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "地方公共団体の基幹業務システムの統一・標準化に係るデータ要件・連携要件標準仕様書の改定スケジュール（予定）についての資料を更新しました",
-    "url": "https://www.digital.go.jp/policies/local_governments",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "公募公告：「国家資格等情報連携・活用システムに係るオンライン決済サービスの提供等業務（令和9年度）」を掲載しました",
-    "url": "https://www.digital.go.jp/procurement/e4eceaf7-275b-4734-a76c-db6cdae1ed47",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "一般競争入札：国家資格等情報連携・活用システム（オンプレミス基盤）に係る運用保守業務（機器保守）（令和9年度）を掲載しました",
-    "url": "https://www.digital.go.jp/procurement",
-    "source": "Digital Agency Japan (Gov RSS)",
-    "publishedAt": "2026-12-28T06:00:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-28T00:06:55.000Z",
-    "excerpt": "Gold fell as the dollar strengthened and stocks slid after President Donald Trump said the US had launched a “precision strike” against Cuba.",
-    "tickers": []
-  },
-  {
-    "title": "Latest Oil Market News and Analysis for Dec. 28",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-27T23:05:58.000Z",
-    "excerpt": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
-    "tickers": []
-  },
-  {
-    "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-27T22:04:48.000Z",
-    "excerpt": "Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
-    "tickers": []
-  },
-  {
-    "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-    "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-27T17:34:52.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Christmas Sunday Special",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-27T16:44:22.000Z",
-    "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip De",
-    "tickers": []
-  },
-  {
-    "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-    "url": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-27T16:35:15.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
-    "url": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-27T16:26:26.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-    "url": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-27T15:42:23.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-    "source": "Bloomberg — Markets (Japan-relevant)",
-    "publishedAt": "2026-12-27T14:52:45.000Z",
-    "excerpt": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy an",
-    "tickers": []
-  },
-  {
-    "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-    "url": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-    "source": "Investing.com — Nikkei 225 News",
-    "publishedAt": "2026-12-27T14:30:54.000Z",
     "excerpt": "",
     "tickers": []
   }
