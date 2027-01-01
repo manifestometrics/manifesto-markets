@@ -1,18 +1,394 @@
 [
   {
-    "title": "Copper surges after Trump imposes new tariff",
-    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "title": "Odd Lots: The Story of the Year That Was Overblown",
+    "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T20:30:26.000Z",
+    "excerpt": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts  (Source: Bloomberg)",
+    "tickers": []
+  },
+  {
+    "title": "Bus involved in crash near Genting had brake problem",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/bus-involved-in-genting-crash-had-brake-problems-say-cops",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T15:41:00.000Z",
+    "excerpt": "Hulu Selangor police chief M Manimaran says preliminary investigations indicated this resulted in the bus veering off the road near a bend.",
+    "tickers": []
+  },
+  {
+    "title": "Masalah brek dipercayai punca bas terbalik di Jalan Batang Kali-Genting Highlands",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/masalah-brek-dipercayai-punca-bas-terbalik-di-jalan-batang-kali-genting-highlands",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T15:34:44.000Z",
+    "excerpt": "Ketua Polis Hulu Selangor M Manimaran berkata kemalangan itu menyebabkan seorang wanita warga Indonesia maut dan 19 lagi dirawat di hospital.",
+    "tickers": []
+  },
+  {
+    "title": "Al-Hilal coach Inzaghi returns for Riyadh derby after surgery",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/al-hilal-coach-inzaghi-returns-for-riyadh-derby-after-surgery",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T15:23:00.000Z",
+    "excerpt": "Simone Inzaghi's return comes at a crucial stage in the title race, with the Saudi Pro League leaders holding a narrow three-point lead over second-placed Al-Nassr.",
+    "tickers": []
+  },
+  {
+    "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T15:16:47.000Z",
+    "excerpt": "Multistrategy hedge fund giant D.E. Shaw &amp; Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.",
+    "tickers": []
+  },
+  {
+    "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+    "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T14:51:00.000Z",
+    "excerpt": "Near-daily attacks have continued since Gadi Eisenkot took office three weeks ago, amid a push by Donald Trump's Board of Peace for Hamas to disarm.",
+    "tickers": []
+  },
+  {
+    "title": "Barcelona’s Yamal returns for Espanyol derby after a month out",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/barcelona-s-yamal-returns-for-espanyol-derby-after-month-out",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T14:37:00.000Z",
+    "excerpt": "The 19-year-old was forced off with a right hamstring injury shortly after scoring in a 2-1 league win over Atletico Madrid in December.",
+    "tickers": []
+  },
+  {
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T14:26:00.000Z",
+    "excerpt": "Europe has taken significant steps to reduce its long-standing reliance on Russian pipeline gas and sap Moscow's war chest since the invasion of Ukraine.",
+    "tickers": []
+  },
+  {
+    "title": "9 lagi ditahan di Sabah berkait kes seludup dadah guna aset tentera",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/5-lagi-direman-berkait-sindiket-edar-dadah-guna-aset-tudm",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T14:20:00.000Z",
+    "excerpt": "Pengarah JSJN Bukit Aman Hussein Omar Khan berkata semua suspek ditahan semalam dalam beberapa siri tangkapan di Tawau, Semporna, Kota Kinabalu dan Sandakan.",
+    "tickers": []
+  },
+  {
+    "title": "Continuous heavy rain expected in Pahang, Johor and Sarawak",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/continuous-heavy-rain-expected-in-pahang-johor-and-sarawak",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T14:08:00.000Z",
+    "excerpt": "MetMalaysia director-general Hisham Anip says an analysis of the latest weather forecast models indicated that wind convergence was expected over southern Peninsular Malaysia and Sarawak until tomorrow.",
+    "tickers": []
+  },
+  {
+    "title": "Amaran hujan lebat berterusan di Johor, Sarawak dan Pahang hingga esok",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/amaran-hujan-lebat-berterusan-di-johor-sarawak-dan-pahang-hingga-esok",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T14:05:00.000Z",
+    "excerpt": "MetMalaysia berkata analisis model ramalan cuaca terkini menunjukkan penumpuan angin dijangka berlaku di selatan Semenanjung dan Sarawak.\n",
+    "tickers": []
+  },
+  {
+    "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+    "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T14:00:17.000Z",
+    "excerpt": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen wherever you get your ",
+    "tickers": []
+  },
+  {
+    "title": "Raja Muda lancar kalendar pelancongan Perlis 2027",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/raja-muda-lancar-kalendar-pelancongan-perlis-2027",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T13:54:24.000Z",
+    "excerpt": "Raja Muda Perlis Tuanku Syed Faizuddin Putra Jamalullail bertitah inisiatif itu bagi kukuhkan Perlis sebagai destinasi unik dengan daya tarikan tersendiri.",
+    "tickers": []
+  },
+  {
+    "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T13:44:10.000Z",
+    "excerpt": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.",
+    "tickers": []
+  },
+  {
+    "title": "9 more nabbed across Sabah in RMAF-linked drug probe",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/5-more-nabbed-in-tawau-over-rmaf-linked-drug-probe",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T13:35:00.000Z",
+    "excerpt": "The suspects, aged between 34 and 51, were detained in Tawau, Semporna, Kota Kinabalu and Sandakan yesterday.",
+    "tickers": []
+  },
+  {
+    "title": "Trump says nothing imminent on Iran amid worries of new strikes",
+    "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/trump-says-nothing-imminent-on-iran-amid-worries-of-new-strikes",
+    "source": "Free Malaysia Today",
+    "publishedAt": "2027-01-01T13:33:00.000Z",
+    "excerpt": "The New York Times reported that administration officials met to discuss options; Israel is on high alert as the timing and scale of any action remains unclear.",
+    "tickers": []
+  },
+  {
+    "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T12:04:56.000Z",
+    "excerpt": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.",
+    "tickers": []
+  },
+  {
+    "title": "Melaka police check UTeM hostel over drug claims, three students test negative",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T12:02:00.000Z",
+    "excerpt": "ALOR GAJAH, Jan 1 — Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following inform...",
+    "tickers": []
+  },
+  {
+    "title": "Man believed to have fallen into lake near Putrajaya’s Masjid Besi found dead",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/man-believed-to-have-fallen-into-lake-near-putrajayas-masjid-besi-found-dead/249212",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T11:43:00.000Z",
+    "excerpt": "PUTRAJAYA, Jan 1 — A man was found dead after he was believed to have fallen into a lake near the Masjid Tuanku Mizan Za...",
+    "tickers": []
+  },
+  {
+    "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+    "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T11:32:47.000Z",
+    "excerpt": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
+    "tickers": []
+  },
+  {
+    "title": "Sabah to seek return of suspended direct flights as Visit Sabah Year 2027 begins, says STB chief",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/sabah-to-seek-return-of-suspended-direct-flights-as-visit-sabah-year-2027-begins-says-stb-chief/249211",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T11:32:00.000Z",
+    "excerpt": "KOTA KINABALU, Jan 1 — The Sabah Tourism Board (STB) will hold talks with airlines on restoring suspended direct flights...",
+    "tickers": []
+  },
+  {
+    "title": "India recorded its hottest year in 2026: Met office",
+    "url": "https://www.channelnewsasia.com/asia/india-weather-2026-hottest-year-met-6745811",
+    "source": "Channel News Asia",
+    "publishedAt": "2027-01-01T11:32:00.000Z",
+    "excerpt": "Five of India&#039;s warmest recorded years have come in the last two decades, with the previous hottest year in 2024, the Indian Meteorological Department said.",
+    "tickers": []
+  },
+  {
+    "title": "Musa Aman leads tributes as Sam Mannan, forester who put Sabah on world map for sustainable forest management, dies at 69",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/musa-aman-leads-tributes-as-sam-mannan-forester-who-put-sabah-on-world-map-for-sustainable-forest-management-dies-at-69/249210",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T11:22:00.000Z",
+    "excerpt": "KOTA KINABALU, Jan 1 — Former Sabah Chief Conservator of Forests Datuk Sam Mannan played a pivotal role in placing Sabah...",
+    "tickers": []
+  },
+  {
+    "title": "BMW recalls 687,952 cars in China over fire risk; Mercedes recalls S-Class over brake hose defects",
+    "url": "https://www.malaymail.com/news/money/2027/01/01/bmw-recalls-687952-cars-in-china-over-fire-risk-mercedes-recalls-s-class-over-brake-hose-defects/249208",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2027-01-01T10:51:00.000Z",
+    "excerpt": "BEIJING, Jan 1 — German carmakers BMW and Mercedes-Benz are recalling 772,283 vehicles in China over possible safety def...",
+    "tickers": []
+  },
+  {
+    "title": "‘We thought he had stopped for dinner’: Johor military officer killed with two sons had shared live location on WhatsApp, family says",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/we-thought-he-had-stopped-for-dinner-johor-military-officer-killed-with-two-sons-had-shared-live-location-on-whatsapp-family-says/249206",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T10:29:00.000Z",
+    "excerpt": "PONTIAN, Jan 1 — A Johor Military Force (JMF) officer, Lt Muhamad Farid Embok Mosik, who was killed with his two young s...",
+    "tickers": []
+  },
+  {
+    "title": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T10:15:00.000Z",
+    "excerpt": "TAWAU, Jan 1 — Five more men, including an Indonesian national, have been remanded for six days until January 7 to assis...",
+    "tickers": []
+  },
+  {
+    "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T10:06:54.000Z",
+    "excerpt": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
+    "tickers": []
+  },
+  {
+    "title": "Malaysia begins under-16 age checks on Facebook, Instagram, TikTok and YouTube; existing accounts by March 31",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-begins-under-16-age-checks-on-facebook-instagram-tiktok-and-youtube-existing-accounts-by-march-31/249204",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T09:59:00.000Z",
+    "excerpt": "KUALA LUMPUR, Jan 1 — Facebook, Instagram, TikTok and YouTube are beginning the phased implementation of the Multi-Layer...",
+    "tickers": []
+  },
+  {
+    "title": "Perak flood situation fully recovered, Pahang sees 18 still at relief centre",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/perak-flood-situation-fully-recovered-pahang-sees-18-still-at-relief-centre/249203",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T09:45:00.000Z",
+    "excerpt": "KUALA LUMPUR, Jan 1 — The flood situation in Perak has fully recovered, while the number of evacuees at temporary relief...",
+    "tickers": []
+  },
+  {
+    "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+    "url": "https://www.channelnewsasia.com/asia/indonesia-sulawesi-island-flash-floods-dead-missing-6745681",
+    "source": "Channel News Asia",
+    "publishedAt": "2027-01-01T09:33:49.000Z",
+    "excerpt": "The floods struck three villages in the Parigi Moutong district of Central Sulawesi province.",
+    "tickers": []
+  },
+  {
+    "title": "The walls come tumbling down for Evergrande as main property unit declared bankrupt in China",
+    "url": "https://www.malaymail.com/news/money/2027/01/01/the-walls-come-tumbling-down-for-evergrande-as-main-property-unit-declared-bankrupt-in-china/249201",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2027-01-01T09:14:00.000Z",
+    "excerpt": "BEIJING, Jan 1 — A Chinese court has declared bankrupt the main property unit of Evergrande Group, a significant though...",
+    "tickers": []
+  },
+  {
+    "title": "China vows payback as Trump slams US market shut to Chinese cars until 2042",
+    "url": "https://www.malaymail.com/news/money/2027/01/01/china-vows-payback-as-trump-slams-us-market-shut-to-chinese-cars-until-2042/249200",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2027-01-01T09:10:00.000Z",
+    "excerpt": "BEIJING, Jan 1 — China vowed on Friday to retaliate after Washington banned the sale of its vehicles in the United State...",
+    "tickers": []
+  },
+  {
+    "title": "The Odd Lots 2026 AMA Episode",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T09:00:17.000Z",
+    "excerpt": "Joe and Tracy answer listener questions.",
+    "tickers": []
+  },
+  {
+    "title": "Malaysia to intensify anti-scam drive as losses reach RM1.73b",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-to-intensify-anti-scam-drive-as-losses-reach-rm173b/249198",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T08:56:00.000Z",
+    "excerpt": "KULAI, Jan 1 — The Communications Ministry, in collaboration with the Malaysian Communications and Multimedia Commission...",
+    "tickers": []
+  },
+  {
+    "title": "Using military planes to smuggle drugs? Two RMAF officers remanded by MACC",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/using-military-planes-to-smuggle-drugs-two-rmaf-officers-remanded-by-macc/249195",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T08:24:00.000Z",
+    "excerpt": "KUALA LUMPUR, Jan 1 — Two Royal Malaysian Air Force (RMAF) officers have been remanded for five days until next Tuesday...",
+    "tickers": []
+  },
+  {
+    "title": "Wet New Year’s Day: Lightning, heavy downpours expected across parts of 10 states, federal territories until 6pm",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/wet-new-years-day-lightning-heavy-downpours-expected-across-parts-of-10-states-federal-territories-until-6pm/249193",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T08:07:00.000Z",
+    "excerpt": "KUALA LUMPUR, Jan 1 — The Malaysian Meteorological Department (MetMalaysia) has issued a thunderstorm warning across mul...",
+    "tickers": []
+  },
+  {
+    "title": "Tour bus skids and overturns on Jalan Batang Kali-Genting Highlands, killing woman and trapping three",
+    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/tour-bus-skids-and-overturns-on-jalan-batang-kali-genting-highlands-killing-woman-and-trapping-three/249192",
+    "source": "Malay Mail — Malaysia",
+    "publishedAt": "2027-01-01T07:47:00.000Z",
+    "excerpt": "KUALA LUMPUR, Jan 1 — A woman was killed, and three others were trapped after a tour bus skidded and overturned along Ja...",
+    "tickers": []
+  },
+  {
+    "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T06:15:00.000Z",
+    "excerpt": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.",
+    "tickers": []
+  },
+  {
+    "title": "Beijing vows &#039;countermeasures&#039; after US bans Chinese car sales",
+    "url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
+    "source": "Channel News Asia",
+    "publishedAt": "2027-01-01T05:43:00.000Z",
+    "excerpt": "US President Donald Trump signed legislation earlier this week banning the sale of Chinese vehicles in the domestic market until at least 2042.",
+    "tickers": []
+  },
+  {
+    "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2027-01-01T04:35:14.000Z",
+    "excerpt": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.",
+    "tickers": []
+  },
+  {
+    "title": "Another RM627m out of Meta’s pocket as Texas settles Cambridge Analytica data scandal",
+    "url": "https://www.malaymail.com/news/money/2027/01/01/another-rm627m-out-of-metas-pocket-as-texas-settles-cambridge-analytica-data-scandal/249161",
+    "source": "Malay Mail — Money",
+    "publishedAt": "2027-01-01T04:11:00.000Z",
+    "excerpt": "SAN FRANCISCO, Jan 1 — Meta on Thursday agreed to pay Texas US$150 million (RM627 million) to settle claims related to t...",
+    "tickers": []
+  },
+  {
+    "title": "Trump says ‘nothing imminent’ on Iran",
+    "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
     "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T20:31:21.000Z",
-    "excerpt": "15% levy on refined metal imports due to take effect from January 1",
+    "publishedAt": "2027-01-01T02:55:23.000Z",
+    "excerpt": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
     "tickers": []
   },
   {
     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
     "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T19:38:25.000Z",
-    "excerpt": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+    "publishedAt": "2026-12-31T23:03:47.000Z",
+    "excerpt": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+    "tickers": []
+  },
+  {
+    "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal ",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-31T23:00:05.000Z",
+    "excerpt": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal.  (Source: Blo",
+    "tickers": []
+  },
+  {
+    "title": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
+    "url": "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-31T22:00:00.000Z",
+    "excerpt": "For generations, women in Indonesia’s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
+    "tickers": []
+  },
+  {
+    "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
+    "url": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
+    "source": "Channel News Asia",
+    "publishedAt": "2026-12-31T22:00:00.000Z",
+    "excerpt": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
+    "tickers": []
+  },
+  {
+    "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+    "source": "Bloomberg — Markets",
+    "publishedAt": "2026-12-31T21:44:04.000Z",
+    "excerpt": "The “bear market in diversification” continues to live up to its name.",
+    "tickers": []
+  },
+  {
+    "title": "US stocks post slim gains in worst year since 2022",
+    "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-31T21:03:17.000Z",
+    "excerpt": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+    "tickers": []
+  },
+  {
+    "title": "Copper surges after Trump imposes new tariff",
+    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "source": "Financial Times — Markets",
+    "publishedAt": "2026-12-31T20:31:21.000Z",
+    "excerpt": "15% levy on refined metal imports due to take effect from January 1",
     "tickers": []
   },
   {
@@ -261,382 +637,6 @@
     "source": "Malay Mail — Malaysia",
     "publishedAt": "2026-12-31T08:58:00.000Z",
     "excerpt": "KUALA LUMPUR, Dec 31 — Opposition Leader Datuk Seri Hamzah Zainudin has questioned whether the Madani government’s econo...",
-    "tickers": []
-  },
-  {
-    "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-    "url": "https://www.channelnewsasia.com/asia/60-people-feared-dead-avalanche-indian-kashmir-6743431",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T08:42:00.000Z",
-    "excerpt": "The heaviest snowfall in decades has battered the Himalayan region, cutting off villages, leaving thousands stranded and hampering rescue efforts.",
-    "tickers": []
-  },
-  {
-    "title": "No time to lose: Samsuri tells Perikatan to gear up for GE16, plans nationwide visits in 2027",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/no-time-to-lose-samsuri-tells-perikatan-to-gear-up-for-ge16-plans-nationwide-visits-in-2027/249113",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-31T08:40:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 31 — Perikatan Nasional (PN) chairman Datuk Seri Ahmad Samsuri Mokhtar has called for immediate prepar...",
-    "tickers": []
-  },
-  {
-    "title": "Trump signs law banning Chinese cars in US until at least 2042",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/trump-signs-law-banning-chinese-cars-in-us-until-at-least-2042/249109",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T08:28:00.000Z",
-    "excerpt": "WASHINGTON, Dec 31 —&nbsp;President Donald Trump has signed legislation banning the sale of Chinese automobiles in the U...",
-    "tickers": []
-  },
-  {
-    "title": "Kuching man remanded four days to aid probe into alleged Sri Semantan gold investment scam",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/kuching-man-remanded-four-days-to-aid-probe-into-alleged-sri-semantan-gold-investment-scam/249106",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-31T08:11:00.000Z",
-    "excerpt": "KUCHING, Dec 31 — A 50-year-old man has been remanded for four days to assist in investigations into an alleged gold inv...",
-    "tickers": []
-  },
-  {
-    "title": "Lost money in unauthorised online transactions? Banks in Malaysia must compensate you in full if solely at fault, says finance minister",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/lost-money-in-unauthorised-online-transactions-banks-in-malaysia-must-compensate-you-in-full-if-solely-at-fault-says-finance-minister/249104",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-31T08:07:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 31 — Bank customers are entitled to full compensation from banks if an investigation finds that the lo...",
-    "tickers": []
-  },
-  {
-    "title": "Putrajaya allocates RM66m to light up streets across Malaysia, including 4,500 new solar-powered lights",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/putrajaya-allocates-rm66m-to-light-up-streets-across-malaysia-including-4500-new-solar-powered-lights/249105",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-31T08:07:00.000Z",
-    "excerpt": "PUTRAJAYA, Dec 31 — The Ministry of Housing and Local Government (KPKT) has allocated RM66 million this year to improve...",
-    "tickers": []
-  },
-  {
-    "title": "Asian markets stumble at year-end as Fed rate fears weigh",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/asian-markets-stumble-at-year-end-as-fed-rate-fears-weigh/249093",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T07:26:00.000Z",
-    "excerpt": "HONG KONG, Dec 31 —Asian stocks mostly fell today at the end of a rollercoaster year characterised by the booming AI sec...",
-    "tickers": []
-  },
-  {
-    "title": "Cambodia detains North Korean on US$1.2 billion cryptocurrency fraud charges",
-    "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T06:58:00.000Z",
-    "excerpt": "The case is linked to multiple online scam groups targeting American and Canadian nationals, according to local media reports.",
-    "tickers": []
-  },
-  {
-    "title": "Gucci owner’s CEO apologises for comparing wealthy customers to ‘cows’",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/gucci-owners-ceo-apologises-for-comparing-wealthy-customers-to-cows/249080",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T06:02:00.000Z",
-    "excerpt": "PARIS, Dec 31 — Luca de Meo, chief executive of the French fashion conglomerate Kering, apologised yesterday after outra...",
-    "tickers": []
-  },
-  {
-    "title": "China’s consumer subsidy boom fades, leaving demand problem unsolved",
-    "url": "https://www.channelnewsasia.com/east-asia/china-consumer-subsidy-demand-problem-6744186",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T05:42:00.000Z",
-    "excerpt": "China&#039;s consumer goods trade-in programme helped generate more than 2.6 trillion yuan in sales in 2025, according to official figures.",
-    "tickers": []
-  },
-  {
-    "title": "UK stocks’ biggest winners and losers of 2026",
-    "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:28.000Z",
-    "excerpt": "‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas",
-    "tickers": []
-  },
-  {
-    "title": "Humans are still needed as AI credit analysis accelerates",
-    "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:28.000Z",
-    "excerpt": "Even the best tool cannot replace the need for a reader’s own understanding of local documents",
-    "tickers": []
-  },
-  {
-    "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-    "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:27.000Z",
-    "excerpt": "Managers are on track for their worst year since 2022 tech stock sell-off",
-    "tickers": []
-  },
-  {
-    "title": "Predictions for the world in 2027",
-    "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:18.000Z",
-    "excerpt": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
-    "tickers": []
-  },
-  {
-    "title": "Fines from UK financial watchdog fall to lowest level since 2007",
-    "url": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:18.000Z",
-    "excerpt": "Drop comes despite regulator’s commitment to deter fraud and other misconduct",
-    "tickers": []
-  },
-  {
-    "title": "Activist short sellers enjoy revival as AI trade unravels",
-    "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:09.000Z",
-    "excerpt": "Biggest fall since 2022 in shares of companies targeted by campaigners",
-    "tickers": []
-  },
-  {
-    "title": "An FT podcast pick: try The Story of Money",
-    "url": "https://www.ft.com/content/0dd9fe1f-6c0c-4161-a581-32fd214a5be9?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T05:00:00.000Z",
-    "excerpt": "The deal that put the dollar at the centre of the world",
-    "tickers": []
-  },
-  {
-    "title": "Magnitude 6.0 earthquake strikes off Indonesia&#039;s Java island",
-    "url": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T04:31:09.000Z",
-    "excerpt": "The magnitude 6.0 earthquake damaged several government buildings in East Java and was felt in Bali and Lombok.",
-    "tickers": []
-  },
-  {
-    "title": "Xi tells Putin will &#039;maintain close exchanges&#039; in 2027",
-    "url": "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T03:58:14.000Z",
-    "excerpt": "In an exchange of New Year&#039;s greetings, Chinese President Xi Jinping hailed progress in bilateral relations with Russia, citing record trade and growing energy cooperation.",
-    "tickers": []
-  },
-  {
-    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-    "url": "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T03:13:00.000Z",
-    "excerpt": "The legislation could effectively shut Chinese carmakers out of the US market for at least a generation, following concerns over American jobs and national security.",
-    "tickers": []
-  },
-  {
-    "title": "Nvidia deepens Taiwan presence with US$45 million office investment",
-    "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T02:45:30.000Z",
-    "excerpt": "Company CEO Jensen Huang previously described Taiwan as the epicentre of the AI revolution, with the chip giant’s annual spending on the island expected to reach US$150 billion.",
-    "tickers": []
-  },
-  {
-    "title": "Fed warns of persistent US inflation as further rate hikes loom in 2027",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/fed-warns-of-persistent-us-inflation-as-further-rate-hikes-loom-in-2027/249037",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T02:36:00.000Z",
-    "excerpt": "WASHINGTON, Dec 31 — Most participants at the US Federal Reserve’s last rate-setting meeting assessed that progress on l...",
-    "tickers": []
-  },
-  {
-    "title": "Ringgit gains ground in year-end trading but Fed rate hike fears cap upside",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/ringgit-gains-ground-in-year-end-trading-but-fed-rate-hike-fears-cap-upside/249032",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T02:14:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 31 — The ringgit opened higher against major and regional currencies, including the US dollar, on the...",
-    "tickers": []
-  },
-  {
-    "title": "Bursa retreats from six-day winning streak amid Wall Street losses",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/bursa-retreats-from-six-day-winning-streak-amid-wall-street-losses/249033",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T02:14:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 31 — Bursa Malaysia opened lower on the final trading day of 2026, as investors took profit following...",
-    "tickers": []
-  },
-  {
-    "title": "Wall Street’s Santa Claus rally hopes fade as stocks slide again",
-    "url": "https://www.malaymail.com/news/money/2026/12/31/wall-streets-santa-claus-rally-hopes-fade-as-stocks-slide-again/249026",
-    "source": "Malay Mail — Money",
-    "publishedAt": "2026-12-31T01:24:00.000Z",
-    "excerpt": "NEW YORK, Dec 31 — Wall Street hopes for a “Santa Claus rally” took another hit yesterday, with equities falling despite...",
-    "tickers": []
-  },
-  {
-    "title": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
-    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-myanmar-law-enforcement-cross-border-scams-6743971",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-31T01:09:00.000Z",
-    "excerpt": "",
-    "tickers": []
-  },
-  {
-    "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-31T00:23:28.000Z",
-    "excerpt": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades.",
-    "tickers": []
-  },
-  {
-    "title": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-    "url": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
-    "source": "Financial Times — Markets",
-    "publishedAt": "2026-12-31T00:09:21.000Z",
-    "excerpt": "Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities",
-    "tickers": []
-  },
-  {
-    "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T23:01:59.000Z",
-    "excerpt": "Oil is closing out 2026 with another jolt as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market bracing for more geopolitical tumult even as forecasters predict oversupply in",
-    "tickers": []
-  },
-  {
-    "title": "Stocks Tumble as Oil Prices Climb on War Fears: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T22:16:28.000Z",
-    "excerpt": "US stocks and Treasuries slid as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
-    "tickers": []
-  },
-  {
-    "title": "Shanghai’s ride-hailing crackdown exposes the hidden costs of cheap rides",
-    "url": "https://www.channelnewsasia.com/east-asia/china-shanghai-ride-hailing-crackdown-passengers-drivers-6739116",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-30T22:00:00.000Z",
-    "excerpt": "Shanghai is weeding out unlicensed drivers and vehicles under a new law aimed at improving safety and service standards. CNA speaks to passengers and drivers to find out what better rides could cost them - beyond just the fare.",
-    "tickers": []
-  },
-  {
-    "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T19:58:10.000Z",
-    "excerpt": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)",
-    "tickers": []
-  },
-  {
-    "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T19:30:23.000Z",
-    "excerpt": "All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes of the Federal Open Mar",
-    "tickers": []
-  },
-  {
-    "title": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T18:32:47.000Z",
-    "excerpt": "The $4.6 trillion municipal bond market is set to close the year with a rare loss, as record issuance clashes with wide swings in interest rates.",
-    "tickers": []
-  },
-  {
-    "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T18:24:16.000Z",
-    "excerpt": "Aclara Resources Inc. is pushing back the targeted start of rare earth operations in Chile and the US as it works to secure financing and binding supply agreements as an alternative to Chinese production.",
-    "tickers": []
-  },
-  {
-    "title": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T17:37:02.000Z",
-    "excerpt": "An independent beef plant under construction in Texas is being postponed as ranchers reroute limited cattle to an existing Tyson Foods Inc. facility, highlighting the difficulties the Trump administration faces in challenging the largest me",
-    "tickers": []
-  },
-  {
-    "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T17:30:51.000Z",
-    "excerpt": "Ernesto Soberón Guzmán, Cuba’s ambassador to the United Nations, says that Cuban and US officials have not spoken before, during or after what he called the United States’ illegal attack on Cuba. Asked about his earlier categorical denial t",
-    "tickers": []
-  },
-  {
-    "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T16:51:28.000Z",
-    "excerpt": "South Africa’s rand weakened above 18 per dollar for the first time in more than a year, as the US currency advanced amid bets on further interest-rate hikes by the Federal Reserve.",
-    "tickers": []
-  },
-  {
-    "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
-    "source": "Bloomberg — Markets",
-    "publishedAt": "2026-12-30T16:45:08.000Z",
-    "excerpt": "Kering CEO Luca de Meo apologized for his blunt remarks about clients in a video message published on Linkedin. Deirdre Hipwell has more. (Source: Bloomberg)",
-    "tickers": []
-  },
-  {
-    "title": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9",
-    "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451",
-    "source": "Channel News Asia",
-    "publishedAt": "2026-12-30T16:41:00.000Z",
-    "excerpt": "Anwar had given his former deputy Ahmad Zahid Hamidi until Dec 31 to decide whether to accept the new role of minister in the Prime Minister’s Department. Five UMNO ministers and five deputy ministers also had until Dec 31 to accept the off",
-    "tickers": []
-  },
-  {
-    "title": "With Anwar’s Cabinet deadline due today, Umno says reshuffle goes against spirit of King’s decree, leaves final call to Jan 9",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/with-anwars-cabinet-deadline-due-today-umno-says-reshuffle-goes-against-spirit-of-kings-decree-leaves-final-call-to-jan-9/249017",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-30T16:19:00.000Z",
-    "excerpt": "KUALA LUMPUR, Dec 31 — Umno has maintained that the minor Cabinet reshuffle announced by Prime Minister Datuk Seri Anwar...",
-    "tickers": []
-  },
-  {
-    "title": "Umno buat keputusan muktamad pada perhimpunan khas 9 Jan ini",
-    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/umno-serah-keputusan-pada-perhimpunan-khas-9-jan-ini",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-30T16:10:00.000Z",
-    "excerpt": "Pemimpin Umno enggan beri komen ketika meninggalkan Menara Dato Onn selepas mesyuarat MKT.",
-    "tickers": []
-  },
-  {
-    "title": "Sacked Kenny Chua tells Sabah STAR leaders to ‘craft a better allegation’ over supposed plot to topple Jeffrey Kitingan",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/sacked-kenny-chua-tells-sabah-star-leaders-to-craft-a-better-allegation-over-supposed-plot-to-topple-jeffrey-kitingan/249015",
-    "source": "Malay Mail — Malaysia",
-    "publishedAt": "2026-12-30T16:05:00.000Z",
-    "excerpt": "KOTA KINABALU, Dec 31 — Former Sabah&nbsp;Parti Solidariti Tanah Airku (STAR) deputy president Datuk Kenny Chua believes...",
-    "tickers": []
-  },
-  {
-    "title": "Umno leadership defers Cabinet decision to Jan 9 assembly",
-    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/umno-leadership-defers-to-jan-9-assembly-to-decide-next-move",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-30T16:03:00.000Z",
-    "excerpt": "Party leaders tight-lipped as they leave Menara Dato Onn after a supreme council meeting lasting nearly four hours.",
-    "tickers": []
-  },
-  {
-    "title": "Anwar zahir penghargaan buat rakyat Malaysia, imbau kenangan 2026",
-    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/31/anwar-zahir-penghargaan-buat-rakyat-malaysia-imbau-kenangan-2026",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-30T16:02:11.000Z",
-    "excerpt": "Dalam hantaran FB menjelang tahun baharu 2027, PM berkata, segala pengalaman dan peristiwa sepanjang 2026 akan jadi kenangan, sebahagian lipatan sejarah.",
-    "tickers": []
-  },
-  {
-    "title": "Russia to redeploy up to 4,000 troops to Kaliningrad",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/russia-to-redeploy-up-to-4-000-troops-to-kaliningrad",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-30T15:55:08.000Z",
-    "excerpt": "Nato's International Military Staff chief Remigijus Baltrenas said the planned troop reinforcement was part of the Kremlin's strategic communication.",
-    "tickers": []
-  },
-  {
-    "title": "Cuba vows never to ‘kneel’ before US in wake of airstrike",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
-    "source": "Free Malaysia Today",
-    "publishedAt": "2026-12-30T15:41:12.000Z",
-    "excerpt": "President Miguel Diaz-Canel denied that Cuba's weapons ever posed a threat to the US and vowed to defend the 1959 revolution.",
     "tickers": []
   }
 ]

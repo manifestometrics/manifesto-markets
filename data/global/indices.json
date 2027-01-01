@@ -1,20 +1,20 @@
 {
-  "asOf": "2026-12-31T20:22:06.946Z",
+  "asOf": "2027-01-01T20:39:06.989Z",
   "^GSPC": {
     "label": "S&P 500",
     "format": "decimal",
-    "price": 7263.98,
-    "change": -80.75,
-    "changePct": -1.1,
-    "asOf": "2026-12-31T20:22:05.000Z"
+    "price": 7265.61,
+    "change": -79.12,
+    "changePct": -1.08,
+    "asOf": "2026-12-31T21:30:26.000Z"
   },
   "^IXIC": {
     "label": "NASDAQ",
     "format": "decimal",
-    "price": 24491.107,
-    "change": 11.9,
-    "changePct": 0.05,
-    "asOf": "2026-12-31T20:22:03.000Z"
+    "price": 24493.168,
+    "change": 13.96,
+    "changePct": 0.06,
+    "asOf": "2026-12-31T22:15:59.000Z"
   },
   "^TNX": {
     "label": "10Y",
@@ -27,9 +27,9 @@
   "DX-Y.NYB": {
     "label": "USD Index",
     "format": "decimal",
-    "price": 107.475,
-    "change": 3.08,
-    "changePct": 2.96,
-    "asOf": "2026-12-31T20:12:03.000Z"
+    "price": 107.447,
+    "change": 3.06,
+    "changePct": 2.93,
+    "asOf": "2026-12-31T23:00:03.000Z"
   }
 }
